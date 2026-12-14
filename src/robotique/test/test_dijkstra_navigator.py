@@ -3,6 +3,7 @@
 from concurrent.futures import Future
 import math
 import time
+from types import SimpleNamespace
 
 from geometry_msgs.msg import PoseStamped
 
@@ -80,6 +81,26 @@ def test_node_keeps_goal_queued_until_controller_is_active():
 
         assert node._pending_goal is goal
         assert not node._controller_state_check_pending
+    finally:
+        node.destroy_node()
+        rclpy.shutdown()
+
+
+def test_rejected_nav2_goal_is_requeued():
+    rclpy.init()
+    node = DijkstraNavigator()
+    goal = PoseStamped()
+    goal.header.frame_id = 'map'
+    future = Future()
+    future.set_result(SimpleNamespace(accepted=False))
+    try:
+        node._active_destination = goal
+        node._active_goal = True
+
+        node._goal_response(future)
+
+        assert node._pending_goal is goal
+        assert not node._active_goal
     finally:
         node.destroy_node()
         rclpy.shutdown()

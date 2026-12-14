@@ -42,6 +42,7 @@ robot_livreur/autonomy/frontier.py
 robot_livreur/autonomy/frontier_explorer.py
 robot_livreur/autonomy/grid_navigator.py
 robot_livreur/autonomy/mission_dashboard.py
+robot_livreur/autonomy/safety_monitor.py
 robot_livreur/planner/__init__.py
 robot_livreur/planner/astar.py
 robot_livreur/planner/dijkstra.py

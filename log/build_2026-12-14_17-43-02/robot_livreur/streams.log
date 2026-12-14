@@ -1,0 +1,22 @@
+[1.058s] Invoking command in '/home/manou/robot_livreur_ws/build/robot_livreur': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/manou/robot_livreur_ws/build/robot_livreur/build --no-deps symlink_data
+[1.376s] running develop
+[1.548s] running egg_info
+[1.565s] writing robot_livreur.egg-info/PKG-INFO
+[1.565s] writing dependency_links to robot_livreur.egg-info/dependency_links.txt
+[1.565s] writing entry points to robot_livreur.egg-info/entry_points.txt
+[1.565s] writing requirements to robot_livreur.egg-info/requires.txt
+[1.565s] writing top-level names to robot_livreur.egg-info/top_level.txt
+[1.594s] reading manifest file 'robot_livreur.egg-info/SOURCES.txt'
+[1.595s] writing manifest file 'robot_livreur.egg-info/SOURCES.txt'
+[1.613s] running build_ext
+[1.613s] Creating /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot-livreur.egg-link (link to .)
+[1.614s] Installing astar_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[1.614s] Installing bootstrap_mapping script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[1.614s] Installing dijkstra_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[1.615s] Installing frontier_explorer script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[1.615s] Installing mission_dashboard script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[1.615s] Installing safety_monitor script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[1.616s] 
+[1.616s] Installed /home/manou/robot_livreur_ws/build/robot_livreur
+[1.616s] running symlink_data
+[1.644s] Invoked command in '/home/manou/robot_livreur_ws/build/robot_livreur' returned '0': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/manou/robot_livreur_ws/build/robot_livreur/build --no-deps symlink_data

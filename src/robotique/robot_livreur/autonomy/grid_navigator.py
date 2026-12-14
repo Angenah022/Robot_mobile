@@ -232,6 +232,7 @@ class GridPathNavigator(Node, ABC):
         )
         self._map: OccupancyMap | None = None
         self._pending_goal: PoseStamped | None = None
+        self._active_destination: PoseStamped | None = None
         self._active_goal = False
         self._waiting_reason: str | None = None
         self._controller_state_check_pending = False
@@ -403,6 +404,7 @@ class GridPathNavigator(Node, ABC):
         goal = self._pending_goal
         if goal is None:
             return
+        self._active_destination = goal
         self._pending_goal = None
         self._waiting_reason = None
         translation = transform.transform.translation
@@ -471,6 +473,8 @@ class GridPathNavigator(Node, ABC):
         goal_handle = future.result()
         if not goal_handle.accepted:
             self._active_goal = False
+            if self._active_destination is not None:
+                self._pending_goal = self._active_destination
             self.get_logger().error(
                 f'Nav2 rejected the {self._algorithm_name} path.'
             )
@@ -488,6 +492,7 @@ class GridPathNavigator(Node, ABC):
             self.get_logger().info(
                 f'{self._algorithm_name} path followed successfully.'
             )
+            self._active_destination = None
         else:
             self.get_logger().error(
                 f'Nav2 could not follow the {self._algorithm_name} path: '
@@ -495,4 +500,10 @@ class GridPathNavigator(Node, ABC):
                 f'error_code={result.error_code}, '
                 f'message={result.error_msg!r}.'
             )
+            if self._active_destination is not None:
+                self._pending_goal = self._active_destination
+                self.get_logger().info(
+                    f'Replanning the {self._algorithm_name} route after '
+                    'the obstacle or anomaly is cleared.'
+                )
         self._active_goal = False
