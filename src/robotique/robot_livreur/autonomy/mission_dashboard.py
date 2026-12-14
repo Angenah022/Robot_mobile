@@ -428,11 +428,11 @@ class MissionDashboard(Node):
         marker.id = 0
         marker.type = Marker.TEXT_VIEW_FACING
         marker.action = Marker.ADD
-        marker.pose.position.x = -9.5
-        marker.pose.position.y = 9.0
+        marker.pose.position.x = -9.0
+        marker.pose.position.y = 8.5
         marker.pose.position.z = 0.3
         marker.pose.orientation.w = 1.0
-        marker.scale.z = 0.32
+        marker.scale.z = 0.48
         marker.color.r = 0.85
         marker.color.g = 1.0
         marker.color.b = 0.85

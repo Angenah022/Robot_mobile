@@ -7,6 +7,7 @@ from launch.actions import (
     DeclareLaunchArgument,
     IncludeLaunchDescription,
     SetEnvironmentVariable,
+    TimerAction,
 )
 from launch.conditions import IfCondition
 
@@ -51,9 +52,6 @@ def generate_launch_description():
 
     use_sim_time = LaunchConfiguration("use_sim_time")
     enable_cartographer = LaunchConfiguration("enable_cartographer")
-    obstacle_stop_distance = LaunchConfiguration(
-        "obstacle_stop_distance"
-    )
 
     # ------------------------------------------------------------
     # 3. Variables d'environnement
@@ -82,7 +80,7 @@ def generate_launch_description():
             )
         ),
         launch_arguments={
-            "gz_args": f"-r {world_file}",
+            "gz_args": f"-r -v 1 {world_file}",
             "on_exit_shutdown": "true"
         }.items()
     )
@@ -101,7 +99,27 @@ def generate_launch_description():
             "-y", "3.0",
             "-z", "0.1"
         ],
-        output="screen"
+        output="log"
+    )
+    delayed_spawn = TimerAction(
+        period=3.0,
+        actions=[spawn_robot],
+    )
+
+    map_to_odom = Node(
+        package="tf2_ros",
+        executable="static_transform_publisher",
+        name="map_to_odom",
+        arguments=[
+            "--x", "-4.0",
+            "--y", "3.0",
+            "--z", "0.0",
+            "--yaw", "0.0",
+            "--frame-id", "map",
+            "--child-frame-id", "odom",
+        ],
+        parameters=[{"use_sim_time": use_sim_time}],
+        output="log",
     )
 
     # ------------------------------------------------------------
@@ -129,7 +147,7 @@ def generate_launch_description():
         parameters=[
             {"use_sim_time": use_sim_time}
         ],
-        output="screen"
+        output="log"
     )
 
     # ------------------------------------------------------------
@@ -150,24 +168,7 @@ def generate_launch_description():
         parameters=[
             {"use_sim_time": use_sim_time}
         ],
-        remappings=[
-            ("/cmd_vel", "/cmd_vel_safe")
-        ],
-        output="screen"
-    )
-
-    safety_monitor = Node(
-        package="robot_livreur",
-        executable="safety_monitor",
-        parameters=[
-            {
-                "obstacle_stop_distance": obstacle_stop_distance,
-                "sensor_timeout": 1.0,
-                "recovery_delay": 1.0,
-                "command_timeout": 0.5,
-            }
-        ],
-        output="screen"
+        output="log"
     )
 
     # ------------------------------------------------------------
@@ -203,19 +204,14 @@ def generate_launch_description():
             default_value="true",
             description="Start Cartographer to build a live map."
         ),
-        DeclareLaunchArgument(
-            "obstacle_stop_distance",
-            default_value="0.5",
-            description="Stop distance from a LiDAR return, in metres.",
-        ),
 
         set_tb3_model,
         set_gz_resource_path,
 
         gazebo,
-        spawn_robot,
+        delayed_spawn,
         robot_state_publisher,
-        safety_monitor,
+        map_to_odom,
         ros_gz_bridge,
 
         cartographer,

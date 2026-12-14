@@ -365,10 +365,7 @@ Les principaux topics utilisés ou prévus sont :
 ```text
 /scan
 /odom
-/joint_states
 /cmd_vel
-/cmd_vel_safe
-/mission_events
 /tf
 /tf_static
 /map
@@ -386,23 +383,9 @@ sensor_msgs/msg/LaserScan
 
 Informations d'odométrie du robot.
 
-### `/joint_states`
-
-Positions des articulations des roues, pontées depuis Gazebo pour permettre
-à `robot_state_publisher` de publier les TF de `wheel_left_link` et
-`wheel_right_link`.
-
 ### `/cmd_vel`
 
 Commande de vitesse du robot.
-
-### `/cmd_vel_safe`
-
-Commandes validées par le watchdog de sécurité avant leur envoi à Gazebo.
-
-### `/mission_events`
-
-Événements de sécurité et de mission publiés pour le journal CSV et le rosbag.
 
 ### `/tf`
 
@@ -477,7 +460,7 @@ désactivée pour éviter qu'il bloque sur l'orientation des chemins courts; la
 détection de collision reste active.
 
 Pour démontrer le trajet complet entre les repères du monde Gazebo
-(`(-4, 3)` vers `(4, -3)`) sans saisir de cible dans RViz, générez la carte
+(`(-4, -3)` vers `(4, 3)`) sans saisir de cible dans RViz, générez la carte
 conservatrice depuis les collisions du monde puis lancez :
 
 ```bash
@@ -509,64 +492,6 @@ Cette commande utilise son propre planificateur et son propre nœud
 partagent uniquement la carte, le monde Gazebo et le contrôleur Nav2. Fermez
 la simulation précédente avant de lancer l'autre algorithme : ils commandent
 le même robot et ne doivent pas publier simultanément sur `/cmd_vel`.
-
-## Sécurité et enregistrement des missions
-
-Chaque simulation passe maintenant les commandes par `safety_monitor`. Le
-robot s'arrête si le LiDAR, l'odométrie ou le TF `odom -> base_footprint`
-devient indisponible pendant plus d'une seconde. Il s'arrête aussi lorsqu'un
-retour LiDAR atteint 0,50 m dans le secteur de déplacement (avant/arrière),
-et publie zéro vitesse si les commandes amont cessent pendant 0,5 s. La
-reprise est automatique après le retour des données et une seconde sans
-obstacle dans le secteur contrôlé. Les événements apparaissent dans le
-terminal, le tableau RViz et `/mission_events`.
-
-Les lancements `dijkstra_delivery.launch.py` et `astar_delivery.launch.py`
-créent un dossier unique sous `~/robot_livreur_ws/recordings/`. Il contient :
-
-- `bag/` : rosbag2 MCAP avec l'horloge, `/scan`, `/odom`, TF, `/joint_states`,
-  les commandes avant/après sécurité, les chemins, la carte, le tableau de
-  bord et les événements ;
-- `mission_summary.csv` : durée, longueurs, distance LiDAR minimale et pose
-  odométrique finale (y compris les missions interrompues) ;
-- `events.csv` : événements de sécurité et de mission.
-
-Pour comparer des missions passées :
-
-```bash
-source /opt/ros/jazzy/setup.bash
-source ~/robot_livreur_ws/install/setup.bash
-ros2 run robot_livreur analyze_missions \
-  ~/robot_livreur_ws/recordings/dijkstra_... \
-  ~/robot_livreur_ws/recordings/astar_...
-```
-
-Pour rejouer une mission dans RViz, arrêtez d'abord toute simulation Gazebo.
-Dans un premier terminal, démarrez RViz avec l'horloge simulée :
-
-```bash
-rviz2 -d "$(ros2 pkg prefix robot_livreur)/share/robot_livreur/config/robot_livreur.rviz" \
-  --ros-args -p use_sim_time:=true
-```
-
-Dans un second terminal, rejouez le dossier `bag` correspondant. Les deux
-topics de commande sont remappés vers des noms inertes pour qu'une relecture ne
-puisse pas piloter un robot :
-
-```bash
-ros2 bag play ~/robot_livreur_ws/recordings/dijkstra_.../bag \
-  --clock \
-  --remap /cmd_vel:=/cmd_vel_replay /cmd_vel_safe:=/cmd_vel_safe_replay
-```
-
-Les deux lancements de livraison affichent aussi un tableau de bord dans
-RViz. Il indique le temps entre la publication du chemin et l'arrivée à moins
-de 0,20 m de la cible, la longueur du chemin planifié, la distance parcourue
-intégrée depuis `/odom`, la plus petite distance LiDAR observée pendant la
-mission et la pose estimée (`x`, `y`, cap) dans le repère d'odométrie. La
-distance LiDAR est le plus petit retour valide mesuré dans toutes les
-directions; la pose `/odom` n'est pas une mesure de son erreur par rapport à
-la position réelle.
 
 ---
 

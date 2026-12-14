@@ -11,14 +11,11 @@ from launch.substitutions import LaunchConfiguration
 
 from launch_ros.actions import Node
 
-from robot_livreur.launch_helpers import create_mission_recorder
-
 
 def generate_launch_description() -> LaunchDescription:
     """Start the robot at the SDF start marker and send it to the goal."""
     package_share = get_package_share_directory('robot_livreur')
     use_sim_time = LaunchConfiguration('use_sim_time')
-    recording_directory, mission_recorder = create_mission_recorder('A*')
     params_file = os.path.join(package_share, 'config', 'nav2_autonomy.yaml')
     map_file = os.path.join(package_share, 'maps', 'delivery_world.yaml')
     simulation = IncludeLaunchDescription(
@@ -41,27 +38,6 @@ def generate_launch_description() -> LaunchDescription:
                 'yaml_filename': map_file,
             }
         ],
-    )
-    map_to_odom = Node(
-        package='tf2_ros',
-        executable='static_transform_publisher',
-        name='map_to_odom',
-        output='screen',
-        arguments=[
-            '--x',
-            '-4.0',
-            '--y',
-            '3.0',
-            '--z',
-            '0.0',
-            '--yaw',
-            '0.0',
-            '--frame-id',
-            'map',
-            '--child-frame-id',
-            'odom',
-        ],
-        parameters=[{'use_sim_time': use_sim_time}],
     )
     controller = Node(
         package='nav2_controller',
@@ -111,7 +87,6 @@ def generate_launch_description() -> LaunchDescription:
         parameters=[
             {
                 'use_sim_time': use_sim_time,
-                'recording_directory': recording_directory,
             }
         ],
     )
@@ -123,10 +98,8 @@ def generate_launch_description() -> LaunchDescription:
                 default_value='true',
                 description='Use the Gazebo simulation clock.',
             ),
-            mission_recorder,
             simulation,
             map_server,
-            map_to_odom,
             controller,
             lifecycle_manager,
             astar_navigator,
