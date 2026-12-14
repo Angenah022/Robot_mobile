@@ -51,6 +51,8 @@ setup(
             'astar_navigator = robot_livreur.autonomy.astar_navigator:main',
             'mission_dashboard = robot_livreur.autonomy.mission_dashboard:main',
             'safety_monitor = robot_livreur.autonomy.safety_monitor:main',
+            'mission_journal = robot_livreur.autonomy.mission_journal:main',
+            'analyze_mission = robot_livreur.mission_replay:main',
         ],
     },
 )

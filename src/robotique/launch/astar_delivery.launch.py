@@ -80,6 +80,19 @@ def generate_launch_description() -> LaunchDescription:
             }
         ],
     )
+    mission_journal = Node(
+        package='robot_livreur',
+        executable='mission_journal',
+        output='screen',
+        parameters=[
+            {
+                'use_sim_time': use_sim_time,
+                'algorithm': 'A*',
+                'sample_period': 1.0,
+                'sensor_timeout': 1.0,
+            }
+        ],
+    )
     mission_dashboard = Node(
         package='robot_livreur',
         executable='mission_dashboard',
@@ -104,5 +117,6 @@ def generate_launch_description() -> LaunchDescription:
             lifecycle_manager,
             astar_navigator,
             mission_dashboard,
+            mission_journal,
         ]
     )

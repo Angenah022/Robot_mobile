@@ -1,0 +1,1 @@
+algorithm,start_wall_time,end_wall_time,duration_s,last_pose_x_m,last_pose_y_m,last_pose_yaw_rad,lidar_state,odometry_state,localization_state,minimum_lidar_range_m

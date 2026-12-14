@@ -27,6 +27,7 @@ maps/delivery_world.yaml
 maps/delivery_world_dijkstra.png
 resource/robot_livreur
 robot_livreur/__init__.py
+robot_livreur/mission_replay.py
 robot_livreur.egg-info/PKG-INFO
 robot_livreur.egg-info/SOURCES.txt
 robot_livreur.egg-info/dependency_links.txt
@@ -42,6 +43,7 @@ robot_livreur/autonomy/frontier.py
 robot_livreur/autonomy/frontier_explorer.py
 robot_livreur/autonomy/grid_navigator.py
 robot_livreur/autonomy/mission_dashboard.py
+robot_livreur/autonomy/mission_journal.py
 robot_livreur/autonomy/safety_monitor.py
 robot_livreur/planner/__init__.py
 robot_livreur/planner/astar.py

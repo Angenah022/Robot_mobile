@@ -1,0 +1,21 @@
+running develop
+running egg_info
+writing robot_livreur.egg-info/PKG-INFO
+writing dependency_links to robot_livreur.egg-info/dependency_links.txt
+writing entry points to robot_livreur.egg-info/entry_points.txt
+writing requirements to robot_livreur.egg-info/requires.txt
+writing top-level names to robot_livreur.egg-info/top_level.txt
+reading manifest file 'robot_livreur.egg-info/SOURCES.txt'
+writing manifest file 'robot_livreur.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot-livreur.egg-link (link to .)
+Installing astar_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing bootstrap_mapping script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing dijkstra_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing frontier_explorer script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing mission_dashboard script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing mission_journal script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing safety_monitor script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+
+Installed /home/manou/robot_livreur_ws/build/robot_livreur
+running symlink_data

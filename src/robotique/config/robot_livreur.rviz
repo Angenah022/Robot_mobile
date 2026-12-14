@@ -269,6 +269,44 @@ Visualization Manager:
         mission_dashboard: true
       Queue Size: 100
       Value: true
+    - Alpha: 1
+      Buffer Length: 1
+      Class: rviz_default_plugins/Path
+      Color: 255; 180; 0
+      Enabled: true
+      Line Style: Lines
+      Line Width: 0.05000000074505806
+      Name: Mission Replay Path
+      Topic:
+        Depth: 5
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /mission_replay/path
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Topic:
+        Depth: 5
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /mission_replay/status
+      Name: Mission Replay Status
+      Namespaces:
+        mission_replay: true
+      Queue Size: 100
+      Value: true
+    - Class: rviz_default_plugins/Odometry
+      Enabled: true
+      Name: Mission Replay Odometry
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /mission_replay/odom
+      Value: true
     - Class: rviz_common/Group
       Displays:
         - Class: rviz_common/Group

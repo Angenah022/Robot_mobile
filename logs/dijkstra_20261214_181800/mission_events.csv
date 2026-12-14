@@ -1,0 +1,174 @@
+wall_time,source,event,reason,details
+1797261480.5398035,mission_journal,mission_journal_started,,Journal directory: /home/manou/robot_livreur_ws/logs/dijkstra_20261214_181800
+1797261480.6493251,safety_monitor,safety_stop,obstacle,Obstacle detected at 0.34 m; stop distance is 0.50 m.
+1797261482.7739692,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261482.776046,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261482.7991652,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261482.8014975,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261483.199914,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261483.2023282,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261483.63958,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261484.190635,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261484.204005,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261484.968121,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261484.9688241,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261484.9785876,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261484.983884,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261485.3415868,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261485.342449,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261485.3429902,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261485.3491876,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261485.9557528,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261485.9575636,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261485.9583704,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261485.961322,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261486.2405984,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261486.2422633,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261486.2593446,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261486.260669,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261486.70667,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261486.712353,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261486.726604,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261486.7276957,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261487.0194104,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261487.020629,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261487.046145,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261487.0507207,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261487.3693018,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261487.370267,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261487.388748,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261487.3954284,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261487.4010122,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261487.4063108,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261487.716056,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261487.7179778,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261487.722417,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261487.731189,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261488.01616,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261488.0167475,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261488.0302546,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261488.032811,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261488.2698388,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261488.2705562,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261488.276473,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261488.2810466,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261488.50015,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261488.5048728,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261488.5079901,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261488.5095668,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261488.7633545,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261488.7641408,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261488.7658322,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261488.7685127,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261489.2616558,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261489.2725081,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261489.2756143,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261489.2784362,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261489.586949,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261489.5877278,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261489.5982094,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261489.5991347,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261489.894696,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261489.914911,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261489.9250412,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261489.926736,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261490.2294014,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261490.2302196,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261490.230882,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261490.2316403,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261490.609868,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261490.6119606,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261490.6222217,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261490.627408,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261490.9666722,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261490.9680326,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261490.9819937,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261490.9830704,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261491.214876,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261491.2184951,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261491.2393813,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261491.2408614,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261491.5194762,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261491.5293305,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261491.530761,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261491.5318556,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261491.587164,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261491.5919223,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261491.6002283,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261491.6011238,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261492.027461,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261492.0299525,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261492.0403333,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261492.0435858,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261492.3492877,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261492.3499403,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261492.3503342,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261492.3559647,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261492.8719673,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261492.8728821,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261492.8734481,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261492.87386,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261493.1451364,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261493.1491258,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261493.1518016,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261493.1529312,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261493.4136522,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261493.414325,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261493.4150033,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261493.4172144,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261493.8639328,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261493.871409,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261493.8787522,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261493.879928,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261494.0421438,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261494.0436847,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261494.0567665,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261494.0588853,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261494.4902728,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261494.4991107,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261494.5001063,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261494.502478,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261494.7530754,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261494.7555833,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261494.759138,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261494.7602112,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261495.0214105,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261495.026303,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261495.027638,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261495.0283241,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261495.319589,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261495.3281896,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261495.3340387,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261495.3365755,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261495.6755025,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261495.677151,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261495.6868136,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261495.6906056,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261495.9636574,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261495.9643924,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261495.965122,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261495.9658394,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261496.3213456,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261496.3226874,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261496.3235438,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261496.324277,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261496.514592,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261496.522202,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261496.5275545,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261496.5325341,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261496.7783632,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261496.780478,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261496.7963448,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261496.797843,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261497.1641388,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261497.1687405,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261497.1714482,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261497.1737854,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261497.4856749,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261497.4917817,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261497.4954221,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261497.497643,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261497.839238,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261497.846765,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
+1797261497.8573093,mission_dashboard,mission_interrupted,,A new planned path replaced the active mission.
+1797261497.8583355,mission_dashboard,mission_started,,Dijkstra path planned at 3.43 m.
