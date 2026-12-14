@@ -1,0 +1,1523 @@
+[0.000000] (-) TimerEvent: {}
+[0.000231] (robot_livreur) JobQueued: {'identifier': 'robot_livreur', 'dependencies': OrderedDict({'robot_livreur': '/home/manou/robot_livreur_ws/install/robot_livreur'})}
+[0.001049] (robot_livreur) JobStarted: {'identifier': 'robot_livreur'}
+[0.099810] (-) TimerEvent: {}
+[0.200033] (-) TimerEvent: {}
+[0.284487] (robot_livreur) Command: {'cmd': ['/usr/bin/python3', '-m', 'pytest'], 'cwd': '/home/manou/robot_livreur_ws/src/robotique', 'env': OrderedDict({'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'manou', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/manou', 'OLDPWD': '/home/manou/robot_livreur_ws', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'manou', 'NAME': 'Finaritra', 'WSL_INTEROP': '/run/WSL/34006_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_3.0.5.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/manohisoa/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/manohisoa/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/manohisoa/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/manohisoa/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/manohisoa/AppData/Roaming/npm:/mnt/c/Users/manohisoa/AppData/Local/Programs/MiKTeX/miktex/bin/x64/:/mnt/c/Program Files/Git/bin:/mnt/d/platform-tools:/mnt/c/ookla-speedtest-1.2.0-win64:/mnt/c/Users/manohisoa/AppData/Local/Programs/Microsoft VS Code/c1c08d4bc3/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/win32-x64:/mnt/c/Users/manohisoa/AppData/Local/Programs/Microsoft VS Code/c1c08d4bc3/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-win32-x64/ripgrep/bin/win32-x64', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/home/manou/robot_livreur_ws/install/robot_livreur:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/manou/robot_livreur_ws/build/robot_livreur', 'PYTHONPATH': '/home/manou/robot_livreur_ws/build/robot_livreur:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': 'ELECTRON_RUN_AS_NODE/w:', 'PYTHONDONTWRITEBYTECODE': '1', 'PYTEST_ADDOPTS': '--tb=short --junit-xml=/home/manou/robot_livreur_ws/build/robot_livreur/pytest.xml --junit-prefix=robot_livreur -o cache_dir=/home/manou/robot_livreur_ws/build/robot_livreur/.pytest_cache'}), 'shell': False}
+[0.300236] (-) TimerEvent: {}
+[0.400585] (-) TimerEvent: {}
+[0.500831] (-) TimerEvent: {}
+[0.601114] (-) TimerEvent: {}
+[0.701395] (-) TimerEvent: {}
+[0.801693] (-) TimerEvent: {}
+[0.902067] (-) TimerEvent: {}
+[1.002296] (-) TimerEvent: {}
+[1.102571] (-) TimerEvent: {}
+[1.163263] (robot_livreur) StdoutLine: {'line': b'============================= test session starts ==============================\n'}
+[1.163458] (robot_livreur) StdoutLine: {'line': b'platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0\n'}
+[1.163664] (robot_livreur) StdoutLine: {'line': b'cachedir: /home/manou/robot_livreur_ws/build/robot_livreur/.pytest_cache\n'}
+[1.163776] (robot_livreur) StdoutLine: {'line': b'rootdir: /home/manou/robot_livreur_ws/src/robotique\n'}
+[1.163840] (robot_livreur) StdoutLine: {'line': b'plugins: ament-flake8-0.17.5, ament-pep257-0.17.5, ament-lint-0.17.5, launch-testing-ros-0.26.13, ament-xmllint-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.13, cov-4.1.0, typeguard-4.1.5, colcon-core-0.21.3\n'}
+[1.163915] (robot_livreur) StdoutLine: {'line': b'collected 12 items\n'}
+[1.163993] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.171324] (robot_livreur) StdoutLine: {'line': b'test/test_copyright.py s                                                 [  8%]\n'}
+[1.202756] (-) TimerEvent: {}
+[1.302958] (-) TimerEvent: {}
+[1.353082] (robot_livreur) StdoutLine: {'line': b'test/test_dijkstra_navigator.py ......                                   [ 58%]\n'}
+[1.403085] (-) TimerEvent: {}
+[1.506101] (-) TimerEvent: {}
+[1.606412] (-) TimerEvent: {}
+[1.706785] (-) TimerEvent: {}
+[1.712250] (robot_livreur) StdoutLine: {'line': b'test/test_flake8.py F                                                    [ 66%]\n'}
+[1.714039] (robot_livreur) StdoutLine: {'line': b'test/test_frontier.py ...                                                [ 91%]\n'}
+[1.807013] (-) TimerEvent: {}
+[1.834311] (robot_livreur) StdoutLine: {'line': b'test/test_pep257.py F                                                    [100%]\n'}
+[1.834542] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.834652] (robot_livreur) StdoutLine: {'line': b'=================================== FAILURES ===================================\n'}
+[1.834774] (robot_livreur) StdoutLine: {'line': b'_________________________________ test_flake8 __________________________________\n'}
+[1.834870] (robot_livreur) StdoutLine: {'line': b'test/test_flake8.py:23: in test_flake8\n'}
+[1.834970] (robot_livreur) StdoutLine: {'line': b'    assert rc == 0, \\\n'}
+[1.835068] (robot_livreur) StdoutLine: {'line': b'E   AssertionError: Found 269 code style errors / warnings:\n'}
+[1.835156] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable\n'}
+[1.835282] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred\n'}
+[1.835416] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred\n'}
+[1.835524] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred\n'}
+[1.835638] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred\n'}
+[1.835732] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.835883] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.836038] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.836165] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.836285] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.836443] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.836556] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.836687] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred\n'}
+[1.836815] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.836948] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.837112] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.837239] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred\n'}
+[1.837360] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.837463] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.837570] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.837685] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred\n'}
+[1.837783] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.837888] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.838028] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.838139] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.838363] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.838420] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred\n'}
+[1.838498] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.838586] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.838663] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.838740] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.838847] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.838920] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.839008] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.839074] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.839142] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.839231] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.839299] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.839367] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.839451] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.839537] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.839608] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.839690] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.839794] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.839913] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.840044] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.840148] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.840251] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.840356] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.840474] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.840584] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.840686] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.840786] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.840887] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.840990] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.841090] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.841191] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.841295] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.841396] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.841517] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/launch/simulation.launch.py:189:7: W292 no newline at end of file\n'}
+[1.841702] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/prefix_override/sitecustomize.py:4:100: E501 line too long (101 > 99 characters)\n'}
+[1.841798] (robot_livreur) StdoutLine: {'line': b"E     ./build/robot_livreur/setup.py:2:1: I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.\n"}
+[1.841877] (robot_livreur) StdoutLine: {'line': b"E     ./build/robot_livreur/setup.py:2:1: I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.\n"}
+[1.841959] (robot_livreur) StdoutLine: {'line': b"E     ./build/robot_livreur/setup.py:3:1: I100 Import statements are in the wrong order. 'from glob import glob' should be before 'import os'\n"}
+[1.842152] (robot_livreur) StdoutLine: {'line': b'E     ./build/robot_livreur/setup.py:52:2: W292 no newline at end of file\n'}
+[1.842304] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable\n'}
+[1.842391] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred\n'}
+[1.842479] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred\n'}
+[1.842553] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred\n'}
+[1.842644] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred\n'}
+[1.842781] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.842950] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.843041] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.843131] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.843202] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.843269] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.843353] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.843424] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred\n'}
+[1.843513] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.843590] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.843689] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.843798] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred\n'}
+[1.843882] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.843960] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.844044] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.844118] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred\n'}
+[1.844207] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.844303] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.844372] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.844464] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.844546] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.844657] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred\n'}
+[1.844746] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.844815] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.844892] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.844970] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.845054] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.845128] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.845219] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.845310] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.845379] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.845448] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.845524] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.845613] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.845705] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.845776] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.845866] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.845985] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.846068] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.846136] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.846230] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.846325] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.846398] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.846467] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.846548] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.846641] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.846741] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.846814] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.846888] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.846965] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.847051] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.847119] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.847191] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.847300] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.847395] (robot_livreur) StdoutLine: {'line': b'E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:189:7: W292 no newline at end of file\n'}
+[1.847465] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable\n'}
+[1.847534] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred\n'}
+[1.847602] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred\n'}
+[1.847669] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred\n'}
+[1.847740] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred\n'}
+[1.847830] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.847898] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.847965] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.848058] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.848135] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.848220] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.848294] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.848412] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred\n'}
+[1.848543] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.848657] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.848801] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.848943] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred\n'}
+[1.849045] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.849185] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.849358] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.849541] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred\n'}
+[1.849786] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.849947] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.850038] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.850150] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.850355] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.850494] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred\n'}
+[1.850615] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.850739] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.850827] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.850901] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.850983] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.851057] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.851160] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.851238] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.851337] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.851438] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.851518] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.851751] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.851910] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.852043] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.852169] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.852292] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.852412] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.852538] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.852738] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.852847] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.852961] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.853058] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.853148] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.853238] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.853325] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.853441] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.853556] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.853642] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.853824] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.853949] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.854035] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.854146] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.854370] (robot_livreur) StdoutLine: {'line': b'E     ./launch/simulation.launch.py:189:7: W292 no newline at end of file\n'}
+[1.854481] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:1:1: D205 1 blank line required between summary line and description\n'}
+[1.854598] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:1:1: D400 First line should end with a period\n'}
+[1.854712] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:70:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.854802] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:76:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.854908] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:84:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.855019] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:98:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.855112] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:101:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.855328] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:104:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.855471] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:107:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.855596] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:188:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.855727] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/dijkstra.py:242:10: W292 no newline at end of file\n'}
+[1.855839] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:18:1: I101 Imported names are in the wrong order. Should be cos, floor, sin\n'}
+[1.855957] (robot_livreur) StdoutLine: {'line': b"E     ./robot_livreur/planner/map_loader.py:18:1: I100 Import statements are in the wrong order. 'from math import cos, sin, floor' should be before 'from pathlib import Path'\n"}
+[1.856088] (robot_livreur) StdoutLine: {'line': b"E     ./robot_livreur/planner/map_loader.py:21:1: I100 Import statements are in the wrong order. 'from PIL import Image' should be before 'import yaml'\n"}
+[1.856218] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:45:1: D202 No blank lines allowed after function docstring\n'}
+[1.856316] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:70:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.856445] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:75:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.856631] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:81:1: D200 One-line docstring should fit on one line with quotes\n'}
+[1.856891] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:81:1: D202 No blank lines allowed after function docstring\n'}
+[1.857009] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:86:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.857134] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:89:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.857238] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:115:1: D202 No blank lines allowed after function docstring\n'}
+[1.857372] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:126:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.857487] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:133:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.857610] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:133:39: Q000 Double quotes found but single quotes preferred\n'}
+[1.857754] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:136:31: Q000 Double quotes found but single quotes preferred\n'}
+[1.857838] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:145:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.857941] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:152:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.858072] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:155:26: Q000 Double quotes found but single quotes preferred\n'}
+[1.858189] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:157:47: Q000 Double quotes found but single quotes preferred\n'}
+[1.858359] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:162:31: Q000 Double quotes found but single quotes preferred\n'}
+[1.858495] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:165:26: Q000 Double quotes found but single quotes preferred\n'}
+[1.858706] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:167:38: Q000 Double quotes found but single quotes preferred\n'}
+[1.858864] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:168:34: Q000 Double quotes found but single quotes preferred\n'}
+[1.859047] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:173:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.859159] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:173:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.859260] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:175:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.859346] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:178:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.859447] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:186:31: Q000 Double quotes found but single quotes preferred\n'}
+[1.859532] (robot_livreur) StdoutLine: {'line': b'E     ./robot_livreur/planner/map_loader.py:248:6: W292 no newline at end of file\n'}
+[1.859664] (robot_livreur) StdoutLine: {'line': b"E     ./scripts/test_dijkstra_map.py:13:1: I100 Import statements are in the wrong order. 'from robot_livreur.planner.dijkstra import DijkstraPlanner' should be before 'from robot_livreur.planner.map_loader import load_occupancy_map'\n"}
+[1.859824] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:22:26: Q000 Double quotes found but single quotes preferred\n'}
+[1.859943] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:22:35: Q000 Double quotes found but single quotes preferred\n'}
+[1.860055] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:23:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.860145] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:23:36: Q000 Double quotes found but single quotes preferred\n'}
+[1.860239] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:24:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.860341] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:24:39: Q000 Double quotes found but single quotes preferred\n'}
+[1.860433] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:43:32: Q000 Double quotes found but single quotes preferred\n'}
+[1.860521] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:70:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.860616] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:76:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.860710] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:80:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.860804] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:82:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.860904] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:84:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861016] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:86:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861111] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:88:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861204] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:90:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861303] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:92:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861413] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:98:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861561] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:104:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861668] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:106:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861759] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:108:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861856] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:110:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.861951] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:121:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.862041] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:126:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.862312] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:133:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.862471] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:147:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.862583] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:157:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.862726] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:159:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.862834] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:161:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.862961] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:163:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.863080] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:165:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.863194] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:178:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.863300] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:182:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.863433] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:185:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.863529] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:188:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.863676] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:189:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.863781] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:191:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.863951] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:194:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.864036] (robot_livreur) StdoutLine: {'line': b'E     ./scripts/test_dijkstra_map.py:195:11: W292 no newline at end of file\n'}
+[1.864261] (robot_livreur) StdoutLine: {'line': b"E     ./setup.py:2:1: I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.\n"}
+[1.864371] (robot_livreur) StdoutLine: {'line': b"E     ./setup.py:2:1: I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.\n"}
+[1.864476] (robot_livreur) StdoutLine: {'line': b"E     ./setup.py:3:1: I100 Import statements are in the wrong order. 'from glob import glob' should be before 'import os'\n"}
+[1.864564] (robot_livreur) StdoutLine: {'line': b'E     ./setup.py:52:2: W292 no newline at end of file\n'}
+[1.864655] (robot_livreur) StdoutLine: {'line': b'E     ./test/test_dijkstra_navigator.py:14:1: I101 Imported names are in the wrong order. Should be create_nav_path, DijkstraNavigator, occupancy_grid_to_map\n'}
+[1.864759] (robot_livreur) StdoutLine: {'line': b'E   assert 1 == 0\n'}
+[1.864853] (robot_livreur) StdoutLine: {'line': b'----------------------------- Captured stdout call -----------------------------\n'}
+[1.864952] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.865037] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable\n'}
+[1.865146] (robot_livreur) StdoutLine: {'line': b'from launch.actions import (\n'}
+[1.865250] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.865373] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.865499] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred\n'}
+[1.865598] (robot_livreur) StdoutLine: {'line': b'    robot_livreur_dir = get_package_share_directory("robot_livreur")\n'}
+[1.865692] (robot_livreur) StdoutLine: {'line': b'                                                    ^\n'}
+[1.865794] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.865905] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred\n'}
+[1.865992] (robot_livreur) StdoutLine: {'line': b'    ros_gz_sim_dir = get_package_share_directory("ros_gz_sim")\n'}
+[1.866076] (robot_livreur) StdoutLine: {'line': b'                                                 ^\n'}
+[1.866166] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.866308] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred\n'}
+[1.866414] (robot_livreur) StdoutLine: {'line': b'    turtlebot3_gazebo_dir = get_package_share_directory("turtlebot3_gazebo")\n'}
+[1.866521] (robot_livreur) StdoutLine: {'line': b'                                                        ^\n'}
+[1.866670] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.866769] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred\n'}
+[1.866872] (robot_livreur) StdoutLine: {'line': b'    cartographer_dir = get_package_share_directory("turtlebot3_cartographer")\n'}
+[1.866959] (robot_livreur) StdoutLine: {'line': b'                                                   ^\n'}
+[1.867067] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.867164] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.867279] (robot_livreur) StdoutLine: {'line': b'        "config",\n'}
+[1.867414] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.867505] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.867602] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.867708] (robot_livreur) StdoutLine: {'line': b'        "robot_livreur.rviz"\n'}
+[1.867809] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.867895] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.867993] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.868103] (robot_livreur) StdoutLine: {'line': b'        "worlds",\n'}
+[1.868212] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.868313] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.868560] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.868763] (robot_livreur) StdoutLine: {'line': b'        "delivery_world.sdf"\n'}
+[1.868950] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.869066] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.869231] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.869517] (robot_livreur) StdoutLine: {'line': b'        "models",\n'}
+[1.869691] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.869875] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.870149] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.870409] (robot_livreur) StdoutLine: {'line': b'        "turtlebot3_burger",\n'}
+[1.870561] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.870782] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.870874] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.870953] (robot_livreur) StdoutLine: {'line': b'        "model.sdf"\n'}
+[1.871076] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.871224] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.871308] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred\n'}
+[1.871420] (robot_livreur) StdoutLine: {'line': b'    use_sim_time = LaunchConfiguration("use_sim_time")\n'}
+[1.871495] (robot_livreur) StdoutLine: {'line': b'                                       ^\n'}
+[1.871572] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.871649] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.871739] (robot_livreur) StdoutLine: {'line': b'        name="TURTLEBOT3_MODEL",\n'}
+[1.871819] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.871891] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.871965] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.872057] (robot_livreur) StdoutLine: {'line': b'        value="burger"\n'}
+[1.872144] (robot_livreur) StdoutLine: {'line': b'              ^\n'}
+[1.872229] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.872341] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.872440] (robot_livreur) StdoutLine: {'line': b'        name="GZ_SIM_RESOURCE_PATH",\n'}
+[1.872529] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.872612] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.872692] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred\n'}
+[1.872796] (robot_livreur) StdoutLine: {'line': b'        value=os.path.join(turtlebot3_gazebo_dir, "models")\n'}
+[1.872909] (robot_livreur) StdoutLine: {'line': b'                                                  ^\n'}
+[1.873009] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.873098] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.873185] (robot_livreur) StdoutLine: {'line': b'                "launch",\n'}
+[1.873299] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.873399] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.873495] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.873574] (robot_livreur) StdoutLine: {'line': b'                "gz_sim.launch.py"\n'}
+[1.873653] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.873732] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.873875] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.873965] (robot_livreur) StdoutLine: {'line': b'            "gz_args": f"-r {world_file}",\n'}
+[1.874041] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.874132] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.874239] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred\n'}
+[1.874339] (robot_livreur) StdoutLine: {'line': b'            "gz_args": f"-r {world_file}",\n'}
+[1.874427] (robot_livreur) StdoutLine: {'line': b'                       ^\n'}
+[1.874504] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.874592] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.874682] (robot_livreur) StdoutLine: {'line': b'            "on_exit_shutdown": "true"\n'}
+[1.874776] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.874860] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.874939] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.875030] (robot_livreur) StdoutLine: {'line': b'            "on_exit_shutdown": "true"\n'}
+[1.875110] (robot_livreur) StdoutLine: {'line': b'                                ^\n'}
+[1.875203] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.875290] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.875402] (robot_livreur) StdoutLine: {'line': b'        package="ros_gz_sim",\n'}
+[1.875502] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.875578] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.875658] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.875746] (robot_livreur) StdoutLine: {'line': b'        executable="create",\n'}
+[1.875860] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.875959] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.876056] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.876154] (robot_livreur) StdoutLine: {'line': b'            "-name", "burger",\n'}
+[1.876248] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.876347] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.876454] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred\n'}
+[1.876566] (robot_livreur) StdoutLine: {'line': b'            "-name", "burger",\n'}
+[1.876668] (robot_livreur) StdoutLine: {'line': b'                     ^\n'}
+[1.876774] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.876882] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.877034] (robot_livreur) StdoutLine: {'line': b'            "-file", robot_model_file,\n'}
+[1.877126] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.877215] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.877298] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.877395] (robot_livreur) StdoutLine: {'line': b'            "-x", "-4.0",\n'}
+[1.877473] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.877605] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.877722] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.877861] (robot_livreur) StdoutLine: {'line': b'            "-x", "-4.0",\n'}
+[1.877941] (robot_livreur) StdoutLine: {'line': b'                  ^\n'}
+[1.878011] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.878116] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.878226] (robot_livreur) StdoutLine: {'line': b'            "-y", "-3.0",\n'}
+[1.878359] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.878447] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.878526] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.878615] (robot_livreur) StdoutLine: {'line': b'            "-y", "-3.0",\n'}
+[1.878693] (robot_livreur) StdoutLine: {'line': b'                  ^\n'}
+[1.878776] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.878876] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.878995] (robot_livreur) StdoutLine: {'line': b'            "-z", "0.1"\n'}
+[1.879096] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.879190] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.879273] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.879363] (robot_livreur) StdoutLine: {'line': b'            "-z", "0.1"\n'}
+[1.879456] (robot_livreur) StdoutLine: {'line': b'                  ^\n'}
+[1.879581] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.879684] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.879786] (robot_livreur) StdoutLine: {'line': b'        output="screen"\n'}
+[1.879882] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.879988] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.880107] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.880229] (robot_livreur) StdoutLine: {'line': b'                "launch",\n'}
+[1.880351] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.880483] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.880626] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.880770] (robot_livreur) StdoutLine: {'line': b'                "robot_state_publisher.launch.py"\n'}
+[1.880910] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.881039] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.881219] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.881344] (robot_livreur) StdoutLine: {'line': b'            "use_sim_time": use_sim_time,\n'}
+[1.881489] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.881637] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.881787] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.881908] (robot_livreur) StdoutLine: {'line': b'            "use_rviz": "false"\n'}
+[1.882031] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.882160] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.882380] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.882504] (robot_livreur) StdoutLine: {'line': b'            "use_rviz": "false"\n'}
+[1.882617] (robot_livreur) StdoutLine: {'line': b'                        ^\n'}
+[1.882730] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.882845] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.882970] (robot_livreur) StdoutLine: {'line': b'        package="rviz2",\n'}
+[1.883087] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.883206] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.883319] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.883436] (robot_livreur) StdoutLine: {'line': b'        executable="rviz2",\n'}
+[1.883600] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.883720] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.883836] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.883951] (robot_livreur) StdoutLine: {'line': b'        arguments=["-d", rviz_config_file],\n'}
+[1.884065] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.884180] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.884296] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.884413] (robot_livreur) StdoutLine: {'line': b'            {"use_sim_time": use_sim_time}\n'}
+[1.884533] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.884645] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.884757] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.884867] (robot_livreur) StdoutLine: {'line': b'        output="screen"\n'}
+[1.884974] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.885070] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.885164] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.885255] (robot_livreur) StdoutLine: {'line': b'        package="ros_gz_bridge",\n'}
+[1.885349] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.885440] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.885551] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.885649] (robot_livreur) StdoutLine: {'line': b'        executable="parameter_bridge",\n'}
+[1.885745] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.885836] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.885927] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.886020] (robot_livreur) StdoutLine: {'line': b'            "/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock",\n'}
+[1.886139] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.886287] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.886388] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.886481] (robot_livreur) StdoutLine: {'line': b'            "/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist",\n'}
+[1.886574] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.886665] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.886757] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.886877] (robot_livreur) StdoutLine: {'line': b'            "/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan",\n'}
+[1.886967] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.887059] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.887150] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.887240] (robot_livreur) StdoutLine: {'line': b'            "/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry",\n'}
+[1.887334] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.887427] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.887520] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.887632] (robot_livreur) StdoutLine: {'line': b'            "/tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V"\n'}
+[1.887723] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.887813] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.887929] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.888046] (robot_livreur) StdoutLine: {'line': b'            {"use_sim_time": use_sim_time}\n'}
+[1.888143] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.888328] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.888521] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.888753] (robot_livreur) StdoutLine: {'line': b'        output="screen"\n'}
+[1.888904] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.889082] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.889181] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.889290] (robot_livreur) StdoutLine: {'line': b'                "launch",\n'}
+[1.889483] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.889594] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.889702] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.889818] (robot_livreur) StdoutLine: {'line': b'                "cartographer.launch.py"\n'}
+[1.889943] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.890122] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.890254] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.890463] (robot_livreur) StdoutLine: {'line': b'            "use_sim_time": use_sim_time\n'}
+[1.890584] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.890724] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.890860] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.890972] (robot_livreur) StdoutLine: {'line': b'            "use_sim_time",\n'}
+[1.891071] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.891217] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.891356] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.891467] (robot_livreur) StdoutLine: {'line': b'            default_value="true"\n'}
+[1.891578] (robot_livreur) StdoutLine: {'line': b'                          ^\n'}
+[1.891693] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.891805] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/launch/simulation.launch.py:189:7: W292 no newline at end of file\n'}
+[1.891956] (robot_livreur) StdoutLine: {'line': b'    ])      ^\n'}
+[1.892067] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.892148] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/prefix_override/sitecustomize.py:4:100: E501 line too long (101 > 99 characters)\n'}
+[1.892226] (robot_livreur) StdoutLine: {'line': b"    sys.prefix = sys.exec_prefix = '/home/manou/robot_livreur_ws/src/robotique/install/robot_livreur'\n"}
+[1.892415] (robot_livreur) StdoutLine: {'line': b'                                                                                                   ^\n'}
+[1.892575] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.892788] (robot_livreur) StdoutLine: {'line': b"./build/robot_livreur/setup.py:2:1: I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.\n"}
+[1.892944] (robot_livreur) StdoutLine: {'line': b'import os\n'}
+[1.893048] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.893166] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.893262] (robot_livreur) StdoutLine: {'line': b"./build/robot_livreur/setup.py:2:1: I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.\n"}
+[1.893407] (robot_livreur) StdoutLine: {'line': b'import os\n'}
+[1.893580] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.893723] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.893866] (robot_livreur) StdoutLine: {'line': b"./build/robot_livreur/setup.py:3:1: I100 Import statements are in the wrong order. 'from glob import glob' should be before 'import os'\n"}
+[1.894034] (robot_livreur) StdoutLine: {'line': b'from glob import glob\n'}
+[1.894174] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.894350] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.894525] (robot_livreur) StdoutLine: {'line': b'./build/robot_livreur/setup.py:52:2: W292 no newline at end of file\n'}
+[1.894633] (robot_livreur) StdoutLine: {'line': b') ^\n'}
+[1.894721] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.894805] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable\n'}
+[1.894968] (robot_livreur) StdoutLine: {'line': b'from launch.actions import (\n'}
+[1.895097] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.895180] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.895267] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred\n'}
+[1.895371] (robot_livreur) StdoutLine: {'line': b'    robot_livreur_dir = get_package_share_directory("robot_livreur")\n'}
+[1.895493] (robot_livreur) StdoutLine: {'line': b'                                                    ^\n'}
+[1.895643] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.895767] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred\n'}
+[1.895888] (robot_livreur) StdoutLine: {'line': b'    ros_gz_sim_dir = get_package_share_directory("ros_gz_sim")\n'}
+[1.896107] (robot_livreur) StdoutLine: {'line': b'                                                 ^\n'}
+[1.896270] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.896392] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred\n'}
+[1.896552] (robot_livreur) StdoutLine: {'line': b'    turtlebot3_gazebo_dir = get_package_share_directory("turtlebot3_gazebo")\n'}
+[1.896666] (robot_livreur) StdoutLine: {'line': b'                                                        ^\n'}
+[1.896770] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.896873] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred\n'}
+[1.897136] (robot_livreur) StdoutLine: {'line': b'    cartographer_dir = get_package_share_directory("turtlebot3_cartographer")\n'}
+[1.897274] (robot_livreur) StdoutLine: {'line': b'                                                   ^\n'}
+[1.897401] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.897535] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.897669] (robot_livreur) StdoutLine: {'line': b'        "config",\n'}
+[1.897792] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.897900] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.898008] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.898125] (robot_livreur) StdoutLine: {'line': b'        "robot_livreur.rviz"\n'}
+[1.898313] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.898434] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.898538] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.898664] (robot_livreur) StdoutLine: {'line': b'        "worlds",\n'}
+[1.898738] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.898835] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.898958] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.899069] (robot_livreur) StdoutLine: {'line': b'        "delivery_world.sdf"\n'}
+[1.899154] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.899239] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.899365] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.899479] (robot_livreur) StdoutLine: {'line': b'        "models",\n'}
+[1.899580] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.899672] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.899761] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.899882] (robot_livreur) StdoutLine: {'line': b'        "turtlebot3_burger",\n'}
+[1.899973] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.900081] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.900199] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.900307] (robot_livreur) StdoutLine: {'line': b'        "model.sdf"\n'}
+[1.900464] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.900556] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.900687] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred\n'}
+[1.900815] (robot_livreur) StdoutLine: {'line': b'    use_sim_time = LaunchConfiguration("use_sim_time")\n'}
+[1.900907] (robot_livreur) StdoutLine: {'line': b'                                       ^\n'}
+[1.900997] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.901091] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.901185] (robot_livreur) StdoutLine: {'line': b'        name="TURTLEBOT3_MODEL",\n'}
+[1.901277] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.901365] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.901455] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.901579] (robot_livreur) StdoutLine: {'line': b'        value="burger"\n'}
+[1.901674] (robot_livreur) StdoutLine: {'line': b'              ^\n'}
+[1.901766] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.901888] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.901983] (robot_livreur) StdoutLine: {'line': b'        name="GZ_SIM_RESOURCE_PATH",\n'}
+[1.902076] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.902167] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.902318] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred\n'}
+[1.902411] (robot_livreur) StdoutLine: {'line': b'        value=os.path.join(turtlebot3_gazebo_dir, "models")\n'}
+[1.902501] (robot_livreur) StdoutLine: {'line': b'                                                  ^\n'}
+[1.902596] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.902707] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.902803] (robot_livreur) StdoutLine: {'line': b'                "launch",\n'}
+[1.902897] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.903011] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.903106] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.903201] (robot_livreur) StdoutLine: {'line': b'                "gz_sim.launch.py"\n'}
+[1.903296] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.903390] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.903483] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.903590] (robot_livreur) StdoutLine: {'line': b'            "gz_args": f"-r {world_file}",\n'}
+[1.903689] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.903779] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.903871] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred\n'}
+[1.903966] (robot_livreur) StdoutLine: {'line': b'            "gz_args": f"-r {world_file}",\n'}
+[1.904062] (robot_livreur) StdoutLine: {'line': b'                       ^\n'}
+[1.904157] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.904249] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.904339] (robot_livreur) StdoutLine: {'line': b'            "on_exit_shutdown": "true"\n'}
+[1.904427] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.904518] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.904609] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.904726] (robot_livreur) StdoutLine: {'line': b'            "on_exit_shutdown": "true"\n'}
+[1.904821] (robot_livreur) StdoutLine: {'line': b'                                ^\n'}
+[1.904912] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.905008] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.905102] (robot_livreur) StdoutLine: {'line': b'        package="ros_gz_sim",\n'}
+[1.905195] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.905289] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.905379] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.905473] (robot_livreur) StdoutLine: {'line': b'        executable="create",\n'}
+[1.905565] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.905657] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.905752] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.905846] (robot_livreur) StdoutLine: {'line': b'            "-name", "burger",\n'}
+[1.905938] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.906029] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.906122] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred\n'}
+[1.906241] (robot_livreur) StdoutLine: {'line': b'            "-name", "burger",\n'}
+[1.906370] (robot_livreur) StdoutLine: {'line': b'                     ^\n'}
+[1.906465] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.906556] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.906649] (robot_livreur) StdoutLine: {'line': b'            "-file", robot_model_file,\n'}
+[1.906758] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.906868] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.906961] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.907050] (-) TimerEvent: {}
+[1.907068] (robot_livreur) StdoutLine: {'line': b'            "-x", "-4.0",\n'}
+[1.907157] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.907248] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.907339] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.907429] (robot_livreur) StdoutLine: {'line': b'            "-x", "-4.0",\n'}
+[1.907520] (robot_livreur) StdoutLine: {'line': b'                  ^\n'}
+[1.907611] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.907700] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.907793] (robot_livreur) StdoutLine: {'line': b'            "-y", "-3.0",\n'}
+[1.907884] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.908081] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.908175] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.908299] (robot_livreur) StdoutLine: {'line': b'            "-y", "-3.0",\n'}
+[1.908447] (robot_livreur) StdoutLine: {'line': b'                  ^\n'}
+[1.908615] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.908699] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.908775] (robot_livreur) StdoutLine: {'line': b'            "-z", "0.1"\n'}
+[1.908962] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.909160] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.909300] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.909411] (robot_livreur) StdoutLine: {'line': b'            "-z", "0.1"\n'}
+[1.909517] (robot_livreur) StdoutLine: {'line': b'                  ^\n'}
+[1.909628] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.909766] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.909911] (robot_livreur) StdoutLine: {'line': b'        output="screen"\n'}
+[1.910046] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.910181] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.910378] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.910524] (robot_livreur) StdoutLine: {'line': b'                "launch",\n'}
+[1.910724] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.910851] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.911027] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.911244] (robot_livreur) StdoutLine: {'line': b'                "robot_state_publisher.launch.py"\n'}
+[1.911373] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.911542] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.911692] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.911813] (robot_livreur) StdoutLine: {'line': b'            "use_sim_time": use_sim_time,\n'}
+[1.912034] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.912175] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.912310] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.912534] (robot_livreur) StdoutLine: {'line': b'            "use_rviz": "false"\n'}
+[1.912679] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.912789] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.912928] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.913022] (robot_livreur) StdoutLine: {'line': b'            "use_rviz": "false"\n'}
+[1.913109] (robot_livreur) StdoutLine: {'line': b'                        ^\n'}
+[1.913222] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.913306] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.913436] (robot_livreur) StdoutLine: {'line': b'        package="rviz2",\n'}
+[1.913608] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.913784] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.913904] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.914020] (robot_livreur) StdoutLine: {'line': b'        executable="rviz2",\n'}
+[1.914178] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.914464] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.914626] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.914753] (robot_livreur) StdoutLine: {'line': b'        arguments=["-d", rviz_config_file],\n'}
+[1.914923] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.915045] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.915183] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.915303] (robot_livreur) StdoutLine: {'line': b'            {"use_sim_time": use_sim_time}\n'}
+[1.915414] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.915508] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.915601] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.915692] (robot_livreur) StdoutLine: {'line': b'        output="screen"\n'}
+[1.915793] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.915921] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.916010] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.916096] (robot_livreur) StdoutLine: {'line': b'        package="ros_gz_bridge",\n'}
+[1.916194] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.916285] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.916362] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.916466] (robot_livreur) StdoutLine: {'line': b'        executable="parameter_bridge",\n'}
+[1.916572] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.916653] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.916737] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.916814] (robot_livreur) StdoutLine: {'line': b'            "/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock",\n'}
+[1.916906] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.916998] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.917101] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.917260] (robot_livreur) StdoutLine: {'line': b'            "/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist",\n'}
+[1.917356] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.917457] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.917542] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.917639] (robot_livreur) StdoutLine: {'line': b'            "/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan",\n'}
+[1.917743] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.917844] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.917942] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.918034] (robot_livreur) StdoutLine: {'line': b'            "/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry",\n'}
+[1.918136] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.918254] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.918365] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.918459] (robot_livreur) StdoutLine: {'line': b'            "/tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V"\n'}
+[1.918556] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.918656] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.918757] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.918877] (robot_livreur) StdoutLine: {'line': b'            {"use_sim_time": use_sim_time}\n'}
+[1.918971] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.919072] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.919195] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.919284] (robot_livreur) StdoutLine: {'line': b'        output="screen"\n'}
+[1.919361] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.919472] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.919577] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.919656] (robot_livreur) StdoutLine: {'line': b'                "launch",\n'}
+[1.919739] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.919809] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.919882] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.919951] (robot_livreur) StdoutLine: {'line': b'                "cartographer.launch.py"\n'}
+[1.920024] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.920091] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.920157] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.920237] (robot_livreur) StdoutLine: {'line': b'            "use_sim_time": use_sim_time\n'}
+[1.920312] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.920385] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.920474] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.920557] (robot_livreur) StdoutLine: {'line': b'            "use_sim_time",\n'}
+[1.920631] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.920715] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.920826] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.920951] (robot_livreur) StdoutLine: {'line': b'            default_value="true"\n'}
+[1.921063] (robot_livreur) StdoutLine: {'line': b'                          ^\n'}
+[1.921188] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.921275] (robot_livreur) StdoutLine: {'line': b'./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:189:7: W292 no newline at end of file\n'}
+[1.921346] (robot_livreur) StdoutLine: {'line': b'    ])      ^\n'}
+[1.921429] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.921531] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable\n'}
+[1.921624] (robot_livreur) StdoutLine: {'line': b'from launch.actions import (\n'}
+[1.921708] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.921775] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.921859] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred\n'}
+[1.921940] (robot_livreur) StdoutLine: {'line': b'    robot_livreur_dir = get_package_share_directory("robot_livreur")\n'}
+[1.922037] (robot_livreur) StdoutLine: {'line': b'                                                    ^\n'}
+[1.922119] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.922242] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred\n'}
+[1.922346] (robot_livreur) StdoutLine: {'line': b'    ros_gz_sim_dir = get_package_share_directory("ros_gz_sim")\n'}
+[1.922449] (robot_livreur) StdoutLine: {'line': b'                                                 ^\n'}
+[1.922547] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.922631] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred\n'}
+[1.922716] (robot_livreur) StdoutLine: {'line': b'    turtlebot3_gazebo_dir = get_package_share_directory("turtlebot3_gazebo")\n'}
+[1.922803] (robot_livreur) StdoutLine: {'line': b'                                                        ^\n'}
+[1.922887] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.922972] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred\n'}
+[1.923055] (robot_livreur) StdoutLine: {'line': b'    cartographer_dir = get_package_share_directory("turtlebot3_cartographer")\n'}
+[1.923163] (robot_livreur) StdoutLine: {'line': b'                                                   ^\n'}
+[1.923286] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.923382] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.923497] (robot_livreur) StdoutLine: {'line': b'        "config",\n'}
+[1.923605] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.923719] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.923828] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.923918] (robot_livreur) StdoutLine: {'line': b'        "robot_livreur.rviz"\n'}
+[1.923999] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.924084] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.924153] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.924241] (robot_livreur) StdoutLine: {'line': b'        "worlds",\n'}
+[1.924322] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.924395] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.924480] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.924599] (robot_livreur) StdoutLine: {'line': b'        "delivery_world.sdf"\n'}
+[1.924699] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.924803] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.924913] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.925004] (robot_livreur) StdoutLine: {'line': b'        "models",\n'}
+[1.925093] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.925209] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.925302] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.925393] (robot_livreur) StdoutLine: {'line': b'        "turtlebot3_burger",\n'}
+[1.925485] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.925581] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.925677] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred\n'}
+[1.925767] (robot_livreur) StdoutLine: {'line': b'        "model.sdf"\n'}
+[1.925857] (robot_livreur) StdoutLine: {'line': b'        ^\n'}
+[1.925950] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.926045] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred\n'}
+[1.926144] (robot_livreur) StdoutLine: {'line': b'    use_sim_time = LaunchConfiguration("use_sim_time")\n'}
+[1.926255] (robot_livreur) StdoutLine: {'line': b'                                       ^\n'}
+[1.926370] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.926483] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.926560] (robot_livreur) StdoutLine: {'line': b'        name="TURTLEBOT3_MODEL",\n'}
+[1.926654] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.926746] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.926840] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.927082] (robot_livreur) StdoutLine: {'line': b'        value="burger"\n'}
+[1.927234] (robot_livreur) StdoutLine: {'line': b'              ^\n'}
+[1.927375] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.927476] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.927589] (robot_livreur) StdoutLine: {'line': b'        name="GZ_SIM_RESOURCE_PATH",\n'}
+[1.927701] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.927841] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.927985] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred\n'}
+[1.928136] (robot_livreur) StdoutLine: {'line': b'        value=os.path.join(turtlebot3_gazebo_dir, "models")\n'}
+[1.928272] (robot_livreur) StdoutLine: {'line': b'                                                  ^\n'}
+[1.928489] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.928596] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.928688] (robot_livreur) StdoutLine: {'line': b'                "launch",\n'}
+[1.928885] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.928976] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.929078] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.929191] (robot_livreur) StdoutLine: {'line': b'                "gz_sim.launch.py"\n'}
+[1.929315] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.929438] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.929577] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.929725] (robot_livreur) StdoutLine: {'line': b'            "gz_args": f"-r {world_file}",\n'}
+[1.929857] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.929992] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.930082] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred\n'}
+[1.930233] (robot_livreur) StdoutLine: {'line': b'            "gz_args": f"-r {world_file}",\n'}
+[1.930369] (robot_livreur) StdoutLine: {'line': b'                       ^\n'}
+[1.930480] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.930574] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.930679] (robot_livreur) StdoutLine: {'line': b'            "on_exit_shutdown": "true"\n'}
+[1.930772] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.930869] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.931011] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.931246] (robot_livreur) StdoutLine: {'line': b'            "on_exit_shutdown": "true"\n'}
+[1.931412] (robot_livreur) StdoutLine: {'line': b'                                ^\n'}
+[1.931516] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.931719] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.931844] (robot_livreur) StdoutLine: {'line': b'        package="ros_gz_sim",\n'}
+[1.932024] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.932216] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.932391] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.932528] (robot_livreur) StdoutLine: {'line': b'        executable="create",\n'}
+[1.932738] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.932866] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.932999] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.933123] (robot_livreur) StdoutLine: {'line': b'            "-name", "burger",\n'}
+[1.933249] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.933372] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.933494] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred\n'}
+[1.933619] (robot_livreur) StdoutLine: {'line': b'            "-name", "burger",\n'}
+[1.933733] (robot_livreur) StdoutLine: {'line': b'                     ^\n'}
+[1.933857] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.933977] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.934092] (robot_livreur) StdoutLine: {'line': b'            "-file", robot_model_file,\n'}
+[1.934245] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.934419] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.934532] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.934648] (robot_livreur) StdoutLine: {'line': b'            "-x", "-4.0",\n'}
+[1.934759] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.934869] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.934975] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.935091] (robot_livreur) StdoutLine: {'line': b'            "-x", "-4.0",\n'}
+[1.935201] (robot_livreur) StdoutLine: {'line': b'                  ^\n'}
+[1.935419] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.935547] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.935679] (robot_livreur) StdoutLine: {'line': b'            "-y", "-3.0",\n'}
+[1.935804] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.935931] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.936051] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.936168] (robot_livreur) StdoutLine: {'line': b'            "-y", "-3.0",\n'}
+[1.936269] (robot_livreur) StdoutLine: {'line': b'                  ^\n'}
+[1.936398] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.936510] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.936627] (robot_livreur) StdoutLine: {'line': b'            "-z", "0.1"\n'}
+[1.936736] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.936837] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.936942] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred\n'}
+[1.937050] (robot_livreur) StdoutLine: {'line': b'            "-z", "0.1"\n'}
+[1.937142] (robot_livreur) StdoutLine: {'line': b'                  ^\n'}
+[1.937226] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.937311] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.937415] (robot_livreur) StdoutLine: {'line': b'        output="screen"\n'}
+[1.937510] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.937626] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.937736] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.937827] (robot_livreur) StdoutLine: {'line': b'                "launch",\n'}
+[1.937916] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.938021] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.938130] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.938236] (robot_livreur) StdoutLine: {'line': b'                "robot_state_publisher.launch.py"\n'}
+[1.938358] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.938448] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.938539] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.938647] (robot_livreur) StdoutLine: {'line': b'            "use_sim_time": use_sim_time,\n'}
+[1.938750] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.938861] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.939000] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.939110] (robot_livreur) StdoutLine: {'line': b'            "use_rviz": "false"\n'}
+[1.939252] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.939361] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.939470] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.939568] (robot_livreur) StdoutLine: {'line': b'            "use_rviz": "false"\n'}
+[1.939669] (robot_livreur) StdoutLine: {'line': b'                        ^\n'}
+[1.939776] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.939892] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.939988] (robot_livreur) StdoutLine: {'line': b'        package="rviz2",\n'}
+[1.940084] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.940165] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.940260] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.940341] (robot_livreur) StdoutLine: {'line': b'        executable="rviz2",\n'}
+[1.940416] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.940488] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.940566] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.940670] (robot_livreur) StdoutLine: {'line': b'        arguments=["-d", rviz_config_file],\n'}
+[1.940759] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.940863] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.940951] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.941052] (robot_livreur) StdoutLine: {'line': b'            {"use_sim_time": use_sim_time}\n'}
+[1.941159] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.941300] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.941419] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.941543] (robot_livreur) StdoutLine: {'line': b'        output="screen"\n'}
+[1.941649] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.941753] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.941833] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.941924] (robot_livreur) StdoutLine: {'line': b'        package="ros_gz_bridge",\n'}
+[1.942025] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.942130] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.942307] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred\n'}
+[1.942460] (robot_livreur) StdoutLine: {'line': b'        executable="parameter_bridge",\n'}
+[1.942541] (robot_livreur) StdoutLine: {'line': b'                   ^\n'}
+[1.942647] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.942757] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.942864] (robot_livreur) StdoutLine: {'line': b'            "/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock",\n'}
+[1.942970] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.943065] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.943140] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.943220] (robot_livreur) StdoutLine: {'line': b'            "/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist",\n'}
+[1.943320] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.943409] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.943491] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.943580] (robot_livreur) StdoutLine: {'line': b'            "/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan",\n'}
+[1.943675] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.943784] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.943872] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.943951] (robot_livreur) StdoutLine: {'line': b'            "/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry",\n'}
+[1.944030] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.944131] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.944216] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.944309] (robot_livreur) StdoutLine: {'line': b'            "/tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V"\n'}
+[1.944388] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.944485] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.944585] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred\n'}
+[1.944694] (robot_livreur) StdoutLine: {'line': b'            {"use_sim_time": use_sim_time}\n'}
+[1.944804] (robot_livreur) StdoutLine: {'line': b'             ^\n'}
+[1.944912] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.945039] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.945148] (robot_livreur) StdoutLine: {'line': b'        output="screen"\n'}
+[1.945256] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.945337] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.945430] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.945546] (robot_livreur) StdoutLine: {'line': b'                "launch",\n'}
+[1.945656] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.945765] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.945872] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.945981] (robot_livreur) StdoutLine: {'line': b'                "cartographer.launch.py"\n'}
+[1.946090] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.946191] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.946319] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.946428] (robot_livreur) StdoutLine: {'line': b'            "use_sim_time": use_sim_time\n'}
+[1.946542] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.946630] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.946720] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.946817] (robot_livreur) StdoutLine: {'line': b'            "use_sim_time",\n'}
+[1.946909] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.947003] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.947089] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.947183] (robot_livreur) StdoutLine: {'line': b'            default_value="true"\n'}
+[1.947281] (robot_livreur) StdoutLine: {'line': b'                          ^\n'}
+[1.947382] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.947493] (robot_livreur) StdoutLine: {'line': b'./launch/simulation.launch.py:189:7: W292 no newline at end of file\n'}
+[1.947598] (robot_livreur) StdoutLine: {'line': b'    ])      ^\n'}
+[1.947707] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.947815] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:1:1: D205 1 blank line required between summary line and description\n'}
+[1.947918] (robot_livreur) StdoutLine: {'line': b'"""\n'}
+[1.948003] (robot_livreur) StdoutLine: {'line': b'Algorithme de Dijkstra pour la planification\n'}
+[1.948104] (robot_livreur) StdoutLine: {'line': b"de chemin d'un robot mobile.\n"}
+[1.948210] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.948295] (robot_livreur) StdoutLine: {'line': b'Convention de la grille :\n'}
+[1.948377] (robot_livreur) StdoutLine: {'line': b'    0 : cellule libre\n'}
+[1.948467] (robot_livreur) StdoutLine: {'line': b'    1 : cellule occup\xc3\xa9e\n'}
+[1.948571] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.948665] (robot_livreur) StdoutLine: {'line': b'Les coordonn\xc3\xa9es sont repr\xc3\xa9sent\xc3\xa9es par (x, y).\n'}
+[1.948755] (robot_livreur) StdoutLine: {'line': b'La grille est index\xc3\xa9e sous la forme grid[y][x].\n'}
+[1.948868] (robot_livreur) StdoutLine: {'line': b'"""\n'}
+[1.948967] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.949090] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.949162] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:1:1: D400 First line should end with a period\n'}
+[1.949254] (robot_livreur) StdoutLine: {'line': b'"""\n'}
+[1.949348] (robot_livreur) StdoutLine: {'line': b'Algorithme de Dijkstra pour la planification\n'}
+[1.949438] (robot_livreur) StdoutLine: {'line': b"de chemin d'un robot mobile.\n"}
+[1.949521] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.949645] (robot_livreur) StdoutLine: {'line': b'Convention de la grille :\n'}
+[1.949775] (robot_livreur) StdoutLine: {'line': b'    0 : cellule libre\n'}
+[1.949875] (robot_livreur) StdoutLine: {'line': b'    1 : cellule occup\xc3\xa9e\n'}
+[1.950078] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.950164] (robot_livreur) StdoutLine: {'line': b'Les coordonn\xc3\xa9es sont repr\xc3\xa9sent\xc3\xa9es par (x, y).\n'}
+[1.950334] (robot_livreur) StdoutLine: {'line': b'La grille est index\xc3\xa9e sous la forme grid[y][x].\n'}
+[1.950437] (robot_livreur) StdoutLine: {'line': b'"""\n'}
+[1.950567] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.950675] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.950815] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:70:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.950958] (robot_livreur) StdoutLine: {'line': b'            raise ValueError("La grille est vide.")\n'}
+[1.951040] (robot_livreur) StdoutLine: {'line': b'                             ^\n'}
+[1.951140] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.951224] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:76:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.951308] (robot_livreur) StdoutLine: {'line': b'            raise ValueError("La grille doit \xc3\xaatre rectangulaire.")\n'}
+[1.951392] (robot_livreur) StdoutLine: {'line': b'                             ^\n'}
+[1.951484] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.951609] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:84:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.951713] (robot_livreur) StdoutLine: {'line': b'                "Les cellules doivent contenir uniquement 0 ou 1."\n'}
+[1.951803] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.951886] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.951987] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:98:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.952093] (robot_livreur) StdoutLine: {'line': b'            raise ValueError("Le d\xc3\xa9part est hors de la grille.")\n'}
+[1.952198] (robot_livreur) StdoutLine: {'line': b'                             ^\n'}
+[1.952305] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.952425] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:101:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.952578] (robot_livreur) StdoutLine: {'line': b'            raise ValueError("La destination est hors de la grille.")\n'}
+[1.952828] (robot_livreur) StdoutLine: {'line': b'                             ^\n'}
+[1.952948] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.953051] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:104:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.953162] (robot_livreur) StdoutLine: {'line': b'            raise ValueError("Le point de d\xc3\xa9part est un obstacle.")\n'}
+[1.953315] (robot_livreur) StdoutLine: {'line': b'                             ^\n'}
+[1.953540] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.953755] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:107:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.953868] (robot_livreur) StdoutLine: {'line': b'            raise ValueError("La destination est un obstacle.")\n'}
+[1.953979] (robot_livreur) StdoutLine: {'line': b'                             ^\n'}
+[1.954082] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.954169] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:188:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.954321] (robot_livreur) StdoutLine: {'line': b'                    float("inf")\n'}
+[1.954447] (robot_livreur) StdoutLine: {'line': b'                          ^\n'}
+[1.954555] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.954655] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:242:10: W292 no newline at end of file\n'}
+[1.954775] (robot_livreur) StdoutLine: {'line': b'        )         ^\n'}
+[1.954865] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.954947] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:18:1: I101 Imported names are in the wrong order. Should be cos, floor, sin\n'}
+[1.955028] (robot_livreur) StdoutLine: {'line': b'from math import cos, sin, floor\n'}
+[1.955116] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.955191] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.955278] (robot_livreur) StdoutLine: {'line': b"./robot_livreur/planner/map_loader.py:18:1: I100 Import statements are in the wrong order. 'from math import cos, sin, floor' should be before 'from pathlib import Path'\n"}
+[1.955383] (robot_livreur) StdoutLine: {'line': b'from math import cos, sin, floor\n'}
+[1.955481] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.955567] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.955678] (robot_livreur) StdoutLine: {'line': b"./robot_livreur/planner/map_loader.py:21:1: I100 Import statements are in the wrong order. 'from PIL import Image' should be before 'import yaml'\n"}
+[1.955766] (robot_livreur) StdoutLine: {'line': b'from PIL import Image\n'}
+[1.955846] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.955936] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.956018] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:45:1: D202 No blank lines allowed after function docstring\n'}
+[1.956107] (robot_livreur) StdoutLine: {'line': b'        """\n'}
+[1.956200] (robot_livreur) StdoutLine: {'line': b'        Convertit une position du monde r\xc3\xa9el en coordonn\xc3\xa9es de grille.\n'}
+[1.956274] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.956370] (robot_livreur) StdoutLine: {'line': b'        Coordonn\xc3\xa9es r\xc3\xa9elles : m\xc3\xa8tres\n'}
+[1.956560] (robot_livreur) StdoutLine: {'line': b'        Coordonn\xc3\xa9es de grille : pixels\n'}
+[1.956670] (robot_livreur) StdoutLine: {'line': b'        """\n'}
+[1.956759] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.956864] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.956963] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:70:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.957055] (robot_livreur) StdoutLine: {'line': b'                f"La position X={x} est hors de la carte."\n'}
+[1.957140] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.957223] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.957313] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:75:17: Q000 Double quotes found but single quotes preferred\n'}
+[1.957405] (robot_livreur) StdoutLine: {'line': b'                f"La position Y={y} est hors de la carte."\n'}
+[1.957530] (robot_livreur) StdoutLine: {'line': b'                ^\n'}
+[1.957631] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.957733] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:81:1: D200 One-line docstring should fit on one line with quotes\n'}
+[1.957813] (robot_livreur) StdoutLine: {'line': b'        """\n'}
+[1.957900] (robot_livreur) StdoutLine: {'line': b"        Convertit le centre d'une cellule en coordonn\xc3\xa9es du monde r\xc3\xa9el.\n"}
+[1.957985] (robot_livreur) StdoutLine: {'line': b'        """\n'}
+[1.958066] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.958179] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.958312] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:81:1: D202 No blank lines allowed after function docstring\n'}
+[1.958411] (robot_livreur) StdoutLine: {'line': b'        """\n'}
+[1.958524] (robot_livreur) StdoutLine: {'line': b"        Convertit le centre d'une cellule en coordonn\xc3\xa9es du monde r\xc3\xa9el.\n"}
+[1.958609] (robot_livreur) StdoutLine: {'line': b'        """\n'}
+[1.958708] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.958794] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.958882] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:86:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.958967] (robot_livreur) StdoutLine: {'line': b'            raise ValueError("Colonne hors de la carte.")\n'}
+[1.959048] (robot_livreur) StdoutLine: {'line': b'                             ^\n'}
+[1.959146] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.959250] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:89:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.959350] (robot_livreur) StdoutLine: {'line': b'            raise ValueError("Ligne hors de la carte.")\n'}
+[1.959464] (robot_livreur) StdoutLine: {'line': b'                             ^\n'}
+[1.959599] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.959713] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:115:1: D202 No blank lines allowed after function docstring\n'}
+[1.959812] (robot_livreur) StdoutLine: {'line': b'    """\n'}
+[1.959904] (robot_livreur) StdoutLine: {'line': b'    Charge une carte ROS 2 \xc3\xa0 partir de son fichier YAML.\n'}
+[1.959996] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.960083] (robot_livreur) StdoutLine: {'line': b'    Les cellules inconnues sont consid\xc3\xa9r\xc3\xa9es comme des obstacles\n'}
+[1.960221] (robot_livreur) StdoutLine: {'line': b'    par d\xc3\xa9faut pour privil\xc3\xa9gier une planification prudente.\n'}
+[1.960313] (robot_livreur) StdoutLine: {'line': b'    """\n'}
+[1.960415] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.960518] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.960634] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:126:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.960737] (robot_livreur) StdoutLine: {'line': b'            f"Fichier YAML introuvable : {yaml_path}"\n'}
+[1.960847] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.960933] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.961028] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:133:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.961114] (robot_livreur) StdoutLine: {'line': b'    with yaml_path.open("r", encoding="utf-8") as file:\n'}
+[1.961215] (robot_livreur) StdoutLine: {'line': b'                        ^\n'}
+[1.961309] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.961391] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:133:39: Q000 Double quotes found but single quotes preferred\n'}
+[1.961485] (robot_livreur) StdoutLine: {'line': b'    with yaml_path.open("r", encoding="utf-8") as file:\n'}
+[1.961583] (robot_livreur) StdoutLine: {'line': b'                                      ^\n'}
+[1.961663] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.961746] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:136:31: Q000 Double quotes found but single quotes preferred\n'}
+[1.961825] (robot_livreur) StdoutLine: {'line': b'    image_name = metadata.get("image")\n'}
+[1.961911] (robot_livreur) StdoutLine: {'line': b'                              ^\n'}
+[1.962002] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.962077] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:145:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.962191] (robot_livreur) StdoutLine: {'line': b'            f"Image de carte introuvable : {image_path}"\n'}
+[1.962335] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.962431] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.962513] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:152:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.962613] (robot_livreur) StdoutLine: {'line': b'    resolution = float(metadata["resolution"])\n'}
+[1.962713] (robot_livreur) StdoutLine: {'line': b'                                ^\n'}
+[1.962821] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.962899] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:155:26: Q000 Double quotes found but single quotes preferred\n'}
+[1.962985] (robot_livreur) StdoutLine: {'line': b'        raise ValueError("La r\xc3\xa9solution doit \xc3\xaatre positive.")\n'}
+[1.963075] (robot_livreur) StdoutLine: {'line': b'                         ^\n'}
+[1.963152] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.963233] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:157:47: Q000 Double quotes found but single quotes preferred\n'}
+[1.963322] (robot_livreur) StdoutLine: {'line': b'    origin = tuple(float(v) for v in metadata["origin"])\n'}
+[1.963421] (robot_livreur) StdoutLine: {'line': b'                                              ^\n'}
+[1.963505] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.963612] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:162:31: Q000 Double quotes found but single quotes preferred\n'}
+[1.963708] (robot_livreur) StdoutLine: {'line': b'    negate = int(metadata.get("negate", 0))\n'}
+[1.963795] (robot_livreur) StdoutLine: {'line': b'                              ^\n'}
+[1.963885] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.963982] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:165:26: Q000 Double quotes found but single quotes preferred\n'}
+[1.964099] (robot_livreur) StdoutLine: {'line': b'        raise ValueError("Le param\xc3\xa8tre negate doit \xc3\xaatre \xc3\xa9gal \xc3\xa0 0 ou 1.")\n'}
+[1.964197] (robot_livreur) StdoutLine: {'line': b'                         ^\n'}
+[1.964285] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.964367] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:167:38: Q000 Double quotes found but single quotes preferred\n'}
+[1.964467] (robot_livreur) StdoutLine: {'line': b'    occupied_thresh = float(metadata["occupied_thresh"])\n'}
+[1.964561] (robot_livreur) StdoutLine: {'line': b'                                     ^\n'}
+[1.964656] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.964735] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:168:34: Q000 Double quotes found but single quotes preferred\n'}
+[1.964828] (robot_livreur) StdoutLine: {'line': b'    free_thresh = float(metadata["free_thresh"])\n'}
+[1.964921] (robot_livreur) StdoutLine: {'line': b'                                 ^\n'}
+[1.964996] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.965088] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:173:25: Q000 Double quotes found but single quotes preferred\n'}
+[1.965177] (robot_livreur) StdoutLine: {'line': b'    mode = metadata.get("mode", "trinary")\n'}
+[1.965257] (robot_livreur) StdoutLine: {'line': b'                        ^\n'}
+[1.965351] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.965444] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:173:33: Q000 Double quotes found but single quotes preferred\n'}
+[1.965522] (robot_livreur) StdoutLine: {'line': b'    mode = metadata.get("mode", "trinary")\n'}
+[1.965617] (robot_livreur) StdoutLine: {'line': b'                                ^\n'}
+[1.965728] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.965813] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:175:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.965905] (robot_livreur) StdoutLine: {'line': b'    if mode != "trinary":\n'}
+[1.965980] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.966070] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.966166] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:178:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.966276] (robot_livreur) StdoutLine: {'line': b'            "Cette premi\xc3\xa8re version utilise le mode trinary."\n'}
+[1.966379] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.966482] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.966587] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:186:31: Q000 Double quotes found but single quotes preferred\n'}
+[1.966685] (robot_livreur) StdoutLine: {'line': b'        image = image.convert("L")\n'}
+[1.966777] (robot_livreur) StdoutLine: {'line': b'                              ^\n'}
+[1.966878] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.966970] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:248:6: W292 no newline at end of file\n'}
+[1.967058] (robot_livreur) StdoutLine: {'line': b'    )     ^\n'}
+[1.967155] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.967251] (robot_livreur) StdoutLine: {'line': b"./scripts/test_dijkstra_map.py:13:1: I100 Import statements are in the wrong order. 'from robot_livreur.planner.dijkstra import DijkstraPlanner' should be before 'from robot_livreur.planner.map_loader import load_occupancy_map'\n"}
+[1.967365] (robot_livreur) StdoutLine: {'line': b'from robot_livreur.planner.dijkstra import DijkstraPlanner\n'}
+[1.967464] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.967565] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.967673] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:22:26: Q000 Double quotes found but single quotes preferred\n'}
+[1.967783] (robot_livreur) StdoutLine: {'line': b'MAP_YAML = PROJECT_DIR / "maps" / "delivery_map.yaml"\n'}
+[1.967889] (robot_livreur) StdoutLine: {'line': b'                         ^\n'}
+[1.967992] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.968096] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:22:35: Q000 Double quotes found but single quotes preferred\n'}
+[1.968230] (robot_livreur) StdoutLine: {'line': b'MAP_YAML = PROJECT_DIR / "maps" / "delivery_map.yaml"\n'}
+[1.968337] (robot_livreur) StdoutLine: {'line': b'                                  ^\n'}
+[1.968439] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.968544] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:23:27: Q000 Double quotes found but single quotes preferred\n'}
+[1.968648] (robot_livreur) StdoutLine: {'line': b'MAP_IMAGE = PROJECT_DIR / "maps" / "delivery_map.pgm"\n'}
+[1.968751] (robot_livreur) StdoutLine: {'line': b'                          ^\n'}
+[1.968855] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.968959] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:23:36: Q000 Double quotes found but single quotes preferred\n'}
+[1.969061] (robot_livreur) StdoutLine: {'line': b'MAP_IMAGE = PROJECT_DIR / "maps" / "delivery_map.pgm"\n'}
+[1.969162] (robot_livreur) StdoutLine: {'line': b'                                   ^\n'}
+[1.969270] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.969385] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:24:30: Q000 Double quotes found but single quotes preferred\n'}
+[1.969462] (robot_livreur) StdoutLine: {'line': b'OUTPUT_IMAGE = PROJECT_DIR / "maps" / "delivery_map_dijkstra.png"\n'}
+[1.969540] (robot_livreur) StdoutLine: {'line': b'                             ^\n'}
+[1.969620] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.969708] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:24:39: Q000 Double quotes found but single quotes preferred\n'}
+[1.969792] (robot_livreur) StdoutLine: {'line': b'OUTPUT_IMAGE = PROJECT_DIR / "maps" / "delivery_map_dijkstra.png"\n'}
+[1.969876] (robot_livreur) StdoutLine: {'line': b'                                      ^\n'}
+[1.969972] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.970054] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:43:32: Q000 Double quotes found but single quotes preferred\n'}
+[1.970150] (robot_livreur) StdoutLine: {'line': b'        image = source.convert("RGB")\n'}
+[1.970346] (robot_livreur) StdoutLine: {'line': b'                               ^\n'}
+[1.970433] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.970517] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:70:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.970636] (robot_livreur) StdoutLine: {'line': b'    print("\\n========== DIJKSTRA SUR NOTRE CARTE ==========\\n")\n'}
+[1.970755] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.970844] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.970937] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:76:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.971016] (robot_livreur) StdoutLine: {'line': b'    print("[1] Chargement de la carte...")\n'}
+[1.971104] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.971271] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.971383] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:80:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.971466] (robot_livreur) StdoutLine: {'line': b'    print("Carte charg\xc3\xa9e avec succ\xc3\xa8s.")\n'}
+[1.971566] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.971662] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.971757] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:82:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.971841] (robot_livreur) StdoutLine: {'line': b'    print(f"Dimensions : {occupancy_map.width} x {occupancy_map.height}")\n'}
+[1.971990] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.972099] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.972189] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:84:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.972319] (robot_livreur) StdoutLine: {'line': b'    print(f"R\xc3\xa9solution : {occupancy_map.resolution} m/pixel")\n'}
+[1.972435] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.972523] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.972621] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:86:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.972805] (robot_livreur) StdoutLine: {'line': b'    print(f"Origine : {occupancy_map.origin}")\n'}
+[1.972946] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.973098] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.973191] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:88:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.973418] (robot_livreur) StdoutLine: {'line': b'    print(f"Cellules libres : {occupancy_map.free_cells}")\n'}
+[1.973618] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.973787] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.973950] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:90:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.974129] (robot_livreur) StdoutLine: {'line': b'    print(f"Cellules occup\xc3\xa9es : {occupancy_map.occupied_cells}")\n'}
+[1.974371] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.974540] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.974647] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:92:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.974743] (robot_livreur) StdoutLine: {'line': b'    print(f"Cellules inconnues : {occupancy_map.unknown_cells}")\n'}
+[1.974839] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.974919] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.974994] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:98:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.975069] (robot_livreur) StdoutLine: {'line': b'    print("\\n[2] Conversion des coordonn\xc3\xa9es...")\n'}
+[1.975186] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.975292] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.975376] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:104:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.975466] (robot_livreur) StdoutLine: {'line': b'    print(f"D\xc3\xa9part r\xc3\xa9el : {START_WORLD}")\n'}
+[1.975680] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.975808] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.975931] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:106:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.976060] (robot_livreur) StdoutLine: {'line': b'    print(f"D\xc3\xa9part grille : {start}")\n'}
+[1.976189] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.976324] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.976452] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:108:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.976589] (robot_livreur) StdoutLine: {'line': b'    print(f"Destination r\xc3\xa9elle : {GOAL_WORLD}")\n'}
+[1.976726] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.976847] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.976969] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:110:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.977091] (robot_livreur) StdoutLine: {'line': b'    print(f"Destination grille : {goal}")\n'}
+[1.977228] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.977377] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.977499] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:121:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.977621] (robot_livreur) StdoutLine: {'line': b'            "Le d\xc3\xa9part se trouve sur une cellule occup\xc3\xa9e ou inconnue."\n'}
+[1.977721] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.977815] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.977912] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:126:13: Q000 Double quotes found but single quotes preferred\n'}
+[1.978008] (robot_livreur) StdoutLine: {'line': b'            "La destination se trouve sur une cellule occup\xc3\xa9e ou inconnue."\n'}
+[1.978252] (robot_livreur) StdoutLine: {'line': b'            ^\n'}
+[1.978389] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.978490] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:133:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.978580] (robot_livreur) StdoutLine: {'line': b'    print("\\n[3] Ex\xc3\xa9cution de Dijkstra...")\n'}
+[1.978690] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.978786] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.978879] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:147:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.978968] (robot_livreur) StdoutLine: {'line': b'    print("\\n========== R\xc3\x89SULTATS ==========\\n")\n'}
+[1.979066] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.979151] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.979238] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:157:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.979324] (robot_livreur) StdoutLine: {'line': b'    print("Chemin trouv\xc3\xa9 avec succ\xc3\xa8s.")\n'}
+[1.979412] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.979497] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.979585] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:159:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.979684] (robot_livreur) StdoutLine: {'line': b'    print(f"Nombre de cellules du chemin : {len(result.path)}")\n'}
+[1.979792] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.979885] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.979989] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:161:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.980111] (robot_livreur) StdoutLine: {'line': b'    print(f"Co\xc3\xbbt total : {result.total_cost:.4f} cellules")\n'}
+[1.980198] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.980309] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.980414] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:163:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.980523] (robot_livreur) StdoutLine: {'line': b'    print(f"Longueur estim\xc3\xa9e : {path_length_m:.4f} m\xc3\xa8tres")\n'}
+[1.980625] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.980735] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.981554] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:165:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.981648] (robot_livreur) StdoutLine: {'line': b'    print(f"Cellules explor\xc3\xa9es : {result.expanded_nodes}")\n'}
+[1.981730] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.981839] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.981921] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:178:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.981998] (robot_livreur) StdoutLine: {'line': b'    print("\\nPremi\xc3\xa8res positions du chemin en m\xc3\xa8tres :")\n'}
+[1.982078] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.982164] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.982299] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:182:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.982451] (robot_livreur) StdoutLine: {'line': b'        print(f"{index + 1}. X={position[0]:.3f}, Y={position[1]:.3f}")\n'}
+[1.982568] (robot_livreur) StdoutLine: {'line': b'              ^\n'}
+[1.982659] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.982739] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:185:15: Q000 Double quotes found but single quotes preferred\n'}
+[1.982816] (robot_livreur) StdoutLine: {'line': b'        print(f"... et {len(world_path) - 10} autres positions.")\n'}
+[1.982906] (robot_livreur) StdoutLine: {'line': b'              ^\n'}
+[1.982987] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.983066] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:188:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.983145] (robot_livreur) StdoutLine: {'line': b'    print(f"\\nCarte avec le chemin : {OUTPUT_IMAGE}")\n'}
+[1.983224] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.983333] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.983418] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:189:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.983492] (robot_livreur) StdoutLine: {'line': b'    print("L\xc3\xa9gende : chemin rouge, d\xc3\xa9part vert, destination bleue.")\n'}
+[1.983583] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.983658] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.983729] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:191:11: Q000 Double quotes found but single quotes preferred\n'}
+[1.983831] (robot_livreur) StdoutLine: {'line': b'    print("\\n========== FIN DU TEST ==========\\n")\n'}
+[1.983909] (robot_livreur) StdoutLine: {'line': b'          ^\n'}
+[1.983991] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.984074] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:194:16: Q000 Double quotes found but single quotes preferred\n'}
+[1.984189] (robot_livreur) StdoutLine: {'line': b'if __name__ == "__main__":\n'}
+[1.984283] (robot_livreur) StdoutLine: {'line': b'               ^\n'}
+[1.984357] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.984467] (robot_livreur) StdoutLine: {'line': b'./scripts/test_dijkstra_map.py:195:11: W292 no newline at end of file\n'}
+[1.984567] (robot_livreur) StdoutLine: {'line': b'    main()          ^\n'}
+[1.984663] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.984777] (robot_livreur) StdoutLine: {'line': b"./setup.py:2:1: I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.\n"}
+[1.984891] (robot_livreur) StdoutLine: {'line': b'import os\n'}
+[1.984979] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.985054] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.985133] (robot_livreur) StdoutLine: {'line': b"./setup.py:2:1: I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.\n"}
+[1.985240] (robot_livreur) StdoutLine: {'line': b'import os\n'}
+[1.985320] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.985413] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.985500] (robot_livreur) StdoutLine: {'line': b"./setup.py:3:1: I100 Import statements are in the wrong order. 'from glob import glob' should be before 'import os'\n"}
+[1.985592] (robot_livreur) StdoutLine: {'line': b'from glob import glob\n'}
+[1.985674] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.985768] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.985887] (robot_livreur) StdoutLine: {'line': b'./setup.py:52:2: W292 no newline at end of file\n'}
+[1.985986] (robot_livreur) StdoutLine: {'line': b') ^\n'}
+[1.986085] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.986183] (robot_livreur) StdoutLine: {'line': b'./test/test_dijkstra_navigator.py:14:1: I101 Imported names are in the wrong order. Should be create_nav_path, DijkstraNavigator, occupancy_grid_to_map\n'}
+[1.986352] (robot_livreur) StdoutLine: {'line': b'from robot_livreur.autonomy.dijkstra_navigator import (\n'}
+[1.986466] (robot_livreur) StdoutLine: {'line': b'^\n'}
+[1.986550] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.986640] (robot_livreur) StdoutLine: {'line': b'1     D200 One-line docstring should fit on one line with quotes\n'}
+[1.986715] (robot_livreur) StdoutLine: {'line': b'3     D202 No blank lines allowed after function docstring\n'}
+[1.986799] (robot_livreur) StdoutLine: {'line': b'1     D205 1 blank line required between summary line and description\n'}
+[1.986882] (robot_livreur) StdoutLine: {'line': b'1     D400 First line should end with a period\n'}
+[1.986976] (robot_livreur) StdoutLine: {'line': b'1     E501 line too long (101 > 99 characters)\n'}
+[1.987051] (robot_livreur) StdoutLine: {'line': b"7     I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.\n"}
+[1.987141] (robot_livreur) StdoutLine: {'line': b'5     I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable\n'}
+[1.987238] (robot_livreur) StdoutLine: {'line': b"2     I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.\n"}
+[1.987339] (robot_livreur) StdoutLine: {'line': b'240   Q000 Double quotes found but single quotes preferred\n'}
+[1.987433] (robot_livreur) StdoutLine: {'line': b'8     W292 no newline at end of file\n'}
+[1.987529] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.987622] (robot_livreur) StdoutLine: {'line': b'25 files checked\n'}
+[1.987718] (robot_livreur) StdoutLine: {'line': b'269 errors\n'}
+[1.987818] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.987914] (robot_livreur) StdoutLine: {'line': b"'D'-type errors: 6\n"}
+[1.988008] (robot_livreur) StdoutLine: {'line': b"'E'-type errors: 1\n"}
+[1.988108] (robot_livreur) StdoutLine: {'line': b"'I'-type errors: 14\n"}
+[1.988202] (robot_livreur) StdoutLine: {'line': b"'Q'-type errors: 240\n"}
+[1.988292] (robot_livreur) StdoutLine: {'line': b"'W'-type errors: 8\n"}
+[1.988385] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.988484] (robot_livreur) StdoutLine: {'line': b'Checked files:\n'}
+[1.988586] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.988682] (robot_livreur) StdoutLine: {'line': b'* ./setup.py\n'}
+[1.988769] (robot_livreur) StdoutLine: {'line': b'* ./build/robot_livreur/setup.py\n'}
+[1.988857] (robot_livreur) StdoutLine: {'line': b'* ./build/robot_livreur/prefix_override/sitecustomize.py\n'}
+[1.988947] (robot_livreur) StdoutLine: {'line': b'* ./build/robot_livreur/launch/simulation.launch.py\n'}
+[1.989034] (robot_livreur) StdoutLine: {'line': b'* ./scripts/test_dijkstra_map.py\n'}
+[1.989103] (robot_livreur) StdoutLine: {'line': b'* ./launch/dijkstra_navigation.launch.py\n'}
+[1.989177] (robot_livreur) StdoutLine: {'line': b'* ./launch/simulation.launch.py\n'}
+[1.989260] (robot_livreur) StdoutLine: {'line': b'* ./launch/autonomous_exploration.launch.py\n'}
+[1.989349] (robot_livreur) StdoutLine: {'line': b'* ./test/test_pep257.py\n'}
+[1.989422] (robot_livreur) StdoutLine: {'line': b'* ./test/test_copyright.py\n'}
+[1.989530] (robot_livreur) StdoutLine: {'line': b'* ./test/test_frontier.py\n'}
+[1.989645] (robot_livreur) StdoutLine: {'line': b'* ./test/test_flake8.py\n'}
+[1.989724] (robot_livreur) StdoutLine: {'line': b'* ./test/test_dijkstra_navigator.py\n'}
+[1.989795] (robot_livreur) StdoutLine: {'line': b'* ./robot_livreur/__init__.py\n'}
+[1.989893] (robot_livreur) StdoutLine: {'line': b'* ./robot_livreur/autonomy/__init__.py\n'}
+[1.989964] (robot_livreur) StdoutLine: {'line': b'* ./robot_livreur/autonomy/frontier_explorer.py\n'}
+[1.990045] (robot_livreur) StdoutLine: {'line': b'* ./robot_livreur/autonomy/bootstrap_mapping.py\n'}
+[1.990120] (robot_livreur) StdoutLine: {'line': b'* ./robot_livreur/autonomy/dijkstra_navigator.py\n'}
+[1.990250] (robot_livreur) StdoutLine: {'line': b'* ./robot_livreur/autonomy/frontier.py\n'}
+[1.990393] (robot_livreur) StdoutLine: {'line': b'* ./robot_livreur/planner/__init__.py\n'}
+[1.990507] (robot_livreur) StdoutLine: {'line': b'* ./robot_livreur/planner/dijkstra.py\n'}
+[1.990606] (robot_livreur) StdoutLine: {'line': b'* ./robot_livreur/planner/map_loader.py\n'}
+[1.990699] (robot_livreur) StdoutLine: {'line': b'* ./install/_local_setup_util_ps1.py\n'}
+[1.990787] (robot_livreur) StdoutLine: {'line': b'* ./install/_local_setup_util_sh.py\n'}
+[1.990872] (robot_livreur) StderrLine: {'line': b'=============================== warnings summary ===============================\n'}
+[1.991003] (robot_livreur) StderrLine: {'line': b'test/test_flake8.py: 12 warnings\n'}
+[1.991125] (robot_livreur) StderrLine: {'line': b'  Warning: This process (pid=34022) is multi-threaded, use of fork() may lead to deadlocks in the child.\n'}
+[1.991206] (robot_livreur) StderrLine: {'line': b'\n'}
+[1.991294] (robot_livreur) StderrLine: {'line': b'-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n'}
+[1.991372] (robot_livreur) StdoutLine: {'line': b'* ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py\n'}
+[1.991459] (robot_livreur) StdoutLine: {'line': b'_________________________________ test_pep257 __________________________________\n'}
+[1.991653] (robot_livreur) StdoutLine: {'line': b'test/test_pep257.py:23: in test_pep257\n'}
+[1.991783] (robot_livreur) StdoutLine: {'line': b"    assert rc == 0, 'Found code style errors / warnings'\n"}
+[1.991910] (robot_livreur) StdoutLine: {'line': b'E   AssertionError: Found code style errors / warnings\n'}
+[1.992000] (robot_livreur) StdoutLine: {'line': b'E   assert 1 == 0\n'}
+[1.992084] (robot_livreur) StdoutLine: {'line': b'----------------------------- Captured stdout call -----------------------------\n'}
+[1.992188] (robot_livreur) StdoutLine: {'line': b'checking ./build/robot_livreur/launch/simulation.launch.py\n'}
+[1.992317] (robot_livreur) StdoutLine: {'line': b'checking ./build/robot_livreur/prefix_override/sitecustomize.py\n'}
+[1.992399] (robot_livreur) StdoutLine: {'line': b'checking ./build/robot_livreur/setup.py\n'}
+[1.992482] (robot_livreur) StdoutLine: {'line': b'checking ./install/_local_setup_util_ps1.py\n'}
+[1.992564] (robot_livreur) StdoutLine: {'line': b'checking ./install/_local_setup_util_sh.py\n'}
+[1.992657] (robot_livreur) StdoutLine: {'line': b'checking ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py\n'}
+[1.992742] (robot_livreur) StdoutLine: {'line': b'checking ./launch/autonomous_exploration.launch.py\n'}
+[1.992837] (robot_livreur) StdoutLine: {'line': b'checking ./launch/dijkstra_navigation.launch.py\n'}
+[1.992963] (robot_livreur) StdoutLine: {'line': b'checking ./launch/simulation.launch.py\n'}
+[1.993055] (robot_livreur) StdoutLine: {'line': b'checking ./robot_livreur/__init__.py\n'}
+[1.993128] (robot_livreur) StdoutLine: {'line': b'checking ./robot_livreur/autonomy/__init__.py\n'}
+[1.993214] (robot_livreur) StdoutLine: {'line': b'checking ./robot_livreur/autonomy/bootstrap_mapping.py\n'}
+[1.993287] (robot_livreur) StdoutLine: {'line': b'checking ./robot_livreur/autonomy/dijkstra_navigator.py\n'}
+[1.993368] (robot_livreur) StdoutLine: {'line': b'checking ./robot_livreur/autonomy/frontier.py\n'}
+[1.993441] (robot_livreur) StdoutLine: {'line': b'checking ./robot_livreur/autonomy/frontier_explorer.py\n'}
+[1.993510] (robot_livreur) StdoutLine: {'line': b'checking ./robot_livreur/planner/__init__.py\n'}
+[1.993578] (robot_livreur) StdoutLine: {'line': b'checking ./robot_livreur/planner/dijkstra.py\n'}
+[1.993646] (robot_livreur) StdoutLine: {'line': b'checking ./robot_livreur/planner/map_loader.py\n'}
+[1.993716] (robot_livreur) StdoutLine: {'line': b'checking ./scripts/test_dijkstra_map.py\n'}
+[1.993783] (robot_livreur) StdoutLine: {'line': b'checking ./setup.py\n'}
+[1.993866] (robot_livreur) StdoutLine: {'line': b'checking ./test/test_copyright.py\n'}
+[1.993935] (robot_livreur) StdoutLine: {'line': b'checking ./test/test_dijkstra_navigator.py\n'}
+[1.994004] (robot_livreur) StdoutLine: {'line': b'checking ./test/test_flake8.py\n'}
+[1.994075] (robot_livreur) StdoutLine: {'line': b'checking ./test/test_frontier.py\n'}
+[1.994154] (robot_livreur) StdoutLine: {'line': b'checking ./test/test_pep257.py\n'}
+[1.994304] (robot_livreur) StdoutLine: {'line': b'checking test/test_copyright.py\n'}
+[1.994401] (robot_livreur) StdoutLine: {'line': b'checking test/test_dijkstra_navigator.py\n'}
+[1.994638] (robot_livreur) StdoutLine: {'line': b'checking test/test_flake8.py\n'}
+[1.994888] (robot_livreur) StdoutLine: {'line': b'checking test/test_frontier.py\n'}
+[1.995111] (robot_livreur) StdoutLine: {'line': b'checking test/test_pep257.py\n'}
+[1.995283] (robot_livreur) StdoutLine: {'line': b'----------------------------- Captured stderr call -----------------------------\n'}
+[1.995400] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/dijkstra.py:1 at module level: D205: 1 blank line required between summary line and description (found 0)\n'}
+[1.995567] (robot_livreur) StdoutLine: {'line': b"./robot_livreur/planner/dijkstra.py:1 at module level: D400: First line should end with a period (not 'n')\n"}
+[1.995673] (robot_livreur) StdoutLine: {'line': b"./robot_livreur/planner/dijkstra.py:1 at module level: D415: First line should end with a period, question mark, or exclamation point (not 'n')\n"}
+[1.995833] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:45 in public method `world_to_grid`: D202: No blank lines allowed after function docstring (found 1)\n'}
+[1.995991] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:81 in public method `grid_to_world`: D200: One-line docstring should fit on one line with quotes (found 3)\n'}
+[1.996108] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:81 in public method `grid_to_world`: D202: No blank lines allowed after function docstring (found 1)\n'}
+[1.996230] (robot_livreur) StdoutLine: {'line': b'./robot_livreur/planner/map_loader.py:115 in public function `load_occupancy_map`: D202: No blank lines allowed after function docstring (found 1)\n'}
+[1.996354] (robot_livreur) StdoutLine: {'line': b'7 errors\n'}
+[1.996481] (robot_livreur) StdoutLine: {'line': b'- generated xml file: /home/manou/robot_livreur_ws/build/robot_livreur/pytest.xml -\n'}
+[1.996617] (robot_livreur) StdoutLine: {'line': b'=========================== short test summary info ============================\n'}
+[1.996753] (robot_livreur) StdoutLine: {'line': b'FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 269 code styl...\n'}
+[1.996883] (robot_livreur) StdoutLine: {'line': b'FAILED test/test_pep257.py::test_pep257 - AssertionError: Found code style er...\n'}
+[1.997011] (robot_livreur) StdoutLine: {'line': b'============= 2 failed, 9 passed, 1 skipped, 12 warnings in 1.27s ==============\n'}
+[2.007242] (-) TimerEvent: {}
+[2.107510] (-) TimerEvent: {}
+[2.126237] (robot_livreur) CommandEnded: {'returncode': 1}
+[2.126785] (robot_livreur) TestFailure: {'identifier': 'robot_livreur'}
+[2.126828] (robot_livreur) JobEnded: {'identifier': 'robot_livreur', 'rc': 0}
+[2.127734] (-) EventReactorShutdown: {}

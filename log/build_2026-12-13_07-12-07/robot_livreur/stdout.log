@@ -1,0 +1,30 @@
+running egg_info
+writing ../../build/robot_livreur/robot_livreur.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_livreur/robot_livreur.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_livreur/robot_livreur.egg-info/entry_points.txt
+writing requirements to ../../build/robot_livreur/robot_livreur.egg-info/requires.txt
+writing top-level names to ../../build/robot_livreur/robot_livreur.egg-info/top_level.txt
+reading manifest file '../../build/robot_livreur/robot_livreur.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_livreur/robot_livreur.egg-info/SOURCES.txt'
+running build
+running build_py
+copying robot_livreur/autonomy/frontier_explorer.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+copying robot_livreur/autonomy/bootstrap_mapping.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+copying robot_livreur/autonomy/frontier.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+running install
+running install_lib
+copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/frontier_explorer.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/bootstrap_mapping.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/frontier.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/frontier_explorer.py to frontier_explorer.cpython-312.pyc
+byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/bootstrap_mapping.py to bootstrap_mapping.cpython-312.pyc
+byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/frontier.py to frontier.cpython-312.pyc
+running install_data
+copying launch/autonomous_exploration.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+running install_egg_info
+removing '/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/robot_livreur/robot_livreur.egg-info to /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur-0.0.0-py3.12.egg-info
+running install_scripts
+Installing bootstrap_mapping script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing frontier_explorer script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+writing list of installed files to '/home/manou/robot_livreur_ws/build/robot_livreur/install.log'

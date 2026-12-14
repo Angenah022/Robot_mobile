@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /home/manou/robot_livreur_ws/build/robot_livreur/.pytest_cache
+rootdir: /home/manou/robot_livreur_ws/src/robotique
+plugins: ament-flake8-0.17.5, ament-pep257-0.17.5, ament-lint-0.17.5, launch-testing-ros-0.26.13, ament-xmllint-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.13, cov-4.1.0, typeguard-4.1.5, colcon-core-0.21.3
+collected 20 items / 10 deselected / 10 selected
+
+test/test_astar.py .                                                     [ 10%]
+test/test_delivery_world_map.py .                                        [ 20%]
+test/test_dijkstra_navigator.py ........                                 [100%]
+
+- generated xml file: /home/manou/robot_livreur_ws/build/robot_livreur/pytest.xml -
+====================== 10 passed, 10 deselected in 2.32s =======================

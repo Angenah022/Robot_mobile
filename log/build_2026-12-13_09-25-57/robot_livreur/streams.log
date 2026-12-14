@@ -1,0 +1,30 @@
+[1.582s] Invoking command in '/home/manou/robot_livreur_ws/src/robotique': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_livreur build --build-base /home/manou/robot_livreur_ws/build/robot_livreur/build install --record /home/manou/robot_livreur_ws/build/robot_livreur/install.log --install-scripts $base/lib/robot_livreur --single-version-externally-managed install_data
+[1.877s] running egg_info
+[1.898s] writing ../../build/robot_livreur/robot_livreur.egg-info/PKG-INFO
+[1.946s] writing dependency_links to ../../build/robot_livreur/robot_livreur.egg-info/dependency_links.txt
+[1.947s] writing entry points to ../../build/robot_livreur/robot_livreur.egg-info/entry_points.txt
+[1.947s] writing requirements to ../../build/robot_livreur/robot_livreur.egg-info/requires.txt
+[1.947s] writing top-level names to ../../build/robot_livreur/robot_livreur.egg-info/top_level.txt
+[1.990s] reading manifest file '../../build/robot_livreur/robot_livreur.egg-info/SOURCES.txt'
+[1.992s] writing manifest file '../../build/robot_livreur/robot_livreur.egg-info/SOURCES.txt'
+[1.993s] running build
+[1.993s] running build_py
+[1.994s] copying robot_livreur/autonomy/dijkstra_navigator.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+[1.996s] running install
+[2.005s] running install_lib
+[2.025s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/dijkstra_navigator.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[2.027s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/dijkstra_navigator.py to dijkstra_navigator.cpython-312.pyc
+[2.030s] running install_data
+[2.030s] copying package.xml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur
+[2.032s] copying launch/dijkstra_navigation.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.033s] copying config/robot_livreur.rviz -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/config
+[2.034s] copying maps/delivery_map_dijkstra.png -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.035s] running install_egg_info
+[2.058s] removing '/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur-0.0.0-py3.12.egg-info' (and everything under it)
+[2.059s] Copying ../../build/robot_livreur/robot_livreur.egg-info to /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur-0.0.0-py3.12.egg-info
+[2.062s] running install_scripts
+[2.202s] Installing bootstrap_mapping script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[2.252s] Installing dijkstra_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[2.252s] Installing frontier_explorer script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[2.253s] writing list of installed files to '/home/manou/robot_livreur_ws/build/robot_livreur/install.log'
+[2.287s] Invoked command in '/home/manou/robot_livreur_ws/src/robotique' returned '0': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_livreur build --build-base /home/manou/robot_livreur_ws/build/robot_livreur/build install --record /home/manou/robot_livreur_ws/build/robot_livreur/install.log --install-scripts $base/lib/robot_livreur --single-version-externally-managed install_data

@@ -1,0 +1,78 @@
+[1.362s] Invoking command in '/home/manou/robot_livreur_ws/build/robot_livreur': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/manou/robot_livreur_ws/build/robot_livreur/build
+[1.844s] running develop
+[2.154s] Removing /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot-livreur.egg-link (link to .)
+[2.221s] Invoked command in '/home/manou/robot_livreur_ws/build/robot_livreur' returned '0': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/manou/robot_livreur_ws/build/robot_livreur/build
+[2.222s] Invoking command in '/home/manou/robot_livreur_ws/src/robotique': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_livreur build --build-base /home/manou/robot_livreur_ws/build/robot_livreur/build install --record /home/manou/robot_livreur_ws/build/robot_livreur/install.log --install-scripts $base/lib/robot_livreur --single-version-externally-managed install_data --force
+[2.639s] running egg_info
+[2.667s] writing ../../build/robot_livreur/robot_livreur.egg-info/PKG-INFO
+[2.667s] writing dependency_links to ../../build/robot_livreur/robot_livreur.egg-info/dependency_links.txt
+[2.668s] writing entry points to ../../build/robot_livreur/robot_livreur.egg-info/entry_points.txt
+[2.668s] writing requirements to ../../build/robot_livreur/robot_livreur.egg-info/requires.txt
+[2.668s] writing top-level names to ../../build/robot_livreur/robot_livreur.egg-info/top_level.txt
+[2.727s] reading manifest file '../../build/robot_livreur/robot_livreur.egg-info/SOURCES.txt'
+[2.730s] writing manifest file '../../build/robot_livreur/robot_livreur.egg-info/SOURCES.txt'
+[2.730s] running build
+[2.730s] running build_py
+[2.736s] copying robot_livreur/autonomy/astar_navigator.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+[2.736s] copying robot_livreur/autonomy/dijkstra_navigator.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+[2.736s] copying robot_livreur/autonomy/grid_navigator.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+[2.736s] copying robot_livreur/planner/astar.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/planner
+[2.738s] running install
+[2.746s] running install_lib
+[2.779s] creating /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur
+[2.780s] creating /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[2.780s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/__init__.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[2.781s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/astar_navigator.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[2.783s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/frontier_explorer.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[2.783s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/bootstrap_mapping.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[2.784s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/dijkstra_navigator.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[2.784s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/grid_navigator.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[2.785s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/frontier.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[2.786s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/__init__.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur
+[2.786s] creating /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/planner
+[2.786s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/planner/__init__.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/planner
+[2.787s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/planner/dijkstra.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/planner
+[2.787s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/planner/map_loader.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/planner
+[2.789s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/planner/astar.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/planner
+[2.790s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/__init__.py to __init__.cpython-312.pyc
+[2.791s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/astar_navigator.py to astar_navigator.cpython-312.pyc
+[2.791s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/frontier_explorer.py to frontier_explorer.cpython-312.pyc
+[2.795s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/bootstrap_mapping.py to bootstrap_mapping.cpython-312.pyc
+[2.797s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/dijkstra_navigator.py to dijkstra_navigator.cpython-312.pyc
+[2.797s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/grid_navigator.py to grid_navigator.cpython-312.pyc
+[2.802s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/frontier.py to frontier.cpython-312.pyc
+[2.803s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/__init__.py to __init__.cpython-312.pyc
+[2.808s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/planner/__init__.py to __init__.cpython-312.pyc
+[2.808s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/planner/dijkstra.py to dijkstra.cpython-312.pyc
+[2.808s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/planner/map_loader.py to map_loader.cpython-312.pyc
+[2.809s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/planner/astar.py to astar.cpython-312.pyc
+[2.811s] running install_data
+[2.811s] copying resource/robot_livreur -> /home/manou/robot_livreur_ws/install/robot_livreur/share/ament_index/resource_index/packages
+[2.814s] copying package.xml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur
+[2.814s] copying launch/dijkstra_navigation.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.814s] copying launch/astar_delivery.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.814s] copying launch/simulation.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.814s] copying launch/dijkstra_delivery.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.814s] copying launch/autonomous_exploration.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.814s] copying worlds/delivery_world.sdf -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/worlds
+[2.814s] copying config/nav2_autonomy.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/config
+[2.815s] copying config/robot_livreur.rviz -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/config
+[2.815s] copying maps/delivery_map_autonomous.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.815s] copying maps/delivery_world.pgm -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.815s] copying maps/delivery_map_autonomous.pgm -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.816s] copying maps/delivery_world_dijkstra.png -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.817s] copying maps/delivery_map_dijkstra.png -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.817s] copying maps/delivery_world.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.818s] copying maps/delivery_map.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.819s] copying maps/delivery_map.pgm:Zone.Identifier -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.819s] copying maps/delivery_map.pgm -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.820s] copying maps/delivery_map.yaml:Zone.Identifier -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.821s] running install_egg_info
+[2.850s] Copying ../../build/robot_livreur/robot_livreur.egg-info to /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur-0.0.0-py3.12.egg-info
+[2.853s] running install_scripts
+[3.066s] Installing astar_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[3.067s] Installing bootstrap_mapping script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[3.068s] Installing dijkstra_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[3.068s] Installing frontier_explorer script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[3.069s] writing list of installed files to '/home/manou/robot_livreur_ws/build/robot_livreur/install.log'
+[3.139s] Invoked command in '/home/manou/robot_livreur_ws/src/robotique' returned '0': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_livreur build --build-base /home/manou/robot_livreur_ws/build/robot_livreur/build install --record /home/manou/robot_livreur_ws/build/robot_livreur/install.log --install-scripts $base/lib/robot_livreur --single-version-externally-managed install_data --force

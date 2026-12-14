@@ -1,0 +1,144 @@
+[0.138s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.138s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7c2397233b60>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7c2397233800>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7c2397233800>>)
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.172s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/manou/robot_livreur_ws'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotique) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotique) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotique) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotique) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotique) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotique) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotique) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotique) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotique) by extension 'ros'
+[0.198s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotique' with type 'ros.ament_python' and name 'robot_livreur'
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.214s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/manou/robot_livreur_ws/install
+[0.215s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 325 installed packages in /opt/ros/jazzy
+[0.216s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.249s] Level 5:colcon.colcon_core.verb:set package 'robot_livreur' build argument 'cmake_args' from command line to 'None'
+[0.249s] Level 5:colcon.colcon_core.verb:set package 'robot_livreur' build argument 'cmake_target' from command line to 'None'
+[0.249s] Level 5:colcon.colcon_core.verb:set package 'robot_livreur' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.249s] Level 5:colcon.colcon_core.verb:set package 'robot_livreur' build argument 'cmake_clean_cache' from command line to 'False'
+[0.249s] Level 5:colcon.colcon_core.verb:set package 'robot_livreur' build argument 'cmake_clean_first' from command line to 'False'
+[0.249s] Level 5:colcon.colcon_core.verb:set package 'robot_livreur' build argument 'cmake_force_configure' from command line to 'False'
+[0.249s] Level 5:colcon.colcon_core.verb:set package 'robot_livreur' build argument 'ament_cmake_args' from command line to 'None'
+[0.249s] Level 5:colcon.colcon_core.verb:set package 'robot_livreur' build argument 'catkin_cmake_args' from command line to 'None'
+[0.249s] Level 5:colcon.colcon_core.verb:set package 'robot_livreur' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.249s] DEBUG:colcon.colcon_core.verb:Building package 'robot_livreur' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/manou/robot_livreur_ws/build/robot_livreur', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/manou/robot_livreur_ws/install/robot_livreur', 'merge_install': False, 'path': '/home/manou/robot_livreur_ws/src/robotique', 'symlink_install': True, 'test_result_base': None}
+[0.250s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.251s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.251s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/manou/robot_livreur_ws/src/robotique' with build type 'ament_python'
+[0.251s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_livreur', 'ament_prefix_path')
+[0.253s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.253s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/hook/ament_prefix_path.ps1'
+[0.254s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/hook/ament_prefix_path.dsv'
+[0.254s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/hook/ament_prefix_path.sh'
+[0.254s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.254s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.427s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/manou/robot_livreur_ws/src/robotique'
+[0.427s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.427s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.885s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_clib, easy_install, compile_catalog, build_scripts, upload_docs, build, install_data, install_scripts, egg_info, install_headers, clean, develop, build_py, check, bdist, bdist_dumb, saveopts, install, install_egg_info, build_ext, rotate, install_lib, update_catalog, bdist_rpm, init_catalog, extract_messages, editable_wheel, sdist, register, upload, bdist_egg, bdist_wheel, symlink_data, alias, test, setopt, dist_info
+[1.132s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --uninstall, --dry-run, --no-user-cfg, --editable, --user, --help, --find-links, --optimize, --no-deps, --always-unzip, --always-copy, --multi-version, --upgrade, --index-url, --build-directory, --quiet, --zip-ok, --local-snapshots-ok, --install-layout, --no-find-links, --install-dir, --exclude-scripts, --allow-hosts, --force-installation-into-system-dir, --version, --verbose, --prefix, --script-dir, --site-dirs, --egg-path, --record
+[1.133s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/manou/robot_livreur_ws/install/robot_livreur/share/ament_index/resource_index/packages/robot_livreur
+[1.133s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/package.xml
+[1.133s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch/simulation.launch.py
+[1.133s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/worlds/delivery_world.sdf
+[1.133s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/config/robot_livreur.rviz
+[1.133s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps/delivery_map.yaml
+[1.133s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps/delivery_map.pgm:Zone.Identifier
+[1.133s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps/delivery_map.pgm
+[1.133s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps/delivery_map.yaml:Zone.Identifier
+[1.135s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/manou/robot_livreur_ws/build/robot_livreur': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/manou/robot_livreur_ws/build/robot_livreur/build --no-deps symlink_data --force
+[1.609s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_livreur', 'pythonpath_develop')
+[1.610s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/manou/robot_livreur_ws/build/robot_livreur/share/robot_livreur/hook/pythonpath_develop.ps1'
+[1.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/manou/robot_livreur_ws/build/robot_livreur' returned '0': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/manou/robot_livreur_ws/build/robot_livreur/build --no-deps symlink_data --force
+[1.611s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/manou/robot_livreur_ws/build/robot_livreur/share/robot_livreur/hook/pythonpath_develop.dsv'
+[1.612s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/manou/robot_livreur_ws/build/robot_livreur/share/robot_livreur/hook/pythonpath_develop.sh'
+[1.614s] Level 1:colcon.colcon_core.environment:checking '/home/manou/robot_livreur_ws/install/robot_livreur' for CMake module files
+[1.614s] Level 1:colcon.colcon_core.environment:checking '/home/manou/robot_livreur_ws/install/robot_livreur' for CMake config files
+[1.615s] Level 1:colcon.colcon_core.environment:checking '/home/manou/robot_livreur_ws/install/robot_livreur/lib'
+[1.615s] Level 1:colcon.colcon_core.environment:checking '/home/manou/robot_livreur_ws/install/robot_livreur/bin'
+[1.615s] Level 1:colcon.colcon_core.environment:checking '/home/manou/robot_livreur_ws/install/robot_livreur/lib/pkgconfig/robot_livreur.pc'
+[1.615s] Level 1:colcon.colcon_core.environment:checking '/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages'
+[1.615s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_livreur', 'pythonpath')
+[1.615s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/hook/pythonpath.ps1'
+[1.615s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/hook/pythonpath.dsv'
+[1.616s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/hook/pythonpath.sh'
+[1.616s] Level 1:colcon.colcon_core.environment:checking '/home/manou/robot_livreur_ws/install/robot_livreur/bin'
+[1.616s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_livreur)
+[1.616s] INFO:colcon.colcon_core.shell:Creating package script '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/package.ps1'
+[1.617s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/package.dsv'
+[1.618s] INFO:colcon.colcon_core.shell:Creating package script '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/package.sh'
+[1.618s] INFO:colcon.colcon_core.shell:Creating package script '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/package.bash'
+[1.619s] INFO:colcon.colcon_core.shell:Creating package script '/home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/package.zsh'
+[1.619s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/manou/robot_livreur_ws/install/robot_livreur/share/colcon-core/packages/robot_livreur)
+[1.619s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.619s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.619s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.620s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.655s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[1.655s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.656s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.656s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.657s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[1.657s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.657s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/manou/robot_livreur_ws/install/local_setup.ps1'
+[1.658s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/manou/robot_livreur_ws/install/_local_setup_util_ps1.py'
+[1.658s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/manou/robot_livreur_ws/install/setup.ps1'
+[1.659s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/manou/robot_livreur_ws/install/local_setup.sh'
+[1.660s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/manou/robot_livreur_ws/install/_local_setup_util_sh.py'
+[1.660s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/manou/robot_livreur_ws/install/setup.sh'
+[1.661s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/manou/robot_livreur_ws/install/local_setup.bash'
+[1.661s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/manou/robot_livreur_ws/install/setup.bash'
+[1.662s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/manou/robot_livreur_ws/install/local_setup.zsh'
+[1.662s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/manou/robot_livreur_ws/install/setup.zsh'

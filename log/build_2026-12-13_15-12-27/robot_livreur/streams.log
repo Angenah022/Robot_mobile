@@ -1,0 +1,40 @@
+[1.678s] Invoking command in '/home/manou/robot_livreur_ws/build/robot_livreur': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/manou/robot_livreur_ws/build/robot_livreur/build --no-deps symlink_data --force
+[2.011s] running develop
+[2.192s] running egg_info
+[2.208s] writing robot_livreur.egg-info/PKG-INFO
+[2.208s] writing dependency_links to robot_livreur.egg-info/dependency_links.txt
+[2.208s] writing entry points to robot_livreur.egg-info/entry_points.txt
+[2.209s] writing requirements to robot_livreur.egg-info/requires.txt
+[2.209s] writing top-level names to robot_livreur.egg-info/top_level.txt
+[2.244s] reading manifest file 'robot_livreur.egg-info/SOURCES.txt'
+[2.247s] writing manifest file 'robot_livreur.egg-info/SOURCES.txt'
+[2.269s] running build_ext
+[2.271s] Creating /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot-livreur.egg-link (link to .)
+[2.272s] Installing astar_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[2.272s] Installing bootstrap_mapping script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[2.274s] Installing dijkstra_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[2.275s] Installing frontier_explorer script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[2.275s] 
+[2.275s] Installed /home/manou/robot_livreur_ws/build/robot_livreur
+[2.275s] running symlink_data
+[2.275s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/resource/robot_livreur -> /home/manou/robot_livreur_ws/install/robot_livreur/share/ament_index/resource_index/packages
+[2.275s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/package.xml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur
+[2.276s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/dijkstra_navigation.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.276s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/astar_delivery.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.276s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/simulation.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.277s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/dijkstra_delivery.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.277s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/autonomous_exploration.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[2.278s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/worlds/delivery_world.sdf -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/worlds
+[2.278s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/config/nav2_autonomy.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/config
+[2.278s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/config/robot_livreur.rviz -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/config
+[2.279s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map_autonomous.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.280s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_world.pgm -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.280s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map_autonomous.pgm -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.280s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_world_dijkstra.png -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.281s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map_dijkstra.png -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.281s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_world.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.282s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.282s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map.pgm:Zone.Identifier -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.282s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map.pgm -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.283s] symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map.yaml:Zone.Identifier -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+[2.313s] Invoked command in '/home/manou/robot_livreur_ws/build/robot_livreur' returned '0': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/manou/robot_livreur_ws/build/robot_livreur/build --no-deps symlink_data --force

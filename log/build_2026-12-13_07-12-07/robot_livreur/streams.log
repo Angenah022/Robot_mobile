@@ -1,0 +1,32 @@
+[0.872s] Invoking command in '/home/manou/robot_livreur_ws/src/robotique': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_livreur build --build-base /home/manou/robot_livreur_ws/build/robot_livreur/build install --record /home/manou/robot_livreur_ws/build/robot_livreur/install.log --install-scripts $base/lib/robot_livreur --single-version-externally-managed install_data
+[1.066s] running egg_info
+[1.078s] writing ../../build/robot_livreur/robot_livreur.egg-info/PKG-INFO
+[1.088s] writing dependency_links to ../../build/robot_livreur/robot_livreur.egg-info/dependency_links.txt
+[1.088s] writing entry points to ../../build/robot_livreur/robot_livreur.egg-info/entry_points.txt
+[1.088s] writing requirements to ../../build/robot_livreur/robot_livreur.egg-info/requires.txt
+[1.088s] writing top-level names to ../../build/robot_livreur/robot_livreur.egg-info/top_level.txt
+[1.117s] reading manifest file '../../build/robot_livreur/robot_livreur.egg-info/SOURCES.txt'
+[1.118s] writing manifest file '../../build/robot_livreur/robot_livreur.egg-info/SOURCES.txt'
+[1.118s] running build
+[1.118s] running build_py
+[1.119s] copying robot_livreur/autonomy/frontier_explorer.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+[1.120s] copying robot_livreur/autonomy/bootstrap_mapping.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+[1.120s] copying robot_livreur/autonomy/frontier.py -> /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy
+[1.120s] running install
+[1.126s] running install_lib
+[1.141s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/frontier_explorer.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[1.141s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/bootstrap_mapping.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[1.141s] copying /home/manou/robot_livreur_ws/build/robot_livreur/build/lib/robot_livreur/autonomy/frontier.py -> /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy
+[1.142s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/frontier_explorer.py to frontier_explorer.cpython-312.pyc
+[1.144s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/bootstrap_mapping.py to bootstrap_mapping.cpython-312.pyc
+[1.145s] byte-compiling /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur/autonomy/frontier.py to frontier.cpython-312.pyc
+[1.147s] running install_data
+[1.148s] copying launch/autonomous_exploration.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+[1.149s] running install_egg_info
+[1.165s] removing '/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur-0.0.0-py3.12.egg-info' (and everything under it)
+[1.165s] Copying ../../build/robot_livreur/robot_livreur.egg-info to /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot_livreur-0.0.0-py3.12.egg-info
+[1.166s] running install_scripts
+[1.262s] Installing bootstrap_mapping script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[1.262s] Installing frontier_explorer script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+[1.263s] writing list of installed files to '/home/manou/robot_livreur_ws/build/robot_livreur/install.log'
+[1.286s] Invoked command in '/home/manou/robot_livreur_ws/src/robotique' returned '0': PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_livreur build --build-base /home/manou/robot_livreur_ws/build/robot_livreur/build install --record /home/manou/robot_livreur_ws/build/robot_livreur/install.log --install-scripts $base/lib/robot_livreur --single-version-externally-managed install_data

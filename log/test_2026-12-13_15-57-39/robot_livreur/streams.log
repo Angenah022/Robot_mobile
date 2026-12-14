@@ -1,0 +1,15 @@
+[0.545s] Invoking command in '/home/manou/robot_livreur_ws/src/robotique': AMENT_PREFIX_PATH=/home/manou/robot_livreur_ws/install/robot_livreur:${AMENT_PREFIX_PATH} PYTEST_ADDOPTS=--tb=short --junit-xml=/home/manou/robot_livreur_ws/build/robot_livreur/pytest.xml --junit-prefix=robot_livreur -o cache_dir=/home/manou/robot_livreur_ws/build/robot_livreur/.pytest_cache -k dijkstra PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest
+[2.121s] ============================= test session starts ==============================
+[2.121s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[2.121s] cachedir: /home/manou/robot_livreur_ws/build/robot_livreur/.pytest_cache
+[2.121s] rootdir: /home/manou/robot_livreur_ws/src/robotique
+[2.121s] plugins: ament-flake8-0.17.5, ament-pep257-0.17.5, ament-lint-0.17.5, launch-testing-ros-0.26.13, ament-xmllint-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.13, cov-4.1.0, typeguard-4.1.5, colcon-core-0.21.3
+[2.121s] collected 20 items / 10 deselected / 10 selected
+[2.121s] 
+[2.133s] test/test_astar.py .                                                     [ 10%]
+[2.854s] test/test_delivery_world_map.py .                                        [ 20%]
+[3.355s] test/test_dijkstra_navigator.py ........                                 [100%]
+[3.355s] 
+[3.355s] - generated xml file: /home/manou/robot_livreur_ws/build/robot_livreur/pytest.xml -
+[3.355s] ====================== 10 passed, 10 deselected in 2.32s =======================
+[3.637s] Invoked command in '/home/manou/robot_livreur_ws/src/robotique' returned '0': AMENT_PREFIX_PATH=/home/manou/robot_livreur_ws/install/robot_livreur:${AMENT_PREFIX_PATH} PYTEST_ADDOPTS=--tb=short --junit-xml=/home/manou/robot_livreur_ws/build/robot_livreur/pytest.xml --junit-prefix=robot_livreur -o cache_dir=/home/manou/robot_livreur_ws/build/robot_livreur/.pytest_cache -k dijkstra PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/manou/robot_livreur_ws/build/robot_livreur:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest

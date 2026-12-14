@@ -1,0 +1,2123 @@
+[0.241s] Invoking command in '/home/manou/robot_livreur_ws/src/robotique': AMENT_PREFIX_PATH=/home/manou/robot_livreur_ws/install/robot_livreur:${AMENT_PREFIX_PATH} PYTEST_ADDOPTS=--tb=short --junit-xml=/home/manou/robot_livreur_ws/build/robot_livreur/pytest.xml --junit-prefix=robot_livreur -o cache_dir=/home/manou/robot_livreur_ws/build/robot_livreur/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest
+[0.852s] ============================= test session starts ==============================
+[0.853s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[0.853s] cachedir: /home/manou/robot_livreur_ws/build/robot_livreur/.pytest_cache
+[0.853s] rootdir: /home/manou/robot_livreur_ws/src/robotique
+[0.853s] plugins: ament-flake8-0.17.5, ament-pep257-0.17.5, ament-lint-0.17.5, launch-testing-ros-0.26.13, ament-xmllint-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.13, cov-4.1.0, colcon-core-0.21.3
+[0.853s] collected 6 items
+[0.853s] 
+[0.858s] test/test_copyright.py s                                                 [ 16%]
+[1.124s] test/test_flake8.py F                                                    [ 33%]
+[1.126s] test/test_frontier.py ...                                                [ 83%]
+[1.234s] test/test_pep257.py F                                                    [100%]
+[1.239s] 
+[1.239s] =================================== FAILURES ===================================
+[1.239s] _________________________________ test_flake8 __________________________________
+[1.239s] test/test_flake8.py:23: in test_flake8
+[1.239s]     assert rc == 0, \
+[1.239s] E   AssertionError: Found 397 code style errors / warnings:
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred
+[1.239s] E     ./build/robot_livreur/launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred
+[1.240s] E     ./build/robot_livreur/launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred
+[1.241s] E     ./build/robot_livreur/launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred
+[1.242s] E     ./build/robot_livreur/launch/simulation.launch.py:189:7: W292 no newline at end of file
+[1.242s] E     ./build/robot_livreur/prefix_override/sitecustomize.py:4:100: E501 line too long (101 > 99 characters)
+[1.242s] E     ./build/robot_livreur/setup.py:2:1: I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.
+[1.242s] E     ./build/robot_livreur/setup.py:2:1: I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.
+[1.243s] E     ./build/robot_livreur/setup.py:3:1: I100 Import statements are in the wrong order. 'from glob import glob' should be before 'import os'
+[1.243s] E     ./build/robot_livreur/setup.py:51:2: W292 no newline at end of file
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred
+[1.243s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred
+[1.244s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:189:7: W292 no newline at end of file
+[1.245s] E     ./launch/autonomous_exploration.launch.py:24:49: Q000 Double quotes found but single quotes preferred
+[1.245s] E     ./launch/autonomous_exploration.launch.py:25:40: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:26:38: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:27:47: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:27:57: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:31:41: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:31:51: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:33:27: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:37:17: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:38:20: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:39:16: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:42:17: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:43:17: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:44:17: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:45:17: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:52:21: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:53:24: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:54:20: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:55:39: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:56:26: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:56:37: Q000 Double quotes found but single quotes preferred
+[1.246s] E     ./launch/autonomous_exploration.launch.py:59:21: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:60:24: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:61:20: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:62:39: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:65:21: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:66:24: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:67:20: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:68:39: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:69:26: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:69:37: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:72:21: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:73:24: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:74:20: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:75:39: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:78:21: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:79:24: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:80:18: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:81:20: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:84:21: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:85:21: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:86:21: Q000 Double quotes found but single quotes preferred
+[1.247s] E     ./launch/autonomous_exploration.launch.py:87:25: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:88:25: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:89:25: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:90:25: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:98:17: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:99:20: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:100:16: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:103:17: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:104:17: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:105:17: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:106:17: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:107:17: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:108:17: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:109:17: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:115:17: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:116:20: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:117:20: Q000 Double quotes found but single quotes preferred
+[1.248s] E     ./launch/autonomous_exploration.launch.py:118:16: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:119:22: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:125:30: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:126:33: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:129:25: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:137:30: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:138:33: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:141:25: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:146:33: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:151:17: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:152:31: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:153:29: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:156:17: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:159:23: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:160:23: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:161:23: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:162:23: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:163:23: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/autonomous_exploration.launch.py:165:29: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable
+[1.249s] E     ./launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred
+[1.249s] E     ./launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred
+[1.250s] E     ./launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred
+[1.251s] E     ./launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./launch/simulation.launch.py:189:7: W292 no newline at end of file
+[1.252s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:7:1: I100 Import statements are in the wrong order. 'from geometry_msgs.msg import Twist' should be before 'import rclpy'
+[1.252s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:19:26: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:20:32: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:21:32: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:22:32: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:23:32: Q000 Double quotes found but single quotes preferred
+[1.252s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:24:32: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:26:48: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:28:32: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:31:32: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:34:32: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:36:54: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:39:20: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:41:45: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:42:44: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:44:28: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:60:13: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:121:17: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:134:21: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:141:21: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:150:25: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:150:32: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:157:25: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:164:21: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:165:21: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/bootstrap_mapping.py:172:17: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/frontier.py:20:26: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/frontier.py:22:26: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/frontier.py:24:26: Q000 Double quotes found but single quotes preferred
+[1.253s] E     ./robot_livreur/autonomy/frontier_explorer.py:7:1: I100 Import statements are in the wrong order. 'from action_msgs.msg import GoalStatus' should be before 'import rclpy'
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:15:1: I100 Import statements are in the wrong order. 'from robot_livreur.autonomy.frontier import cell_center_to_world, detect_frontier_clusters' should be before 'from tf2_ros import Buffer, TransformException, TransformListener'
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:25:26: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:26:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:27:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:28:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:29:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:30:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:31:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:32:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:35:38: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:36:38: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:37:38: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:38:38: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:41:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:44:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:47:32: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:61:35: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:64:28: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:74:17: Q000 Double quotes found but single quotes preferred
+[1.254s] E     ./robot_livreur/autonomy/frontier_explorer.py:74:24: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/autonomy/frontier_explorer.py:141:37: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/autonomy/frontier_explorer.py:159:13: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/autonomy/frontier_explorer.py:169:39: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/autonomy/frontier_explorer.py:181:36: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/autonomy/frontier_explorer.py:184:17: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/autonomy/frontier_explorer.py:199:21: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/autonomy/frontier_explorer.py:219:21: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/autonomy/frontier_explorer.py:220:21: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:1:1: D205 1 blank line required between summary line and description
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:1:1: D400 First line should end with a period
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:70:30: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:76:30: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:84:17: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:98:30: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:101:30: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:104:30: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:107:30: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:188:27: Q000 Double quotes found but single quotes preferred
+[1.255s] E     ./robot_livreur/planner/dijkstra.py:242:10: W292 no newline at end of file
+[1.255s] E     ./robot_livreur/planner/map_loader.py:18:1: I101 Imported names are in the wrong order. Should be cos, floor, sin
+[1.256s] E     ./robot_livreur/planner/map_loader.py:18:1: I100 Import statements are in the wrong order. 'from math import cos, sin, floor' should be before 'from pathlib import Path'
+[1.256s] E     ./robot_livreur/planner/map_loader.py:21:1: I100 Import statements are in the wrong order. 'from PIL import Image' should be before 'import yaml'
+[1.256s] E     ./robot_livreur/planner/map_loader.py:45:1: D202 No blank lines allowed after function docstring
+[1.256s] E     ./robot_livreur/planner/map_loader.py:70:17: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:75:17: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:81:1: D200 One-line docstring should fit on one line with quotes
+[1.256s] E     ./robot_livreur/planner/map_loader.py:81:1: D202 No blank lines allowed after function docstring
+[1.256s] E     ./robot_livreur/planner/map_loader.py:86:30: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:89:30: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:115:1: D202 No blank lines allowed after function docstring
+[1.256s] E     ./robot_livreur/planner/map_loader.py:126:13: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:133:25: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:133:39: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:136:31: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:145:13: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:152:33: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:155:26: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:157:47: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:162:31: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:165:26: Q000 Double quotes found but single quotes preferred
+[1.256s] E     ./robot_livreur/planner/map_loader.py:167:38: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./robot_livreur/planner/map_loader.py:168:34: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./robot_livreur/planner/map_loader.py:173:25: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./robot_livreur/planner/map_loader.py:173:33: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./robot_livreur/planner/map_loader.py:175:16: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./robot_livreur/planner/map_loader.py:178:13: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./robot_livreur/planner/map_loader.py:186:31: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./robot_livreur/planner/map_loader.py:248:6: W292 no newline at end of file
+[1.257s] E     ./scripts/test_dijkstra_map.py:11:1: I100 Import statements are in the wrong order. 'from robot_livreur.planner.dijkstra import DijkstraPlanner' should be before 'from robot_livreur.planner.map_loader import load_occupancy_map'
+[1.257s] E     ./scripts/test_dijkstra_map.py:20:26: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:20:35: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:34:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:40:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:44:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:46:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:48:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:50:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:52:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:54:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:56:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:62:11: Q000 Double quotes found but single quotes preferred
+[1.257s] E     ./scripts/test_dijkstra_map.py:68:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:70:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:72:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:74:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:85:13: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:90:13: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:97:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:111:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:121:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:123:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:125:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:127:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:129:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:142:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:146:15: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:149:15: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:151:11: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:154:16: Q000 Double quotes found but single quotes preferred
+[1.258s] E     ./scripts/test_dijkstra_map.py:155:11: W292 no newline at end of file
+[1.258s] E     ./setup.py:2:1: I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.
+[1.258s] E     ./setup.py:2:1: I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.
+[1.258s] E     ./setup.py:3:1: I100 Import statements are in the wrong order. 'from glob import glob' should be before 'import os'
+[1.258s] E     ./setup.py:51:2: W292 no newline at end of file
+[1.259s] E   assert 1 == 0
+[1.259s] ----------------------------- Captured stdout call -----------------------------
+[1.259s] 
+[1.259s] ./build/robot_livreur/launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable
+[1.259s] from launch.actions import (
+[1.259s] ^
+[1.259s] 
+[1.259s] ./build/robot_livreur/launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred
+[1.259s]     robot_livreur_dir = get_package_share_directory("robot_livreur")
+[1.259s]                                                     ^
+[1.259s] 
+[1.259s] ./build/robot_livreur/launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred
+[1.259s]     ros_gz_sim_dir = get_package_share_directory("ros_gz_sim")
+[1.259s]                                                  ^
+[1.259s] 
+[1.259s] ./build/robot_livreur/launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred
+[1.259s]     turtlebot3_gazebo_dir = get_package_share_directory("turtlebot3_gazebo")
+[1.259s]                                                         ^
+[1.259s] 
+[1.259s] ./build/robot_livreur/launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred
+[1.259s]     cartographer_dir = get_package_share_directory("turtlebot3_cartographer")
+[1.259s]                                                    ^
+[1.260s] 
+[1.260s] ./build/robot_livreur/launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred
+[1.260s]         "config",
+[1.260s]         ^
+[1.260s] 
+[1.260s] ./build/robot_livreur/launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred
+[1.260s]         "robot_livreur.rviz"
+[1.260s]         ^
+[1.260s] 
+[1.260s] ./build/robot_livreur/launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred
+[1.260s]         "worlds",
+[1.260s]         ^
+[1.260s] 
+[1.260s] ./build/robot_livreur/launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred
+[1.260s]         "delivery_world.sdf"
+[1.260s]         ^
+[1.260s] 
+[1.260s] ./build/robot_livreur/launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred
+[1.260s]         "models",
+[1.260s]         ^
+[1.261s] 
+[1.261s] ./build/robot_livreur/launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred
+[1.261s]         "turtlebot3_burger",
+[1.261s]         ^
+[1.261s] 
+[1.261s] ./build/robot_livreur/launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred
+[1.261s]         "model.sdf"
+[1.261s]         ^
+[1.261s] 
+[1.261s] ./build/robot_livreur/launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred
+[1.261s]     use_sim_time = LaunchConfiguration("use_sim_time")
+[1.261s]                                        ^
+[1.261s] 
+[1.261s] ./build/robot_livreur/launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred
+[1.261s]         name="TURTLEBOT3_MODEL",
+[1.261s]              ^
+[1.261s] 
+[1.261s] ./build/robot_livreur/launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred
+[1.261s]         value="burger"
+[1.261s]               ^
+[1.261s] 
+[1.261s] ./build/robot_livreur/launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred
+[1.262s]         name="GZ_SIM_RESOURCE_PATH",
+[1.262s]              ^
+[1.262s] 
+[1.262s] ./build/robot_livreur/launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred
+[1.262s]         value=os.path.join(turtlebot3_gazebo_dir, "models")
+[1.262s]                                                   ^
+[1.262s] 
+[1.262s] ./build/robot_livreur/launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred
+[1.262s]                 "launch",
+[1.262s]                 ^
+[1.262s] 
+[1.262s] ./build/robot_livreur/launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred
+[1.262s]                 "gz_sim.launch.py"
+[1.262s]                 ^
+[1.262s] 
+[1.262s] ./build/robot_livreur/launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred
+[1.262s]             "gz_args": f"-r {world_file}",
+[1.262s]             ^
+[1.262s] 
+[1.262s] ./build/robot_livreur/launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred
+[1.262s]             "gz_args": f"-r {world_file}",
+[1.262s]                        ^
+[1.263s] 
+[1.263s] ./build/robot_livreur/launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred
+[1.263s]             "on_exit_shutdown": "true"
+[1.263s]             ^
+[1.263s] 
+[1.263s] ./build/robot_livreur/launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred
+[1.263s]             "on_exit_shutdown": "true"
+[1.263s]                                 ^
+[1.263s] 
+[1.263s] ./build/robot_livreur/launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred
+[1.263s]         package="ros_gz_sim",
+[1.263s]                 ^
+[1.263s] 
+[1.263s] ./build/robot_livreur/launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred
+[1.263s]         executable="create",
+[1.263s]                    ^
+[1.263s] 
+[1.263s] ./build/robot_livreur/launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred
+[1.263s]             "-name", "burger",
+[1.263s]             ^
+[1.263s] 
+[1.263s] ./build/robot_livreur/launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred
+[1.263s]             "-name", "burger",
+[1.263s]                      ^
+[1.264s] 
+[1.264s] ./build/robot_livreur/launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred
+[1.264s]             "-file", robot_model_file,
+[1.264s]             ^
+[1.264s] 
+[1.264s] ./build/robot_livreur/launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred
+[1.264s]             "-x", "-4.0",
+[1.264s]             ^
+[1.264s] 
+[1.264s] ./build/robot_livreur/launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred
+[1.264s]             "-x", "-4.0",
+[1.264s]                   ^
+[1.264s] 
+[1.264s] ./build/robot_livreur/launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred
+[1.264s]             "-y", "-3.0",
+[1.264s]             ^
+[1.264s] 
+[1.264s] ./build/robot_livreur/launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred
+[1.264s]             "-y", "-3.0",
+[1.264s]                   ^
+[1.264s] 
+[1.265s] ./build/robot_livreur/launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred
+[1.265s]             "-z", "0.1"
+[1.265s]             ^
+[1.265s] 
+[1.265s] ./build/robot_livreur/launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred
+[1.265s]             "-z", "0.1"
+[1.265s]                   ^
+[1.265s] 
+[1.265s] ./build/robot_livreur/launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred
+[1.265s]         output="screen"
+[1.265s]                ^
+[1.265s] 
+[1.265s] ./build/robot_livreur/launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred
+[1.265s]                 "launch",
+[1.265s]                 ^
+[1.265s] 
+[1.265s] ./build/robot_livreur/launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred
+[1.265s]                 "robot_state_publisher.launch.py"
+[1.265s]                 ^
+[1.265s] 
+[1.265s] ./build/robot_livreur/launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred
+[1.265s]             "use_sim_time": use_sim_time,
+[1.266s]             ^
+[1.266s] 
+[1.266s] ./build/robot_livreur/launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred
+[1.266s]             "use_rviz": "false"
+[1.266s]             ^
+[1.266s] 
+[1.266s] ./build/robot_livreur/launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred
+[1.266s]             "use_rviz": "false"
+[1.266s]                         ^
+[1.266s] 
+[1.266s] ./build/robot_livreur/launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred
+[1.266s]         package="rviz2",
+[1.266s]                 ^
+[1.266s] 
+[1.266s] ./build/robot_livreur/launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred
+[1.266s]         executable="rviz2",
+[1.266s]                    ^
+[1.266s] 
+[1.266s] ./build/robot_livreur/launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred
+[1.266s]         arguments=["-d", rviz_config_file],
+[1.266s]                    ^
+[1.266s] 
+[1.267s] ./build/robot_livreur/launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred
+[1.267s]             {"use_sim_time": use_sim_time}
+[1.267s]              ^
+[1.267s] 
+[1.267s] ./build/robot_livreur/launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred
+[1.267s]         output="screen"
+[1.267s]                ^
+[1.267s] 
+[1.267s] ./build/robot_livreur/launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred
+[1.267s]         package="ros_gz_bridge",
+[1.267s]                 ^
+[1.267s] 
+[1.267s] ./build/robot_livreur/launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred
+[1.267s]         executable="parameter_bridge",
+[1.267s]                    ^
+[1.267s] 
+[1.267s] ./build/robot_livreur/launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred
+[1.267s]             "/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock",
+[1.267s]             ^
+[1.267s] 
+[1.267s] ./build/robot_livreur/launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred
+[1.267s]             "/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist",
+[1.268s]             ^
+[1.268s] 
+[1.268s] ./build/robot_livreur/launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred
+[1.268s]             "/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan",
+[1.268s]             ^
+[1.268s] 
+[1.268s] ./build/robot_livreur/launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred
+[1.268s]             "/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry",
+[1.268s]             ^
+[1.268s] 
+[1.268s] ./build/robot_livreur/launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred
+[1.268s]             "/tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V"
+[1.268s]             ^
+[1.268s] 
+[1.268s] ./build/robot_livreur/launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred
+[1.268s]             {"use_sim_time": use_sim_time}
+[1.268s]              ^
+[1.268s] 
+[1.268s] ./build/robot_livreur/launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred
+[1.269s]         output="screen"
+[1.269s]                ^
+[1.269s] 
+[1.269s] ./build/robot_livreur/launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred
+[1.269s]                 "launch",
+[1.269s]                 ^
+[1.269s] 
+[1.269s] ./build/robot_livreur/launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred
+[1.269s]                 "cartographer.launch.py"
+[1.269s]                 ^
+[1.269s] 
+[1.269s] ./build/robot_livreur/launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred
+[1.269s]             "use_sim_time": use_sim_time
+[1.269s]             ^
+[1.269s] 
+[1.269s] ./build/robot_livreur/launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred
+[1.269s]             "use_sim_time",
+[1.269s]             ^
+[1.269s] 
+[1.269s] ./build/robot_livreur/launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred
+[1.269s]             default_value="true"
+[1.270s]                           ^
+[1.270s] 
+[1.270s] ./build/robot_livreur/launch/simulation.launch.py:189:7: W292 no newline at end of file
+[1.270s]     ])      ^
+[1.270s] 
+[1.270s] ./build/robot_livreur/prefix_override/sitecustomize.py:4:100: E501 line too long (101 > 99 characters)
+[1.270s]     sys.prefix = sys.exec_prefix = '/home/manou/robot_livreur_ws/src/robotique/install/robot_livreur'
+[1.270s]                                                                                                    ^
+[1.270s] 
+[1.270s] ./build/robot_livreur/setup.py:2:1: I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.
+[1.270s] import os
+[1.270s] ^
+[1.270s] 
+[1.270s] ./build/robot_livreur/setup.py:2:1: I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.
+[1.270s] import os
+[1.270s] ^
+[1.270s] 
+[1.270s] ./build/robot_livreur/setup.py:3:1: I100 Import statements are in the wrong order. 'from glob import glob' should be before 'import os'
+[1.270s] from glob import glob
+[1.270s] ^
+[1.270s] 
+[1.270s] ./build/robot_livreur/setup.py:51:2: W292 no newline at end of file
+[1.270s] ) ^
+[1.271s] 
+[1.271s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable
+[1.271s] from launch.actions import (
+[1.271s] ^
+[1.271s] 
+[1.271s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred
+[1.271s]     robot_livreur_dir = get_package_share_directory("robot_livreur")
+[1.271s]                                                     ^
+[1.271s] 
+[1.271s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred
+[1.271s]     ros_gz_sim_dir = get_package_share_directory("ros_gz_sim")
+[1.271s]                                                  ^
+[1.271s] 
+[1.271s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred
+[1.271s]     turtlebot3_gazebo_dir = get_package_share_directory("turtlebot3_gazebo")
+[1.271s]                                                         ^
+[1.271s] 
+[1.271s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred
+[1.271s]     cartographer_dir = get_package_share_directory("turtlebot3_cartographer")
+[1.271s]                                                    ^
+[1.271s] 
+[1.271s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred
+[1.271s]         "config",
+[1.271s]         ^
+[1.272s] 
+[1.272s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred
+[1.272s]         "robot_livreur.rviz"
+[1.272s]         ^
+[1.272s] 
+[1.272s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred
+[1.272s]         "worlds",
+[1.272s]         ^
+[1.272s] 
+[1.272s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred
+[1.272s]         "delivery_world.sdf"
+[1.272s]         ^
+[1.272s] 
+[1.272s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred
+[1.272s]         "models",
+[1.272s]         ^
+[1.272s] 
+[1.272s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred
+[1.272s]         "turtlebot3_burger",
+[1.272s]         ^
+[1.272s] 
+[1.273s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred
+[1.273s]         "model.sdf"
+[1.273s]         ^
+[1.273s] 
+[1.273s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred
+[1.273s]     use_sim_time = LaunchConfiguration("use_sim_time")
+[1.273s]                                        ^
+[1.273s] 
+[1.273s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred
+[1.273s]         name="TURTLEBOT3_MODEL",
+[1.273s]              ^
+[1.273s] 
+[1.273s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred
+[1.273s]         value="burger"
+[1.273s]               ^
+[1.273s] 
+[1.273s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred
+[1.273s]         name="GZ_SIM_RESOURCE_PATH",
+[1.273s]              ^
+[1.273s] 
+[1.273s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred
+[1.273s]         value=os.path.join(turtlebot3_gazebo_dir, "models")
+[1.274s]                                                   ^
+[1.274s] 
+[1.274s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred
+[1.274s]                 "launch",
+[1.274s]                 ^
+[1.274s] 
+[1.274s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred
+[1.274s]                 "gz_sim.launch.py"
+[1.274s]                 ^
+[1.274s] 
+[1.274s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred
+[1.274s]             "gz_args": f"-r {world_file}",
+[1.274s]             ^
+[1.274s] 
+[1.274s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred
+[1.274s]             "gz_args": f"-r {world_file}",
+[1.274s]                        ^
+[1.274s] 
+[1.274s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred
+[1.274s]             "on_exit_shutdown": "true"
+[1.274s]             ^
+[1.274s] 
+[1.275s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred
+[1.275s]             "on_exit_shutdown": "true"
+[1.275s]                                 ^
+[1.275s] 
+[1.275s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred
+[1.275s]         package="ros_gz_sim",
+[1.275s]                 ^
+[1.275s] 
+[1.275s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred
+[1.275s]         executable="create",
+[1.275s]                    ^
+[1.275s] 
+[1.275s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred
+[1.275s]             "-name", "burger",
+[1.275s]             ^
+[1.275s] 
+[1.275s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred
+[1.275s]             "-name", "burger",
+[1.275s]                      ^
+[1.275s] 
+[1.275s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred
+[1.275s]             "-file", robot_model_file,
+[1.275s]             ^
+[1.275s] 
+[1.276s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred
+[1.276s]             "-x", "-4.0",
+[1.276s]             ^
+[1.276s] 
+[1.276s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred
+[1.276s]             "-x", "-4.0",
+[1.276s]                   ^
+[1.276s] 
+[1.276s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred
+[1.276s]             "-y", "-3.0",
+[1.276s]             ^
+[1.276s] 
+[1.276s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred
+[1.276s]             "-y", "-3.0",
+[1.276s]                   ^
+[1.276s] 
+[1.276s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred
+[1.276s]             "-z", "0.1"
+[1.276s]             ^
+[1.276s] 
+[1.276s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred
+[1.277s]             "-z", "0.1"
+[1.277s]                   ^
+[1.277s] 
+[1.277s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred
+[1.277s]         output="screen"
+[1.277s]                ^
+[1.277s] 
+[1.277s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred
+[1.277s]                 "launch",
+[1.277s]                 ^
+[1.277s] 
+[1.277s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred
+[1.277s]                 "robot_state_publisher.launch.py"
+[1.277s]                 ^
+[1.277s] 
+[1.277s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred
+[1.277s]             "use_sim_time": use_sim_time,
+[1.277s]             ^
+[1.277s] 
+[1.277s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred
+[1.277s]             "use_rviz": "false"
+[1.277s]             ^
+[1.277s] 
+[1.278s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred
+[1.278s]             "use_rviz": "false"
+[1.278s]                         ^
+[1.278s] 
+[1.278s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred
+[1.278s]         package="rviz2",
+[1.278s]                 ^
+[1.278s] 
+[1.278s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred
+[1.278s]         executable="rviz2",
+[1.278s]                    ^
+[1.278s] 
+[1.278s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred
+[1.278s]         arguments=["-d", rviz_config_file],
+[1.278s]                    ^
+[1.278s] 
+[1.278s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred
+[1.278s]             {"use_sim_time": use_sim_time}
+[1.278s]              ^
+[1.278s] 
+[1.278s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred
+[1.278s]         output="screen"
+[1.279s]                ^
+[1.279s] 
+[1.279s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred
+[1.279s]         package="ros_gz_bridge",
+[1.279s]                 ^
+[1.279s] 
+[1.279s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred
+[1.279s]         executable="parameter_bridge",
+[1.279s]                    ^
+[1.279s] 
+[1.279s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred
+[1.279s]             "/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock",
+[1.279s]             ^
+[1.279s] 
+[1.279s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred
+[1.279s]             "/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist",
+[1.279s]             ^
+[1.279s] 
+[1.279s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred
+[1.279s]             "/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan",
+[1.279s]             ^
+[1.279s] 
+[1.279s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred
+[1.279s]             "/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry",
+[1.280s]             ^
+[1.280s] 
+[1.280s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred
+[1.280s]             "/tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V"
+[1.280s]             ^
+[1.280s] 
+[1.280s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred
+[1.280s]             {"use_sim_time": use_sim_time}
+[1.280s]              ^
+[1.280s] 
+[1.280s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred
+[1.280s]         output="screen"
+[1.280s]                ^
+[1.280s] 
+[1.280s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred
+[1.280s]                 "launch",
+[1.280s]                 ^
+[1.280s] 
+[1.281s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred
+[1.281s]                 "cartographer.launch.py"
+[1.281s]                 ^
+[1.281s] 
+[1.281s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred
+[1.281s]             "use_sim_time": use_sim_time
+[1.281s]             ^
+[1.281s] 
+[1.281s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred
+[1.281s]             "use_sim_time",
+[1.281s]             ^
+[1.281s] 
+[1.281s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred
+[1.281s]             default_value="true"
+[1.281s]                           ^
+[1.282s] 
+[1.282s] ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py:189:7: W292 no newline at end of file
+[1.282s]     ])      ^
+[1.282s] 
+[1.282s] ./launch/autonomous_exploration.launch.py:24:49: Q000 Double quotes found but single quotes preferred
+[1.282s]     package_share = get_package_share_directory("robot_livreur")
+[1.282s]                                                 ^
+[1.282s] 
+[1.282s] ./launch/autonomous_exploration.launch.py:25:40: Q000 Double quotes found but single quotes preferred
+[1.282s]     use_sim_time = LaunchConfiguration("use_sim_time")
+[1.282s]                                        ^
+[1.282s] 
+[1.282s] ./launch/autonomous_exploration.launch.py:26:38: Q000 Double quotes found but single quotes preferred
+[1.282s]     map_output = LaunchConfiguration("map_output")
+[1.282s]                                      ^
+[1.282s] 
+[1.282s] ./launch/autonomous_exploration.launch.py:27:47: Q000 Double quotes found but single quotes preferred
+[1.282s]     params_file = os.path.join(package_share, "config", "nav2_autonomy.yaml")
+[1.282s]                                               ^
+[1.283s] 
+[1.283s] ./launch/autonomous_exploration.launch.py:27:57: Q000 Double quotes found but single quotes preferred
+[1.283s]     params_file = os.path.join(package_share, "config", "nav2_autonomy.yaml")
+[1.283s]                                                         ^
+[1.283s] 
+[1.283s] ./launch/autonomous_exploration.launch.py:31:41: Q000 Double quotes found but single quotes preferred
+[1.283s]             os.path.join(package_share, "launch", "simulation.launch.py")
+[1.283s]                                         ^
+[1.283s] 
+[1.283s] ./launch/autonomous_exploration.launch.py:31:51: Q000 Double quotes found but single quotes preferred
+[1.283s]             os.path.join(package_share, "launch", "simulation.launch.py")
+[1.283s]                                                   ^
+[1.283s] 
+[1.283s] ./launch/autonomous_exploration.launch.py:33:27: Q000 Double quotes found but single quotes preferred
+[1.283s]         launch_arguments={"use_sim_time": use_sim_time}.items(),
+[1.283s]                           ^
+[1.283s] 
+[1.283s] ./launch/autonomous_exploration.launch.py:37:17: Q000 Double quotes found but single quotes preferred
+[1.283s]         package="robot_livreur",
+[1.283s]                 ^
+[1.283s] 
+[1.284s] ./launch/autonomous_exploration.launch.py:38:20: Q000 Double quotes found but single quotes preferred
+[1.284s]         executable="bootstrap_mapping",
+[1.284s]                    ^
+[1.284s] 
+[1.284s] ./launch/autonomous_exploration.launch.py:39:16: Q000 Double quotes found but single quotes preferred
+[1.284s]         output="screen",
+[1.284s]                ^
+[1.284s] 
+[1.284s] ./launch/autonomous_exploration.launch.py:42:17: Q000 Double quotes found but single quotes preferred
+[1.284s]                 "use_sim_time": use_sim_time,
+[1.284s]                 ^
+[1.284s] 
+[1.284s] ./launch/autonomous_exploration.launch.py:43:17: Q000 Double quotes found but single quotes preferred
+[1.284s]                 "bootstrap_speed": 0.05,
+[1.284s]                 ^
+[1.284s] 
+[1.284s] ./launch/autonomous_exploration.launch.py:44:17: Q000 Double quotes found but single quotes preferred
+[1.284s]                 "max_forward_distance": 2.8,
+[1.284s]                 ^
+[1.284s] 
+[1.284s] ./launch/autonomous_exploration.launch.py:45:17: Q000 Double quotes found but single quotes preferred
+[1.284s]                 "safe_stop_distance": 0.6,
+[1.285s]                 ^
+[1.285s] 
+[1.285s] ./launch/autonomous_exploration.launch.py:52:21: Q000 Double quotes found but single quotes preferred
+[1.285s]             package="nav2_controller",
+[1.285s]                     ^
+[1.285s] 
+[1.285s] ./launch/autonomous_exploration.launch.py:53:24: Q000 Double quotes found but single quotes preferred
+[1.285s]             executable="controller_server",
+[1.285s]                        ^
+[1.285s] 
+[1.285s] ./launch/autonomous_exploration.launch.py:54:20: Q000 Double quotes found but single quotes preferred
+[1.285s]             output="screen",
+[1.285s]                    ^
+[1.285s] 
+[1.285s] ./launch/autonomous_exploration.launch.py:55:39: Q000 Double quotes found but single quotes preferred
+[1.285s]             parameters=[params_file, {"use_sim_time": use_sim_time}],
+[1.285s]                                       ^
+[1.285s] 
+[1.285s] ./launch/autonomous_exploration.launch.py:56:26: Q000 Double quotes found but single quotes preferred
+[1.285s]             remappings=[("cmd_vel", "/cmd_vel")],
+[1.285s]                          ^
+[1.285s] 
+[1.286s] ./launch/autonomous_exploration.launch.py:56:37: Q000 Double quotes found but single quotes preferred
+[1.286s]             remappings=[("cmd_vel", "/cmd_vel")],
+[1.286s]                                     ^
+[1.286s] 
+[1.286s] ./launch/autonomous_exploration.launch.py:59:21: Q000 Double quotes found but single quotes preferred
+[1.286s]             package="nav2_planner",
+[1.286s]                     ^
+[1.286s] 
+[1.286s] ./launch/autonomous_exploration.launch.py:60:24: Q000 Double quotes found but single quotes preferred
+[1.286s]             executable="planner_server",
+[1.286s]                        ^
+[1.286s] 
+[1.286s] ./launch/autonomous_exploration.launch.py:61:20: Q000 Double quotes found but single quotes preferred
+[1.286s]             output="screen",
+[1.286s]                    ^
+[1.286s] 
+[1.286s] ./launch/autonomous_exploration.launch.py:62:39: Q000 Double quotes found but single quotes preferred
+[1.286s]             parameters=[params_file, {"use_sim_time": use_sim_time}],
+[1.286s]                                       ^
+[1.286s] 
+[1.286s] ./launch/autonomous_exploration.launch.py:65:21: Q000 Double quotes found but single quotes preferred
+[1.286s]             package="nav2_behaviors",
+[1.287s]                     ^
+[1.287s] 
+[1.287s] ./launch/autonomous_exploration.launch.py:66:24: Q000 Double quotes found but single quotes preferred
+[1.287s]             executable="behavior_server",
+[1.287s]                        ^
+[1.287s] 
+[1.287s] ./launch/autonomous_exploration.launch.py:67:20: Q000 Double quotes found but single quotes preferred
+[1.287s]             output="screen",
+[1.287s]                    ^
+[1.287s] 
+[1.287s] ./launch/autonomous_exploration.launch.py:68:39: Q000 Double quotes found but single quotes preferred
+[1.287s]             parameters=[params_file, {"use_sim_time": use_sim_time}],
+[1.287s]                                       ^
+[1.287s] 
+[1.287s] ./launch/autonomous_exploration.launch.py:69:26: Q000 Double quotes found but single quotes preferred
+[1.287s]             remappings=[("cmd_vel", "/cmd_vel")],
+[1.287s]                          ^
+[1.287s] 
+[1.287s] ./launch/autonomous_exploration.launch.py:69:37: Q000 Double quotes found but single quotes preferred
+[1.287s]             remappings=[("cmd_vel", "/cmd_vel")],
+[1.287s]                                     ^
+[1.288s] 
+[1.288s] ./launch/autonomous_exploration.launch.py:72:21: Q000 Double quotes found but single quotes preferred
+[1.288s]             package="nav2_bt_navigator",
+[1.288s]                     ^
+[1.288s] 
+[1.288s] ./launch/autonomous_exploration.launch.py:73:24: Q000 Double quotes found but single quotes preferred
+[1.288s]             executable="bt_navigator",
+[1.288s]                        ^
+[1.288s] 
+[1.288s] ./launch/autonomous_exploration.launch.py:74:20: Q000 Double quotes found but single quotes preferred
+[1.288s]             output="screen",
+[1.288s]                    ^
+[1.288s] 
+[1.288s] ./launch/autonomous_exploration.launch.py:75:39: Q000 Double quotes found but single quotes preferred
+[1.288s]             parameters=[params_file, {"use_sim_time": use_sim_time}],
+[1.288s]                                       ^
+[1.288s] 
+[1.288s] ./launch/autonomous_exploration.launch.py:78:21: Q000 Double quotes found but single quotes preferred
+[1.288s]             package="nav2_lifecycle_manager",
+[1.288s]                     ^
+[1.288s] 
+[1.289s] ./launch/autonomous_exploration.launch.py:79:24: Q000 Double quotes found but single quotes preferred
+[1.289s]             executable="lifecycle_manager",
+[1.289s]                        ^
+[1.289s] 
+[1.289s] ./launch/autonomous_exploration.launch.py:80:18: Q000 Double quotes found but single quotes preferred
+[1.289s]             name="lifecycle_manager_navigation",
+[1.289s]                  ^
+[1.289s] 
+[1.289s] ./launch/autonomous_exploration.launch.py:81:20: Q000 Double quotes found but single quotes preferred
+[1.289s]             output="screen",
+[1.289s]                    ^
+[1.289s] 
+[1.289s] ./launch/autonomous_exploration.launch.py:84:21: Q000 Double quotes found but single quotes preferred
+[1.289s]                     "use_sim_time": use_sim_time,
+[1.289s]                     ^
+[1.289s] 
+[1.289s] ./launch/autonomous_exploration.launch.py:85:21: Q000 Double quotes found but single quotes preferred
+[1.289s]                     "autostart": True,
+[1.289s]                     ^
+[1.289s] 
+[1.289s] ./launch/autonomous_exploration.launch.py:86:21: Q000 Double quotes found but single quotes preferred
+[1.289s]                     "node_names": [
+[1.290s]                     ^
+[1.290s] 
+[1.290s] ./launch/autonomous_exploration.launch.py:87:25: Q000 Double quotes found but single quotes preferred
+[1.290s]                         "controller_server",
+[1.290s]                         ^
+[1.290s] 
+[1.290s] ./launch/autonomous_exploration.launch.py:88:25: Q000 Double quotes found but single quotes preferred
+[1.290s]                         "planner_server",
+[1.290s]                         ^
+[1.290s] 
+[1.290s] ./launch/autonomous_exploration.launch.py:89:25: Q000 Double quotes found but single quotes preferred
+[1.290s]                         "behavior_server",
+[1.290s]                         ^
+[1.290s] 
+[1.290s] ./launch/autonomous_exploration.launch.py:90:25: Q000 Double quotes found but single quotes preferred
+[1.290s]                         "bt_navigator",
+[1.290s]                         ^
+[1.290s] 
+[1.290s] ./launch/autonomous_exploration.launch.py:98:17: Q000 Double quotes found but single quotes preferred
+[1.290s]         package="robot_livreur",
+[1.290s]                 ^
+[1.290s] 
+[1.291s] ./launch/autonomous_exploration.launch.py:99:20: Q000 Double quotes found but single quotes preferred
+[1.291s]         executable="frontier_explorer",
+[1.291s]                    ^
+[1.291s] 
+[1.291s] ./launch/autonomous_exploration.launch.py:100:16: Q000 Double quotes found but single quotes preferred
+[1.291s]         output="screen",
+[1.291s]                ^
+[1.291s] 
+[1.291s] ./launch/autonomous_exploration.launch.py:103:17: Q000 Double quotes found but single quotes preferred
+[1.291s]                 "use_sim_time": use_sim_time,
+[1.291s]                 ^
+[1.291s] 
+[1.291s] ./launch/autonomous_exploration.launch.py:104:17: Q000 Double quotes found but single quotes preferred
+[1.291s]                 "min_x": -9.0,
+[1.291s]                 ^
+[1.291s] 
+[1.291s] ./launch/autonomous_exploration.launch.py:105:17: Q000 Double quotes found but single quotes preferred
+[1.291s]                 "max_x": 9.0,
+[1.291s]                 ^
+[1.291s] 
+[1.291s] ./launch/autonomous_exploration.launch.py:106:17: Q000 Double quotes found but single quotes preferred
+[1.291s]                 "min_y": -9.0,
+[1.291s]                 ^
+[1.292s] 
+[1.292s] ./launch/autonomous_exploration.launch.py:107:17: Q000 Double quotes found but single quotes preferred
+[1.292s]                 "max_y": 9.0,
+[1.292s]                 ^
+[1.292s] 
+[1.292s] ./launch/autonomous_exploration.launch.py:108:17: Q000 Double quotes found but single quotes preferred
+[1.292s]                 "minimum_frontier_cells": 8,
+[1.292s]                 ^
+[1.292s] 
+[1.292s] ./launch/autonomous_exploration.launch.py:109:17: Q000 Double quotes found but single quotes preferred
+[1.292s]                 "no_frontier_cycles": 15,
+[1.292s]                 ^
+[1.292s] 
+[1.292s] ./launch/autonomous_exploration.launch.py:115:17: Q000 Double quotes found but single quotes preferred
+[1.292s]         package="nav2_map_server",
+[1.292s]                 ^
+[1.292s] 
+[1.292s] ./launch/autonomous_exploration.launch.py:116:20: Q000 Double quotes found but single quotes preferred
+[1.292s]         executable="map_saver_cli",
+[1.292s]                    ^
+[1.293s] 
+[1.293s] ./launch/autonomous_exploration.launch.py:117:20: Q000 Double quotes found but single quotes preferred
+[1.293s]         arguments=["-f", map_output],
+[1.293s]                    ^
+[1.293s] 
+[1.293s] ./launch/autonomous_exploration.launch.py:118:16: Q000 Double quotes found but single quotes preferred
+[1.293s]         output="screen",
+[1.293s]                ^
+[1.293s] 
+[1.293s] ./launch/autonomous_exploration.launch.py:119:22: Q000 Double quotes found but single quotes preferred
+[1.293s]         parameters=[{"map_subscribe_transient_local": False}],
+[1.293s]                      ^
+[1.293s] 
+[1.293s] ./launch/autonomous_exploration.launch.py:125:30: Q000 Double quotes found but single quotes preferred
+[1.293s]                 LogError(msg="Map bootstrap failed; autonomous navigation aborted."),
+[1.293s]                              ^
+[1.293s] 
+[1.293s] ./launch/autonomous_exploration.launch.py:126:33: Q000 Double quotes found but single quotes preferred
+[1.293s]                 Shutdown(reason="No usable initial Cartographer map."),
+[1.293s]                                 ^
+[1.293s] 
+[1.293s] ./launch/autonomous_exploration.launch.py:129:25: Q000 Double quotes found but single quotes preferred
+[1.293s]             LogInfo(msg="Initial map is ready; starting Nav2 exploration."),
+[1.294s]                         ^
+[1.294s] 
+[1.294s] ./launch/autonomous_exploration.launch.py:137:30: Q000 Double quotes found but single quotes preferred
+[1.294s]                 LogError(msg="Frontier exploration failed; map was not saved."),
+[1.294s]                              ^
+[1.294s] 
+[1.294s] ./launch/autonomous_exploration.launch.py:138:33: Q000 Double quotes found but single quotes preferred
+[1.294s]                 Shutdown(reason="Autonomous exploration failed."),
+[1.294s]                                 ^
+[1.294s] 
+[1.294s] ./launch/autonomous_exploration.launch.py:141:25: Q000 Double quotes found but single quotes preferred
+[1.294s]             LogInfo(msg="Exploration complete; saving a separate map."),
+[1.294s]                         ^
+[1.294s] 
+[1.294s] ./launch/autonomous_exploration.launch.py:146:33: Q000 Double quotes found but single quotes preferred
+[1.294s]         return [Shutdown(reason="Autonomous mapping result saved.")]
+[1.294s]                                 ^
+[1.294s] 
+[1.294s] ./launch/autonomous_exploration.launch.py:151:17: Q000 Double quotes found but single quotes preferred
+[1.294s]                 "use_sim_time",
+[1.294s]                 ^
+[1.294s] 
+[1.295s] ./launch/autonomous_exploration.launch.py:152:31: Q000 Double quotes found but single quotes preferred
+[1.295s]                 default_value="true",
+[1.295s]                               ^
+[1.295s] 
+[1.295s] ./launch/autonomous_exploration.launch.py:153:29: Q000 Double quotes found but single quotes preferred
+[1.295s]                 description="Use the Gazebo simulation clock.",
+[1.295s]                             ^
+[1.295s] 
+[1.295s] ./launch/autonomous_exploration.launch.py:156:17: Q000 Double quotes found but single quotes preferred
+[1.295s]                 "map_output",
+[1.295s]                 ^
+[1.295s] 
+[1.295s] ./launch/autonomous_exploration.launch.py:159:23: Q000 Double quotes found but single quotes preferred
+[1.295s]                     / "robot_livreur_ws"
+[1.295s]                       ^
+[1.295s] 
+[1.295s] ./launch/autonomous_exploration.launch.py:160:23: Q000 Double quotes found but single quotes preferred
+[1.295s]                     / "src"
+[1.295s]                       ^
+[1.295s] 
+[1.295s] ./launch/autonomous_exploration.launch.py:161:23: Q000 Double quotes found but single quotes preferred
+[1.295s]                     / "robotique"
+[1.295s]                       ^
+[1.296s] 
+[1.296s] ./launch/autonomous_exploration.launch.py:162:23: Q000 Double quotes found but single quotes preferred
+[1.296s]                     / "maps"
+[1.296s]                       ^
+[1.296s] 
+[1.296s] ./launch/autonomous_exploration.launch.py:163:23: Q000 Double quotes found but single quotes preferred
+[1.296s]                     / "delivery_map_autonomous"
+[1.296s]                       ^
+[1.296s] 
+[1.296s] ./launch/autonomous_exploration.launch.py:165:29: Q000 Double quotes found but single quotes preferred
+[1.296s]                 description="Output basename for the newly explored map.",
+[1.296s]                             ^
+[1.296s] 
+[1.296s] ./launch/simulation.launch.py:6:1: I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable
+[1.296s] from launch.actions import (
+[1.296s] ^
+[1.296s] 
+[1.296s] ./launch/simulation.launch.py:24:53: Q000 Double quotes found but single quotes preferred
+[1.296s]     robot_livreur_dir = get_package_share_directory("robot_livreur")
+[1.296s]                                                     ^
+[1.297s] 
+[1.297s] ./launch/simulation.launch.py:25:50: Q000 Double quotes found but single quotes preferred
+[1.297s]     ros_gz_sim_dir = get_package_share_directory("ros_gz_sim")
+[1.297s]                                                  ^
+[1.297s] 
+[1.297s] ./launch/simulation.launch.py:26:57: Q000 Double quotes found but single quotes preferred
+[1.297s]     turtlebot3_gazebo_dir = get_package_share_directory("turtlebot3_gazebo")
+[1.297s]                                                         ^
+[1.297s] 
+[1.297s] ./launch/simulation.launch.py:27:52: Q000 Double quotes found but single quotes preferred
+[1.297s]     cartographer_dir = get_package_share_directory("turtlebot3_cartographer")
+[1.297s]                                                    ^
+[1.297s] 
+[1.297s] ./launch/simulation.launch.py:30:9: Q000 Double quotes found but single quotes preferred
+[1.297s]         "config",
+[1.297s]         ^
+[1.297s] 
+[1.297s] ./launch/simulation.launch.py:31:9: Q000 Double quotes found but single quotes preferred
+[1.297s]         "robot_livreur.rviz"
+[1.297s]         ^
+[1.297s] 
+[1.297s] ./launch/simulation.launch.py:40:9: Q000 Double quotes found but single quotes preferred
+[1.297s]         "worlds",
+[1.298s]         ^
+[1.298s] 
+[1.298s] ./launch/simulation.launch.py:41:9: Q000 Double quotes found but single quotes preferred
+[1.298s]         "delivery_world.sdf"
+[1.298s]         ^
+[1.298s] 
+[1.298s] ./launch/simulation.launch.py:46:9: Q000 Double quotes found but single quotes preferred
+[1.298s]         "models",
+[1.298s]         ^
+[1.298s] 
+[1.298s] ./launch/simulation.launch.py:47:9: Q000 Double quotes found but single quotes preferred
+[1.298s]         "turtlebot3_burger",
+[1.298s]         ^
+[1.298s] 
+[1.298s] ./launch/simulation.launch.py:48:9: Q000 Double quotes found but single quotes preferred
+[1.298s]         "model.sdf"
+[1.298s]         ^
+[1.298s] 
+[1.298s] ./launch/simulation.launch.py:51:40: Q000 Double quotes found but single quotes preferred
+[1.298s]     use_sim_time = LaunchConfiguration("use_sim_time")
+[1.298s]                                        ^
+[1.298s] 
+[1.298s] ./launch/simulation.launch.py:58:14: Q000 Double quotes found but single quotes preferred
+[1.299s]         name="TURTLEBOT3_MODEL",
+[1.299s]              ^
+[1.299s] 
+[1.299s] ./launch/simulation.launch.py:59:15: Q000 Double quotes found but single quotes preferred
+[1.299s]         value="burger"
+[1.299s]               ^
+[1.299s] 
+[1.299s] ./launch/simulation.launch.py:63:14: Q000 Double quotes found but single quotes preferred
+[1.299s]         name="GZ_SIM_RESOURCE_PATH",
+[1.299s]              ^
+[1.299s] 
+[1.299s] ./launch/simulation.launch.py:64:51: Q000 Double quotes found but single quotes preferred
+[1.299s]         value=os.path.join(turtlebot3_gazebo_dir, "models")
+[1.299s]                                                   ^
+[1.299s] 
+[1.299s] ./launch/simulation.launch.py:75:17: Q000 Double quotes found but single quotes preferred
+[1.299s]                 "launch",
+[1.299s]                 ^
+[1.299s] 
+[1.299s] ./launch/simulation.launch.py:76:17: Q000 Double quotes found but single quotes preferred
+[1.299s]                 "gz_sim.launch.py"
+[1.299s]                 ^
+[1.300s] 
+[1.300s] ./launch/simulation.launch.py:80:13: Q000 Double quotes found but single quotes preferred
+[1.300s]             "gz_args": f"-r {world_file}",
+[1.300s]             ^
+[1.300s] 
+[1.300s] ./launch/simulation.launch.py:80:24: Q000 Double quotes found but single quotes preferred
+[1.300s]             "gz_args": f"-r {world_file}",
+[1.300s]                        ^
+[1.300s] 
+[1.300s] ./launch/simulation.launch.py:81:13: Q000 Double quotes found but single quotes preferred
+[1.300s]             "on_exit_shutdown": "true"
+[1.300s]             ^
+[1.300s] 
+[1.300s] ./launch/simulation.launch.py:81:33: Q000 Double quotes found but single quotes preferred
+[1.300s]             "on_exit_shutdown": "true"
+[1.300s]                                 ^
+[1.300s] 
+[1.300s] ./launch/simulation.launch.py:90:17: Q000 Double quotes found but single quotes preferred
+[1.300s]         package="ros_gz_sim",
+[1.300s]                 ^
+[1.301s] 
+[1.301s] ./launch/simulation.launch.py:91:20: Q000 Double quotes found but single quotes preferred
+[1.301s]         executable="create",
+[1.301s]                    ^
+[1.301s] 
+[1.301s] ./launch/simulation.launch.py:93:13: Q000 Double quotes found but single quotes preferred
+[1.301s]             "-name", "burger",
+[1.301s]             ^
+[1.301s] 
+[1.301s] ./launch/simulation.launch.py:93:22: Q000 Double quotes found but single quotes preferred
+[1.301s]             "-name", "burger",
+[1.301s]                      ^
+[1.301s] 
+[1.301s] ./launch/simulation.launch.py:94:13: Q000 Double quotes found but single quotes preferred
+[1.301s]             "-file", robot_model_file,
+[1.301s]             ^
+[1.301s] 
+[1.301s] ./launch/simulation.launch.py:95:13: Q000 Double quotes found but single quotes preferred
+[1.301s]             "-x", "-4.0",
+[1.301s]             ^
+[1.301s] 
+[1.301s] ./launch/simulation.launch.py:95:19: Q000 Double quotes found but single quotes preferred
+[1.301s]             "-x", "-4.0",
+[1.302s]                   ^
+[1.302s] 
+[1.302s] ./launch/simulation.launch.py:96:13: Q000 Double quotes found but single quotes preferred
+[1.302s]             "-y", "-3.0",
+[1.302s]             ^
+[1.302s] 
+[1.302s] ./launch/simulation.launch.py:96:19: Q000 Double quotes found but single quotes preferred
+[1.302s]             "-y", "-3.0",
+[1.302s]                   ^
+[1.302s] 
+[1.302s] ./launch/simulation.launch.py:97:13: Q000 Double quotes found but single quotes preferred
+[1.302s]             "-z", "0.1"
+[1.302s]             ^
+[1.302s] 
+[1.302s] ./launch/simulation.launch.py:97:19: Q000 Double quotes found but single quotes preferred
+[1.302s]             "-z", "0.1"
+[1.302s]                   ^
+[1.302s] 
+[1.302s] ./launch/simulation.launch.py:99:16: Q000 Double quotes found but single quotes preferred
+[1.302s]         output="screen"
+[1.302s]                ^
+[1.302s] 
+[1.303s] ./launch/simulation.launch.py:110:17: Q000 Double quotes found but single quotes preferred
+[1.303s]                 "launch",
+[1.303s]                 ^
+[1.303s] 
+[1.303s] ./launch/simulation.launch.py:111:17: Q000 Double quotes found but single quotes preferred
+[1.303s]                 "robot_state_publisher.launch.py"
+[1.303s]                 ^
+[1.303s] 
+[1.303s] ./launch/simulation.launch.py:115:13: Q000 Double quotes found but single quotes preferred
+[1.303s]             "use_sim_time": use_sim_time,
+[1.303s]             ^
+[1.303s] 
+[1.303s] ./launch/simulation.launch.py:116:13: Q000 Double quotes found but single quotes preferred
+[1.303s]             "use_rviz": "false"
+[1.303s]             ^
+[1.303s] 
+[1.303s] ./launch/simulation.launch.py:116:25: Q000 Double quotes found but single quotes preferred
+[1.303s]             "use_rviz": "false"
+[1.303s]                         ^
+[1.303s] 
+[1.303s] ./launch/simulation.launch.py:121:17: Q000 Double quotes found but single quotes preferred
+[1.303s]         package="rviz2",
+[1.304s]                 ^
+[1.304s] 
+[1.304s] ./launch/simulation.launch.py:122:20: Q000 Double quotes found but single quotes preferred
+[1.304s]         executable="rviz2",
+[1.304s]                    ^
+[1.304s] 
+[1.304s] ./launch/simulation.launch.py:123:20: Q000 Double quotes found but single quotes preferred
+[1.304s]         arguments=["-d", rviz_config_file],
+[1.304s]                    ^
+[1.304s] 
+[1.304s] ./launch/simulation.launch.py:125:14: Q000 Double quotes found but single quotes preferred
+[1.304s]             {"use_sim_time": use_sim_time}
+[1.304s]              ^
+[1.304s] 
+[1.304s] ./launch/simulation.launch.py:127:16: Q000 Double quotes found but single quotes preferred
+[1.304s]         output="screen"
+[1.304s]                ^
+[1.304s] 
+[1.304s] ./launch/simulation.launch.py:135:17: Q000 Double quotes found but single quotes preferred
+[1.304s]         package="ros_gz_bridge",
+[1.305s]                 ^
+[1.305s] 
+[1.305s] ./launch/simulation.launch.py:136:20: Q000 Double quotes found but single quotes preferred
+[1.305s]         executable="parameter_bridge",
+[1.305s]                    ^
+[1.305s] 
+[1.305s] ./launch/simulation.launch.py:138:13: Q000 Double quotes found but single quotes preferred
+[1.305s]             "/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock",
+[1.305s]             ^
+[1.305s] 
+[1.305s] ./launch/simulation.launch.py:139:13: Q000 Double quotes found but single quotes preferred
+[1.305s]             "/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist",
+[1.305s]             ^
+[1.305s] 
+[1.305s] ./launch/simulation.launch.py:140:13: Q000 Double quotes found but single quotes preferred
+[1.305s]             "/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan",
+[1.305s]             ^
+[1.305s] 
+[1.305s] ./launch/simulation.launch.py:141:13: Q000 Double quotes found but single quotes preferred
+[1.305s]             "/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry",
+[1.305s]             ^
+[1.305s] 
+[1.305s] ./launch/simulation.launch.py:142:13: Q000 Double quotes found but single quotes preferred
+[1.306s]             "/tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V"
+[1.306s]             ^
+[1.306s] 
+[1.306s] ./launch/simulation.launch.py:145:14: Q000 Double quotes found but single quotes preferred
+[1.306s]             {"use_sim_time": use_sim_time}
+[1.306s]              ^
+[1.306s] 
+[1.306s] ./launch/simulation.launch.py:147:16: Q000 Double quotes found but single quotes preferred
+[1.306s]         output="screen"
+[1.306s]                ^
+[1.306s] 
+[1.306s] ./launch/simulation.launch.py:158:17: Q000 Double quotes found but single quotes preferred
+[1.307s]                 "launch",
+[1.307s]                 ^
+[1.307s] 
+[1.307s] ./launch/simulation.launch.py:159:17: Q000 Double quotes found but single quotes preferred
+[1.307s]                 "cartographer.launch.py"
+[1.307s]                 ^
+[1.308s] 
+[1.308s] ./launch/simulation.launch.py:163:13: Q000 Double quotes found but single quotes preferred
+[1.308s]             "use_sim_time": use_sim_time
+[1.308s]             ^
+[1.308s] 
+[1.308s] ./launch/simulation.launch.py:174:13: Q000 Double quotes found but single quotes preferred
+[1.309s]             "use_sim_time",
+[1.309s]             ^
+[1.309s] 
+[1.309s] ./launch/simulation.launch.py:175:27: Q000 Double quotes found but single quotes preferred
+[1.309s]             default_value="true"
+[1.310s]                           ^
+[1.310s] 
+[1.310s] ./launch/simulation.launch.py:189:7: W292 no newline at end of file
+[1.310s]     ])      ^
+[1.310s] 
+[1.310s] ./robot_livreur/autonomy/bootstrap_mapping.py:7:1: I100 Import statements are in the wrong order. 'from geometry_msgs.msg import Twist' should be before 'import rclpy'
+[1.311s] from geometry_msgs.msg import Twist
+[1.311s] ^
+[1.311s] 
+[1.311s] ./robot_livreur/autonomy/bootstrap_mapping.py:19:26: Q000 Double quotes found but single quotes preferred
+[1.311s]         super().__init__("mapping_bootstrap")
+[1.311s]                          ^
+[1.311s] 
+[1.312s] ./robot_livreur/autonomy/bootstrap_mapping.py:20:32: Q000 Double quotes found but single quotes preferred
+[1.313s]         self.declare_parameter("bootstrap_speed", 0.05)
+[1.313s]                                ^
+[1.313s] 
+[1.313s] ./robot_livreur/autonomy/bootstrap_mapping.py:21:32: Q000 Double quotes found but single quotes preferred
+[1.313s]         self.declare_parameter("max_forward_distance", 2.8)
+[1.313s]                                ^
+[1.313s] 
+[1.314s] ./robot_livreur/autonomy/bootstrap_mapping.py:22:32: Q000 Double quotes found but single quotes preferred
+[1.314s]         self.declare_parameter("safe_stop_distance", 0.6)
+[1.314s]                                ^
+[1.314s] 
+[1.314s] ./robot_livreur/autonomy/bootstrap_mapping.py:23:32: Q000 Double quotes found but single quotes preferred
+[1.315s]         self.declare_parameter("startup_timeout", 120.0)
+[1.315s]                                ^
+[1.315s] 
+[1.315s] ./robot_livreur/autonomy/bootstrap_mapping.py:24:32: Q000 Double quotes found but single quotes preferred
+[1.315s]         self.declare_parameter("map_timeout", 45.0)
+[1.315s]                                ^
+[1.315s] 
+[1.315s] ./robot_livreur/autonomy/bootstrap_mapping.py:26:48: Q000 Double quotes found but single quotes preferred
+[1.315s]         self._speed = float(self.get_parameter("bootstrap_speed").value)
+[1.315s]                                                ^
+[1.315s] 
+[1.315s] ./robot_livreur/autonomy/bootstrap_mapping.py:28:32: Q000 Double quotes found but single quotes preferred
+[1.315s]             self.get_parameter("max_forward_distance").value
+[1.315s]                                ^
+[1.315s] 
+[1.315s] ./robot_livreur/autonomy/bootstrap_mapping.py:31:32: Q000 Double quotes found but single quotes preferred
+[1.315s]             self.get_parameter("safe_stop_distance").value
+[1.315s]                                ^
+[1.315s] 
+[1.315s] ./robot_livreur/autonomy/bootstrap_mapping.py:34:32: Q000 Double quotes found but single quotes preferred
+[1.316s]             self.get_parameter("startup_timeout").value
+[1.316s]                                ^
+[1.316s] 
+[1.316s] ./robot_livreur/autonomy/bootstrap_mapping.py:36:54: Q000 Double quotes found but single quotes preferred
+[1.316s]         self._map_timeout = float(self.get_parameter("map_timeout").value)
+[1.316s]                                                      ^
+[1.316s] 
+[1.316s] ./robot_livreur/autonomy/bootstrap_mapping.py:39:20: Q000 Double quotes found but single quotes preferred
+[1.316s]             Twist, "/cmd_vel", 10
+[1.316s]                    ^
+[1.316s] 
+[1.316s] ./robot_livreur/autonomy/bootstrap_mapping.py:41:45: Q000 Double quotes found but single quotes preferred
+[1.316s]         self.create_subscription(LaserScan, "/scan", self._scan_callback, 10)
+[1.316s]                                             ^
+[1.316s] 
+[1.316s] ./robot_livreur/autonomy/bootstrap_mapping.py:42:44: Q000 Double quotes found but single quotes preferred
+[1.316s]         self.create_subscription(Odometry, "/odom", self._odom_callback, 10)
+[1.316s]                                            ^
+[1.316s] 
+[1.317s] ./robot_livreur/autonomy/bootstrap_mapping.py:44:28: Q000 Double quotes found but single quotes preferred
+[1.317s]             OccupancyGrid, "/map", self._map_callback, 10
+[1.317s]                            ^
+[1.317s] 
+[1.317s] ./robot_livreur/autonomy/bootstrap_mapping.py:60:13: Q000 Double quotes found but single quotes preferred
+[1.317s]             "Waiting for odometry and LiDAR before starting the safe map seed."
+[1.317s]             ^
+[1.317s] 
+[1.317s] ./robot_livreur/autonomy/bootstrap_mapping.py:121:17: Q000 Double quotes found but single quotes preferred
+[1.317s]                 "Timed out waiting for the LiDAR, odometry, or initial map.",
+[1.317s]                 ^
+[1.317s] 
+[1.317s] ./robot_livreur/autonomy/bootstrap_mapping.py:134:21: Q000 Double quotes found but single quotes preferred
+[1.317s]                     "A close obstacle is ahead; refusing the mapping bootstrap.",
+[1.317s]                     ^
+[1.317s] 
+[1.317s] ./robot_livreur/autonomy/bootstrap_mapping.py:141:21: Q000 Double quotes found but single quotes preferred
+[1.317s]                     "LiDAR return detected; stopping and waiting for "
+[1.317s]                     ^
+[1.317s] 
+[1.317s] ./robot_livreur/autonomy/bootstrap_mapping.py:150:25: Q000 Double quotes found but single quotes preferred
+[1.317s]                         "map", "odom", Time()
+[1.318s]                         ^
+[1.318s] 
+[1.318s] ./robot_livreur/autonomy/bootstrap_mapping.py:150:32: Q000 Double quotes found but single quotes preferred
+[1.318s]                         "map", "odom", Time()
+[1.318s]                                ^
+[1.318s] 
+[1.318s] ./robot_livreur/autonomy/bootstrap_mapping.py:157:25: Q000 Double quotes found but single quotes preferred
+[1.318s]                         "Initial map and map-to-odom transform are ready.",
+[1.318s]                         ^
+[1.318s] 
+[1.318s] ./robot_livreur/autonomy/bootstrap_mapping.py:164:21: Q000 Double quotes found but single quotes preferred
+[1.318s]                     "Cartographer did not publish a usable map and "
+[1.318s]                     ^
+[1.318s] 
+[1.318s] ./robot_livreur/autonomy/bootstrap_mapping.py:165:21: Q000 Double quotes found but single quotes preferred
+[1.318s]                     "map-to-odom transform after the LiDAR return.",
+[1.318s]                     ^
+[1.318s] 
+[1.318s] ./robot_livreur/autonomy/bootstrap_mapping.py:172:17: Q000 Double quotes found but single quotes preferred
+[1.318s]                 "No forward LiDAR return within the safe bootstrap distance.",
+[1.318s]                 ^
+[1.319s] 
+[1.319s] ./robot_livreur/autonomy/frontier.py:20:26: Q000 Double quotes found but single quotes preferred
+[1.319s]         raise ValueError("Grid dimensions must be positive.")
+[1.319s]                          ^
+[1.319s] 
+[1.319s] ./robot_livreur/autonomy/frontier.py:22:26: Q000 Double quotes found but single quotes preferred
+[1.319s]         raise ValueError("Occupancy data length does not match grid dimensions.")
+[1.319s]                          ^
+[1.319s] 
+[1.319s] ./robot_livreur/autonomy/frontier.py:24:26: Q000 Double quotes found but single quotes preferred
+[1.319s]         raise ValueError("Minimum cluster size must be positive.")
+[1.319s]                          ^
+[1.319s] 
+[1.319s] ./robot_livreur/autonomy/frontier_explorer.py:7:1: I100 Import statements are in the wrong order. 'from action_msgs.msg import GoalStatus' should be before 'import rclpy'
+[1.319s] from action_msgs.msg import GoalStatus
+[1.319s] ^
+[1.319s] 
+[1.319s] ./robot_livreur/autonomy/frontier_explorer.py:15:1: I100 Import statements are in the wrong order. 'from robot_livreur.autonomy.frontier import cell_center_to_world, detect_frontier_clusters' should be before 'from tf2_ros import Buffer, TransformException, TransformListener'
+[1.319s] from robot_livreur.autonomy.frontier import (
+[1.319s] ^
+[1.319s] 
+[1.319s] ./robot_livreur/autonomy/frontier_explorer.py:25:26: Q000 Double quotes found but single quotes preferred
+[1.320s]         super().__init__("frontier_explorer")
+[1.320s]                          ^
+[1.320s] 
+[1.320s] ./robot_livreur/autonomy/frontier_explorer.py:26:32: Q000 Double quotes found but single quotes preferred
+[1.320s]         self.declare_parameter("min_x", -9.0)
+[1.320s]                                ^
+[1.320s] 
+[1.320s] ./robot_livreur/autonomy/frontier_explorer.py:27:32: Q000 Double quotes found but single quotes preferred
+[1.320s]         self.declare_parameter("max_x", 9.0)
+[1.320s]                                ^
+[1.320s] 
+[1.320s] ./robot_livreur/autonomy/frontier_explorer.py:28:32: Q000 Double quotes found but single quotes preferred
+[1.320s]         self.declare_parameter("min_y", -9.0)
+[1.320s]                                ^
+[1.320s] 
+[1.321s] ./robot_livreur/autonomy/frontier_explorer.py:29:32: Q000 Double quotes found but single quotes preferred
+[1.321s]         self.declare_parameter("max_y", 9.0)
+[1.321s]                                ^
+[1.321s] 
+[1.321s] ./robot_livreur/autonomy/frontier_explorer.py:30:32: Q000 Double quotes found but single quotes preferred
+[1.321s]         self.declare_parameter("minimum_frontier_cells", 8)
+[1.321s]                                ^
+[1.321s] 
+[1.321s] ./robot_livreur/autonomy/frontier_explorer.py:31:32: Q000 Double quotes found but single quotes preferred
+[1.321s]         self.declare_parameter("no_frontier_cycles", 15)
+[1.321s]                                ^
+[1.321s] 
+[1.321s] ./robot_livreur/autonomy/frontier_explorer.py:32:32: Q000 Double quotes found but single quotes preferred
+[1.321s]         self.declare_parameter("server_wait_timeout", 120.0)
+[1.321s]                                ^
+[1.321s] 
+[1.321s] ./robot_livreur/autonomy/frontier_explorer.py:35:38: Q000 Double quotes found but single quotes preferred
+[1.321s]             float(self.get_parameter("min_x").value),
+[1.321s]                                      ^
+[1.321s] 
+[1.322s] ./robot_livreur/autonomy/frontier_explorer.py:36:38: Q000 Double quotes found but single quotes preferred
+[1.322s]             float(self.get_parameter("max_x").value),
+[1.322s]                                      ^
+[1.322s] 
+[1.322s] ./robot_livreur/autonomy/frontier_explorer.py:37:38: Q000 Double quotes found but single quotes preferred
+[1.322s]             float(self.get_parameter("min_y").value),
+[1.322s]                                      ^
+[1.322s] 
+[1.322s] ./robot_livreur/autonomy/frontier_explorer.py:38:38: Q000 Double quotes found but single quotes preferred
+[1.322s]             float(self.get_parameter("max_y").value),
+[1.322s]                                      ^
+[1.322s] 
+[1.322s] ./robot_livreur/autonomy/frontier_explorer.py:41:32: Q000 Double quotes found but single quotes preferred
+[1.322s]             self.get_parameter("minimum_frontier_cells").value
+[1.322s]                                ^
+[1.322s] 
+[1.322s] ./robot_livreur/autonomy/frontier_explorer.py:44:32: Q000 Double quotes found but single quotes preferred
+[1.322s]             self.get_parameter("no_frontier_cycles").value
+[1.322s]                                ^
+[1.322s] 
+[1.322s] ./robot_livreur/autonomy/frontier_explorer.py:47:32: Q000 Double quotes found but single quotes preferred
+[1.322s]             self.get_parameter("server_wait_timeout").value
+[1.322s]                                ^
+[1.323s] 
+[1.323s] ./robot_livreur/autonomy/frontier_explorer.py:61:35: Q000 Double quotes found but single quotes preferred
+[1.323s]             self, NavigateToPose, "navigate_to_pose"
+[1.323s]                                   ^
+[1.323s] 
+[1.323s] ./robot_livreur/autonomy/frontier_explorer.py:64:28: Q000 Double quotes found but single quotes preferred
+[1.323s]             OccupancyGrid, "/map", self._map_callback, 10
+[1.323s]                            ^
+[1.323s] 
+[1.323s] ./robot_livreur/autonomy/frontier_explorer.py:74:17: Q000 Double quotes found but single quotes preferred
+[1.323s]                 "map", "base_footprint", Time()
+[1.323s]                 ^
+[1.323s] 
+[1.323s] ./robot_livreur/autonomy/frontier_explorer.py:74:24: Q000 Double quotes found but single quotes preferred
+[1.323s]                 "map", "base_footprint", Time()
+[1.323s]                        ^
+[1.323s] 
+[1.323s] ./robot_livreur/autonomy/frontier_explorer.py:141:37: Q000 Double quotes found but single quotes preferred
+[1.323s]         goal.pose.header.frame_id = "map"
+[1.323s]                                     ^
+[1.323s] 
+[1.323s] ./robot_livreur/autonomy/frontier_explorer.py:159:13: Q000 Double quotes found but single quotes preferred
+[1.323s]             f"Navigating to frontier ({goal_x:.2f}, {goal_y:.2f})."
+[1.324s]             ^
+[1.324s] 
+[1.324s] ./robot_livreur/autonomy/frontier_explorer.py:169:39: Q000 Double quotes found but single quotes preferred
+[1.324s]             self.get_logger().warning("Nav2 rejected the frontier goal.")
+[1.324s]                                       ^
+[1.324s] 
+[1.324s] ./robot_livreur/autonomy/frontier_explorer.py:181:36: Q000 Double quotes found but single quotes preferred
+[1.324s]             self.get_logger().info("Frontier reached.")
+[1.324s]                                    ^
+[1.324s] 
+[1.324s] ./robot_livreur/autonomy/frontier_explorer.py:184:17: Q000 Double quotes found but single quotes preferred
+[1.324s]                 f"Frontier navigation ended with status {result.status}."
+[1.324s]                 ^
+[1.324s] 
+[1.324s] ./robot_livreur/autonomy/frontier_explorer.py:199:21: Q000 Double quotes found but single quotes preferred
+[1.324s]                     "Timed out waiting for a usable Cartographer map.",
+[1.324s]                     ^
+[1.324s] 
+[1.324s] ./robot_livreur/autonomy/frontier_explorer.py:219:21: Q000 Double quotes found but single quotes preferred
+[1.325s]                     "No remaining frontiers inside the configured exploration "
+[1.325s]                     ^
+[1.325s] 
+[1.325s] ./robot_livreur/autonomy/frontier_explorer.py:220:21: Q000 Double quotes found but single quotes preferred
+[1.325s]                     "bounds.",
+[1.325s]                     ^
+[1.325s] 
+[1.325s] ./robot_livreur/planner/dijkstra.py:1:1: D205 1 blank line required between summary line and description
+[1.325s] """
+[1.325s] Algorithme de Dijkstra pour la planification
+[1.325s] de chemin d'un robot mobile.
+[1.325s] 
+[1.325s] Convention de la grille :
+[1.325s]     0 : cellule libre
+[1.325s]     1 : cellule occupée
+[1.325s] 
+[1.325s] Les coordonnées sont représentées par (x, y).
+[1.325s] La grille est indexée sous la forme grid[y][x].
+[1.325s] """
+[1.325s] ^
+[1.325s] 
+[1.325s] ./robot_livreur/planner/dijkstra.py:1:1: D400 First line should end with a period
+[1.325s] """
+[1.326s] Algorithme de Dijkstra pour la planification
+[1.326s] de chemin d'un robot mobile.
+[1.326s] 
+[1.326s] Convention de la grille :
+[1.326s]     0 : cellule libre
+[1.326s]     1 : cellule occupée
+[1.326s] 
+[1.326s] Les coordonnées sont représentées par (x, y).
+[1.326s] La grille est indexée sous la forme grid[y][x].
+[1.326s] """
+[1.326s] ^
+[1.326s] 
+[1.326s] ./robot_livreur/planner/dijkstra.py:70:30: Q000 Double quotes found but single quotes preferred
+[1.326s]             raise ValueError("La grille est vide.")
+[1.326s]                              ^
+[1.326s] 
+[1.326s] ./robot_livreur/planner/dijkstra.py:76:30: Q000 Double quotes found but single quotes preferred
+[1.326s]             raise ValueError("La grille doit être rectangulaire.")
+[1.326s]                              ^
+[1.326s] 
+[1.326s] ./robot_livreur/planner/dijkstra.py:84:17: Q000 Double quotes found but single quotes preferred
+[1.326s]                 "Les cellules doivent contenir uniquement 0 ou 1."
+[1.326s]                 ^
+[1.327s] 
+[1.327s] ./robot_livreur/planner/dijkstra.py:98:30: Q000 Double quotes found but single quotes preferred
+[1.327s]             raise ValueError("Le départ est hors de la grille.")
+[1.327s]                              ^
+[1.327s] 
+[1.327s] ./robot_livreur/planner/dijkstra.py:101:30: Q000 Double quotes found but single quotes preferred
+[1.327s]             raise ValueError("La destination est hors de la grille.")
+[1.327s]                              ^
+[1.327s] 
+[1.327s] ./robot_livreur/planner/dijkstra.py:104:30: Q000 Double quotes found but single quotes preferred
+[1.327s]             raise ValueError("Le point de départ est un obstacle.")
+[1.327s]                              ^
+[1.327s] 
+[1.327s] ./robot_livreur/planner/dijkstra.py:107:30: Q000 Double quotes found but single quotes preferred
+[1.327s]             raise ValueError("La destination est un obstacle.")
+[1.327s]                              ^
+[1.327s] 
+[1.327s] ./robot_livreur/planner/dijkstra.py:188:27: Q000 Double quotes found but single quotes preferred
+[1.327s]                     float("inf")
+[1.327s]                           ^
+[1.327s] 
+[1.327s] ./robot_livreur/planner/dijkstra.py:242:10: W292 no newline at end of file
+[1.327s]         )         ^
+[1.328s] 
+[1.328s] ./robot_livreur/planner/map_loader.py:18:1: I101 Imported names are in the wrong order. Should be cos, floor, sin
+[1.328s] from math import cos, sin, floor
+[1.328s] ^
+[1.328s] 
+[1.328s] ./robot_livreur/planner/map_loader.py:18:1: I100 Import statements are in the wrong order. 'from math import cos, sin, floor' should be before 'from pathlib import Path'
+[1.328s] from math import cos, sin, floor
+[1.328s] ^
+[1.328s] 
+[1.328s] ./robot_livreur/planner/map_loader.py:21:1: I100 Import statements are in the wrong order. 'from PIL import Image' should be before 'import yaml'
+[1.328s] from PIL import Image
+[1.328s] ^
+[1.328s] 
+[1.328s] ./robot_livreur/planner/map_loader.py:45:1: D202 No blank lines allowed after function docstring
+[1.329s]         """
+[1.329s]         Convertit une position du monde réel en coordonnées de grille.
+[1.329s] 
+[1.329s]         Coordonnées réelles : mètres
+[1.329s]         Coordonnées de grille : pixels
+[1.329s]         """
+[1.329s] ^
+[1.329s] 
+[1.329s] ./robot_livreur/planner/map_loader.py:70:17: Q000 Double quotes found but single quotes preferred
+[1.329s]                 f"La position X={x} est hors de la carte."
+[1.329s]                 ^
+[1.329s] 
+[1.329s] ./robot_livreur/planner/map_loader.py:75:17: Q000 Double quotes found but single quotes preferred
+[1.329s]                 f"La position Y={y} est hors de la carte."
+[1.329s]                 ^
+[1.329s] 
+[1.329s] ./robot_livreur/planner/map_loader.py:81:1: D200 One-line docstring should fit on one line with quotes
+[1.329s]         """
+[1.329s]         Convertit le centre d'une cellule en coordonnées du monde réel.
+[1.329s]         """
+[1.329s] ^
+[1.329s] 
+[1.330s] ./robot_livreur/planner/map_loader.py:81:1: D202 No blank lines allowed after function docstring
+[1.330s]         """
+[1.330s]         Convertit le centre d'une cellule en coordonnées du monde réel.
+[1.330s]         """
+[1.330s] ^
+[1.330s] 
+[1.330s] ./robot_livreur/planner/map_loader.py:86:30: Q000 Double quotes found but single quotes preferred
+[1.330s]             raise ValueError("Colonne hors de la carte.")
+[1.330s]                              ^
+[1.330s] 
+[1.330s] ./robot_livreur/planner/map_loader.py:89:30: Q000 Double quotes found but single quotes preferred
+[1.330s]             raise ValueError("Ligne hors de la carte.")
+[1.330s]                              ^
+[1.330s] 
+[1.330s] ./robot_livreur/planner/map_loader.py:115:1: D202 No blank lines allowed after function docstring
+[1.330s]     """
+[1.330s]     Charge une carte ROS 2 à partir de son fichier YAML.
+[1.330s] 
+[1.330s]     Les cellules inconnues sont considérées comme des obstacles
+[1.330s]     par défaut pour privilégier une planification prudente.
+[1.330s]     """
+[1.330s] ^
+[1.330s] 
+[1.330s] ./robot_livreur/planner/map_loader.py:126:13: Q000 Double quotes found but single quotes preferred
+[1.331s]             f"Fichier YAML introuvable : {yaml_path}"
+[1.331s]             ^
+[1.331s] 
+[1.331s] ./robot_livreur/planner/map_loader.py:133:25: Q000 Double quotes found but single quotes preferred
+[1.331s]     with yaml_path.open("r", encoding="utf-8") as file:
+[1.331s]                         ^
+[1.331s] 
+[1.331s] ./robot_livreur/planner/map_loader.py:133:39: Q000 Double quotes found but single quotes preferred
+[1.331s]     with yaml_path.open("r", encoding="utf-8") as file:
+[1.331s]                                       ^
+[1.331s] 
+[1.331s] ./robot_livreur/planner/map_loader.py:136:31: Q000 Double quotes found but single quotes preferred
+[1.331s]     image_name = metadata.get("image")
+[1.331s]                               ^
+[1.331s] 
+[1.331s] ./robot_livreur/planner/map_loader.py:145:13: Q000 Double quotes found but single quotes preferred
+[1.331s]             f"Image de carte introuvable : {image_path}"
+[1.331s]             ^
+[1.331s] 
+[1.331s] ./robot_livreur/planner/map_loader.py:152:33: Q000 Double quotes found but single quotes preferred
+[1.331s]     resolution = float(metadata["resolution"])
+[1.331s]                                 ^
+[1.331s] 
+[1.331s] ./robot_livreur/planner/map_loader.py:155:26: Q000 Double quotes found but single quotes preferred
+[1.332s]         raise ValueError("La résolution doit être positive.")
+[1.332s]                          ^
+[1.332s] 
+[1.332s] ./robot_livreur/planner/map_loader.py:157:47: Q000 Double quotes found but single quotes preferred
+[1.332s]     origin = tuple(float(v) for v in metadata["origin"])
+[1.332s]                                               ^
+[1.332s] 
+[1.332s] ./robot_livreur/planner/map_loader.py:162:31: Q000 Double quotes found but single quotes preferred
+[1.332s]     negate = int(metadata.get("negate", 0))
+[1.332s]                               ^
+[1.332s] 
+[1.332s] ./robot_livreur/planner/map_loader.py:165:26: Q000 Double quotes found but single quotes preferred
+[1.332s]         raise ValueError("Le paramètre negate doit être égal à 0 ou 1.")
+[1.332s]                          ^
+[1.332s] 
+[1.332s] ./robot_livreur/planner/map_loader.py:167:38: Q000 Double quotes found but single quotes preferred
+[1.332s]     occupied_thresh = float(metadata["occupied_thresh"])
+[1.332s]                                      ^
+[1.332s] 
+[1.332s] ./robot_livreur/planner/map_loader.py:168:34: Q000 Double quotes found but single quotes preferred
+[1.332s]     free_thresh = float(metadata["free_thresh"])
+[1.333s]                                  ^
+[1.333s] 
+[1.333s] ./robot_livreur/planner/map_loader.py:173:25: Q000 Double quotes found but single quotes preferred
+[1.333s]     mode = metadata.get("mode", "trinary")
+[1.333s]                         ^
+[1.333s] 
+[1.333s] ./robot_livreur/planner/map_loader.py:173:33: Q000 Double quotes found but single quotes preferred
+[1.333s]     mode = metadata.get("mode", "trinary")
+[1.333s]                                 ^
+[1.333s] 
+[1.333s] ./robot_livreur/planner/map_loader.py:175:16: Q000 Double quotes found but single quotes preferred
+[1.333s]     if mode != "trinary":
+[1.333s]                ^
+[1.333s] 
+[1.333s] ./robot_livreur/planner/map_loader.py:178:13: Q000 Double quotes found but single quotes preferred
+[1.333s]             "Cette première version utilise le mode trinary."
+[1.333s]             ^
+[1.333s] 
+[1.333s] ./robot_livreur/planner/map_loader.py:186:31: Q000 Double quotes found but single quotes preferred
+[1.333s]         image = image.convert("L")
+[1.333s]                               ^
+[1.333s] 
+[1.333s] ./robot_livreur/planner/map_loader.py:248:6: W292 no newline at end of file
+[1.333s]     )     ^
+[1.334s] 
+[1.334s] ./scripts/test_dijkstra_map.py:11:1: I100 Import statements are in the wrong order. 'from robot_livreur.planner.dijkstra import DijkstraPlanner' should be before 'from robot_livreur.planner.map_loader import load_occupancy_map'
+[1.334s] from robot_livreur.planner.dijkstra import DijkstraPlanner
+[1.334s] ^
+[1.334s] 
+[1.334s] ./scripts/test_dijkstra_map.py:20:26: Q000 Double quotes found but single quotes preferred
+[1.334s] MAP_YAML = PROJECT_DIR / "maps" / "delivery_map.yaml"
+[1.334s]                          ^
+[1.334s] 
+[1.334s] ./scripts/test_dijkstra_map.py:20:35: Q000 Double quotes found but single quotes preferred
+[1.334s] MAP_YAML = PROJECT_DIR / "maps" / "delivery_map.yaml"
+[1.334s]                                   ^
+[1.334s] 
+[1.334s] ./scripts/test_dijkstra_map.py:34:11: Q000 Double quotes found but single quotes preferred
+[1.334s]     print("\n========== DIJKSTRA SUR NOTRE CARTE ==========\n")
+[1.334s]           ^
+[1.334s] 
+[1.334s] ./scripts/test_dijkstra_map.py:40:11: Q000 Double quotes found but single quotes preferred
+[1.334s]     print("[1] Chargement de la carte...")
+[1.334s]           ^
+[1.334s] 
+[1.334s] ./scripts/test_dijkstra_map.py:44:11: Q000 Double quotes found but single quotes preferred
+[1.334s]     print("Carte chargée avec succès.")
+[1.335s]           ^
+[1.335s] 
+[1.335s] ./scripts/test_dijkstra_map.py:46:11: Q000 Double quotes found but single quotes preferred
+[1.335s]     print(f"Dimensions : {occupancy_map.width} x {occupancy_map.height}")
+[1.335s]           ^
+[1.335s] 
+[1.335s] ./scripts/test_dijkstra_map.py:48:11: Q000 Double quotes found but single quotes preferred
+[1.335s]     print(f"Résolution : {occupancy_map.resolution} m/pixel")
+[1.335s]           ^
+[1.335s] 
+[1.335s] ./scripts/test_dijkstra_map.py:50:11: Q000 Double quotes found but single quotes preferred
+[1.335s]     print(f"Origine : {occupancy_map.origin}")
+[1.335s]           ^
+[1.335s] 
+[1.335s] ./scripts/test_dijkstra_map.py:52:11: Q000 Double quotes found but single quotes preferred
+[1.335s]     print(f"Cellules libres : {occupancy_map.free_cells}")
+[1.335s]           ^
+[1.336s] 
+[1.336s] ./scripts/test_dijkstra_map.py:54:11: Q000 Double quotes found but single quotes preferred
+[1.336s]     print(f"Cellules occupées : {occupancy_map.occupied_cells}")
+[1.336s]           ^
+[1.336s] 
+[1.336s] ./scripts/test_dijkstra_map.py:56:11: Q000 Double quotes found but single quotes preferred
+[1.336s]     print(f"Cellules inconnues : {occupancy_map.unknown_cells}")
+[1.336s]           ^
+[1.336s] 
+[1.336s] ./scripts/test_dijkstra_map.py:62:11: Q000 Double quotes found but single quotes preferred
+[1.336s]     print("\n[2] Conversion des coordonnées...")
+[1.336s]           ^
+[1.336s] 
+[1.336s] ./scripts/test_dijkstra_map.py:68:11: Q000 Double quotes found but single quotes preferred
+[1.336s]     print(f"Départ réel : {START_WORLD}")
+[1.336s]           ^
+[1.336s] 
+[1.336s] ./scripts/test_dijkstra_map.py:70:11: Q000 Double quotes found but single quotes preferred
+[1.336s]     print(f"Départ grille : {start}")
+[1.336s]           ^
+[1.337s] 
+[1.337s] ./scripts/test_dijkstra_map.py:72:11: Q000 Double quotes found but single quotes preferred
+[1.337s]     print(f"Destination réelle : {GOAL_WORLD}")
+[1.337s]           ^
+[1.337s] 
+[1.337s] ./scripts/test_dijkstra_map.py:74:11: Q000 Double quotes found but single quotes preferred
+[1.337s]     print(f"Destination grille : {goal}")
+[1.337s]           ^
+[1.337s] 
+[1.337s] ./scripts/test_dijkstra_map.py:85:13: Q000 Double quotes found but single quotes preferred
+[1.337s]             "Le départ se trouve sur une cellule occupée ou inconnue."
+[1.337s]             ^
+[1.337s] 
+[1.337s] ./scripts/test_dijkstra_map.py:90:13: Q000 Double quotes found but single quotes preferred
+[1.337s]             "La destination se trouve sur une cellule occupée ou inconnue."
+[1.337s]             ^
+[1.337s] 
+[1.337s] ./scripts/test_dijkstra_map.py:97:11: Q000 Double quotes found but single quotes preferred
+[1.337s]     print("\n[3] Exécution de Dijkstra...")
+[1.337s]           ^
+[1.337s] 
+[1.337s] ./scripts/test_dijkstra_map.py:111:11: Q000 Double quotes found but single quotes preferred
+[1.337s]     print("\n========== RÉSULTATS ==========\n")
+[1.337s]           ^
+[1.338s] 
+[1.338s] ./scripts/test_dijkstra_map.py:121:11: Q000 Double quotes found but single quotes preferred
+[1.338s]     print("Chemin trouvé avec succès.")
+[1.338s]           ^
+[1.338s] 
+[1.338s] ./scripts/test_dijkstra_map.py:123:11: Q000 Double quotes found but single quotes preferred
+[1.338s]     print(f"Nombre de cellules du chemin : {len(result.path)}")
+[1.338s]           ^
+[1.338s] 
+[1.338s] ./scripts/test_dijkstra_map.py:125:11: Q000 Double quotes found but single quotes preferred
+[1.338s]     print(f"Coût total : {result.total_cost:.4f} cellules")
+[1.338s]           ^
+[1.338s] 
+[1.338s] ./scripts/test_dijkstra_map.py:127:11: Q000 Double quotes found but single quotes preferred
+[1.338s]     print(f"Longueur estimée : {path_length_m:.4f} mètres")
+[1.338s]           ^
+[1.338s] 
+[1.338s] ./scripts/test_dijkstra_map.py:129:11: Q000 Double quotes found but single quotes preferred
+[1.338s]     print(f"Cellules explorées : {result.expanded_nodes}")
+[1.338s]           ^
+[1.338s] 
+[1.338s] ./scripts/test_dijkstra_map.py:142:11: Q000 Double quotes found but single quotes preferred
+[1.338s]     print("\nPremières positions du chemin en mètres :")
+[1.339s]           ^
+[1.339s] 
+[1.339s] ./scripts/test_dijkstra_map.py:146:15: Q000 Double quotes found but single quotes preferred
+[1.339s]         print(f"{index + 1}. X={position[0]:.3f}, Y={position[1]:.3f}")
+[1.339s]               ^
+[1.339s] 
+[1.339s] ./scripts/test_dijkstra_map.py:149:15: Q000 Double quotes found but single quotes preferred
+[1.339s]         print(f"... et {len(world_path) - 10} autres positions.")
+[1.339s]               ^
+[1.339s] 
+[1.339s] ./scripts/test_dijkstra_map.py:151:11: Q000 Double quotes found but single quotes preferred
+[1.339s]     print("\n========== FIN DU TEST ==========\n")
+[1.339s]           ^
+[1.339s] 
+[1.339s] ./scripts/test_dijkstra_map.py:154:16: Q000 Double quotes found but single quotes preferred
+[1.339s] if __name__ == "__main__":
+[1.339s]                ^
+[1.339s] 
+[1.339s] ./scripts/test_dijkstra_map.py:155:11: W292 no newline at end of file
+[1.339s]     main()          ^
+[1.339s] 
+[1.339s] ./setup.py:2:1: I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.
+[1.340s] import os
+[1.340s] ^
+[1.340s] 
+[1.340s] ./setup.py:2:1: I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.
+[1.340s] import os
+[1.340s] ^
+[1.340s] 
+[1.340s] ./setup.py:3:1: I100 Import statements are in the wrong order. 'from glob import glob' should be before 'import os'
+[1.340s] from glob import glob
+[1.340s] ^
+[1.340s] 
+[1.340s] ./setup.py:51:2: W292 no newline at end of file
+[1.340s] ) ^
+[1.340s] 
+[1.340s] 1     D200 One-line docstring should fit on one line with quotes
+[1.340s] 3     D202 No blank lines allowed after function docstring
+[1.340s] 1     D205 1 blank line required between summary line and description
+[1.340s] 1     D400 First line should end with a period
+[1.340s] 1     E501 line too long (101 > 99 characters)
+[1.340s] 10    I100 Import statements are in the wrong order. 'import os' should be before 'from setuptools import find_packages, setup' and in a different group.
+[1.340s] 4     I101 Imported names are in the wrong order. Should be DeclareLaunchArgument, IncludeLaunchDescription, SetEnvironmentVariable
+[1.340s] 2     I201 Missing newline between import groups. 'import os' is identified as Stdlib and 'from setuptools import find_packages, setup' is identified as Third Party.
+[1.341s] 366   Q000 Double quotes found but single quotes preferred
+[1.341s] 8     W292 no newline at end of file
+[1.341s] 
+[1.341s] 22 files checked
+[1.341s] 397 errors
+[1.341s] 
+[1.341s] 'D'-type errors: 6
+[1.341s] 'E'-type errors: 1
+[1.341s] 'I'-type errors: 16
+[1.341s] 'Q'-type errors: 366
+[1.341s] 'W'-type errors: 8
+[1.341s] 
+[1.341s] Checked files:
+[1.341s] 
+[1.341s] * ./setup.py
+[1.341s] * ./build/robot_livreur/setup.py
+[1.341s] * ./build/robot_livreur/prefix_override/sitecustomize.py
+[1.341s] * ./build/robot_livreur/launch/simulation.launch.py
+[1.341s] * ./scripts/test_dijkstra_map.py
+[1.341s] * ./launch/simulation.launch.py
+[1.341s] * ./launch/autonomous_exploration.launch.py
+[1.341s] * ./test/test_pep257.py
+[1.341s] * ./test/test_copyright.py
+[1.342s] * ./test/test_frontier.py
+[1.342s] * ./test/test_flake8.py
+[1.342s] * ./robot_livreur/__init__.py
+[1.342s] * ./robot_livreur/autonomy/__init__.py
+[1.342s] * ./robot_livreur/autonomy/frontier_explorer.py
+[1.342s] * ./robot_livreur/autonomy/bootstrap_mapping.py
+[1.342s] * ./robot_livreur/autonomy/frontier.py
+[1.342s] * ./robot_livreur/planner/__init__.py
+[1.342s] * ./robot_livreur/planner/dijkstra.py
+[1.342s] * ./robot_livreur/planner/map_loader.py
+[1.342s] * ./install/_local_setup_util_ps1.py
+[1.342s] * ./install/_local_setup_util_sh.py
+[1.342s] * ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py
+[1.342s] _________________________________ test_pep257 __________________________________
+[1.342s] test/test_pep257.py:23: in test_pep257
+[1.342s]     assert rc == 0, 'Found code style errors / warnings'
+[1.342s] E   AssertionError: Found code style errors / warnings
+[1.342s] E   assert 1 == 0
+[1.343s] ----------------------------- Captured stdout call -----------------------------
+[1.343s] checking ./build/robot_livreur/launch/simulation.launch.py
+[1.343s] checking ./build/robot_livreur/prefix_override/sitecustomize.py
+[1.343s] checking ./build/robot_livreur/setup.py
+[1.343s] checking ./install/_local_setup_util_ps1.py
+[1.343s] checking ./install/_local_setup_util_sh.py
+[1.343s] checking ./install/robot_livreur/share/robot_livreur/launch/simulation.launch.py
+[1.343s] checking ./launch/autonomous_exploration.launch.py
+[1.343s] checking ./launch/simulation.launch.py
+[1.343s] checking ./robot_livreur/__init__.py
+[1.343s] checking ./robot_livreur/autonomy/__init__.py
+[1.343s] checking ./robot_livreur/autonomy/bootstrap_mapping.py
+[1.343s] checking ./robot_livreur/autonomy/frontier.py
+[1.343s] checking ./robot_livreur/autonomy/frontier_explorer.py
+[1.343s] checking ./robot_livreur/planner/__init__.py
+[1.343s] checking ./robot_livreur/planner/dijkstra.py
+[1.343s] checking ./robot_livreur/planner/map_loader.py
+[1.343s] checking ./scripts/test_dijkstra_map.py
+[1.343s] checking ./setup.py
+[1.343s] checking ./test/test_copyright.py
+[1.343s] checking ./test/test_flake8.py
+[1.343s] checking ./test/test_frontier.py
+[1.343s] checking ./test/test_pep257.py
+[1.344s] checking test/test_copyright.py
+[1.344s] checking test/test_flake8.py
+[1.344s] checking test/test_frontier.py
+[1.344s] checking test/test_pep257.py
+[1.344s] ----------------------------- Captured stderr call -----------------------------
+[1.344s] ./robot_livreur/planner/dijkstra.py:1 at module level: D205: 1 blank line required between summary line and description (found 0)
+[1.344s] ./robot_livreur/planner/dijkstra.py:1 at module level: D400: First line should end with a period (not 'n')
+[1.344s] ./robot_livreur/planner/dijkstra.py:1 at module level: D415: First line should end with a period, question mark, or exclamation point (not 'n')
+[1.344s] ./robot_livreur/planner/map_loader.py:45 in public method `world_to_grid`: D202: No blank lines allowed after function docstring (found 1)
+[1.344s] ./robot_livreur/planner/map_loader.py:81 in public method `grid_to_world`: D200: One-line docstring should fit on one line with quotes (found 3)
+[1.344s] ./robot_livreur/planner/map_loader.py:81 in public method `grid_to_world`: D202: No blank lines allowed after function docstring (found 1)
+[1.344s] ./robot_livreur/planner/map_loader.py:115 in public function `load_occupancy_map`: D202: No blank lines allowed after function docstring (found 1)
+[1.344s] 7 errors
+[1.344s] - generated xml file: /home/manou/robot_livreur_ws/build/robot_livreur/pytest.xml -
+[1.344s] =========================== short test summary info ============================
+[1.344s] FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 397 code styl...
+[1.344s] FAILED test/test_pep257.py::test_pep257 - AssertionError: Found code style er...
+[1.344s] ==================== 2 failed, 3 passed, 1 skipped in 0.56s ====================
+[1.344s] Invoked command in '/home/manou/robot_livreur_ws/src/robotique' returned '1': AMENT_PREFIX_PATH=/home/manou/robot_livreur_ws/install/robot_livreur:${AMENT_PREFIX_PATH} PYTEST_ADDOPTS=--tb=short --junit-xml=/home/manou/robot_livreur_ws/build/robot_livreur/pytest.xml --junit-prefix=robot_livreur -o cache_dir=/home/manou/robot_livreur_ws/build/robot_livreur/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest

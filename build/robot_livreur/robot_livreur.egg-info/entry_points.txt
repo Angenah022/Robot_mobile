@@ -1,0 +1,5 @@
+[console_scripts]
+astar_navigator = robot_livreur.autonomy.astar_navigator:main
+bootstrap_mapping = robot_livreur.autonomy.bootstrap_mapping:main
+dijkstra_navigator = robot_livreur.autonomy.dijkstra_navigator:main
+frontier_explorer = robot_livreur.autonomy.frontier_explorer:main

@@ -1,0 +1,15 @@
+[2.538s] Invoking command in '/home/manou/robot_livreur_ws/src/robotique/build/robot_livreur': PYTHONPATH=/home/manou/robot_livreur_ws/src/robotique/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/src/robotique/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/manou/robot_livreur_ws/src/robotique/build/robot_livreur/build --no-deps symlink_data
+[2.942s] running develop
+[3.236s] running egg_info
+[3.261s] writing robot_livreur.egg-info/PKG-INFO
+[3.262s] writing dependency_links to robot_livreur.egg-info/dependency_links.txt
+[3.263s] writing requirements to robot_livreur.egg-info/requires.txt
+[3.263s] writing top-level names to robot_livreur.egg-info/top_level.txt
+[3.309s] reading manifest file 'robot_livreur.egg-info/SOURCES.txt'
+[3.311s] writing manifest file 'robot_livreur.egg-info/SOURCES.txt'
+[3.339s] running build_ext
+[3.342s] Creating /home/manou/robot_livreur_ws/src/robotique/install/robot_livreur/lib/python3.12/site-packages/robot-livreur.egg-link (link to .)
+[3.345s] 
+[3.345s] Installed /home/manou/robot_livreur_ws/src/robotique/build/robot_livreur
+[3.345s] running symlink_data
+[3.390s] Invoked command in '/home/manou/robot_livreur_ws/src/robotique/build/robot_livreur' returned '0': PYTHONPATH=/home/manou/robot_livreur_ws/src/robotique/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/src/robotique/install/robot_livreur/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/manou/robot_livreur_ws/src/robotique/build/robot_livreur/build --no-deps symlink_data

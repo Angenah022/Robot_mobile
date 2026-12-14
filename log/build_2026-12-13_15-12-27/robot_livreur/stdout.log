@@ -1,0 +1,38 @@
+running develop
+running egg_info
+writing robot_livreur.egg-info/PKG-INFO
+writing dependency_links to robot_livreur.egg-info/dependency_links.txt
+writing entry points to robot_livreur.egg-info/entry_points.txt
+writing requirements to robot_livreur.egg-info/requires.txt
+writing top-level names to robot_livreur.egg-info/top_level.txt
+reading manifest file 'robot_livreur.egg-info/SOURCES.txt'
+writing manifest file 'robot_livreur.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot-livreur.egg-link (link to .)
+Installing astar_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing bootstrap_mapping script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing dijkstra_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+Installing frontier_explorer script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur
+
+Installed /home/manou/robot_livreur_ws/build/robot_livreur
+running symlink_data
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/resource/robot_livreur -> /home/manou/robot_livreur_ws/install/robot_livreur/share/ament_index/resource_index/packages
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/package.xml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/dijkstra_navigation.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/astar_delivery.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/simulation.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/dijkstra_delivery.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/launch/autonomous_exploration.launch.py -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/launch
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/worlds/delivery_world.sdf -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/worlds
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/config/nav2_autonomy.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/config
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/config/robot_livreur.rviz -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/config
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map_autonomous.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_world.pgm -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map_autonomous.pgm -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_world_dijkstra.png -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map_dijkstra.png -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_world.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map.yaml -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map.pgm:Zone.Identifier -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map.pgm -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
+symbolically linking /home/manou/robot_livreur_ws/build/robot_livreur/maps/delivery_map.yaml:Zone.Identifier -> /home/manou/robot_livreur_ws/install/robot_livreur/share/robot_livreur/maps
