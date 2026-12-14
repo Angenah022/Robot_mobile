@@ -11,11 +11,16 @@ from launch.substitutions import LaunchConfiguration
 
 from launch_ros.actions import Node
 
+from robot_livreur.launch_helpers import create_mission_recorder
+
 
 def generate_launch_description() -> LaunchDescription:
     """Start the robot at the SDF start marker and send it to the goal."""
     package_share = get_package_share_directory('robot_livreur')
     use_sim_time = LaunchConfiguration('use_sim_time')
+    recording_directory, mission_recorder = create_mission_recorder(
+        'Dijkstra'
+    )
     params_file = os.path.join(package_share, 'config', 'nav2_autonomy.yaml')
     map_file = os.path.join(package_share, 'maps', 'delivery_world.yaml')
     simulation = IncludeLaunchDescription(
@@ -101,6 +106,17 @@ def generate_launch_description() -> LaunchDescription:
             }
         ],
     )
+    mission_dashboard = Node(
+        package='robot_livreur',
+        executable='mission_dashboard',
+        output='screen',
+        parameters=[
+            {
+                'use_sim_time': use_sim_time,
+                'recording_directory': recording_directory,
+            }
+        ],
+    )
 
     return LaunchDescription(
         [
@@ -109,11 +125,13 @@ def generate_launch_description() -> LaunchDescription:
                 default_value='true',
                 description='Use the Gazebo simulation clock.',
             ),
+            mission_recorder,
             simulation,
             map_server,
             map_to_odom,
             controller,
             lifecycle_manager,
             dijkstra_navigator,
+            mission_dashboard,
         ]
     )

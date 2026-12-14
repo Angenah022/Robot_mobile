@@ -1,0 +1,44 @@
+[0.000000] (-) TimerEvent: {}
+[0.000215] (robot_livreur) JobQueued: {'identifier': 'robot_livreur', 'dependencies': OrderedDict()}
+[0.000261] (robot_livreur) JobStarted: {'identifier': 'robot_livreur'}
+[0.098844] (-) TimerEvent: {}
+[0.199066] (-) TimerEvent: {}
+[0.299273] (-) TimerEvent: {}
+[0.399472] (-) TimerEvent: {}
+[0.499709] (-) TimerEvent: {}
+[0.599969] (-) TimerEvent: {}
+[0.700164] (-) TimerEvent: {}
+[0.800367] (-) TimerEvent: {}
+[0.900544] (-) TimerEvent: {}
+[1.000744] (-) TimerEvent: {}
+[1.070046] (robot_livreur) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/manou/robot_livreur_ws/build/robot_livreur/build', '--no-deps', 'symlink_data'], 'cwd': '/home/manou/robot_livreur_ws/build/robot_livreur', 'env': OrderedDict({'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'manou', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/manou', 'OLDPWD': '/home/manou/robot_livreur_ws', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'manou', 'NAME': 'Finaritra', 'WSL_INTEROP': '/run/WSL/11339_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/manohisoa/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/manohisoa/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/manohisoa/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/manohisoa/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/manohisoa/AppData/Roaming/npm:/mnt/c/Users/manohisoa/AppData/Local/Programs/MiKTeX/miktex/bin/x64/:/mnt/c/Program Files/Git/bin:/mnt/d/platform-tools:/mnt/c/ookla-speedtest-1.2.0-win64:/mnt/c/Users/manohisoa/AppData/Local/Programs/Microsoft VS Code/c1c08d4bc3/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/win32-x64:/mnt/c/Users/manohisoa/AppData/Local/Programs/Microsoft VS Code/c1c08d4bc3/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-win32-x64/ripgrep/bin/win32-x64:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/manou/robot_livreur_ws/build/robot_livreur', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/manou/robot_livreur_ws/build/robot_livreur/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}), 'shell': False}
+[1.100901] (-) TimerEvent: {}
+[1.201090] (-) TimerEvent: {}
+[1.301288] (-) TimerEvent: {}
+[1.353669] (robot_livreur) StdoutLine: {'line': b'running develop\n'}
+[1.401392] (-) TimerEvent: {}
+[1.501575] (-) TimerEvent: {}
+[1.516327] (robot_livreur) StdoutLine: {'line': b'running egg_info\n'}
+[1.531913] (robot_livreur) StdoutLine: {'line': b'writing robot_livreur.egg-info/PKG-INFO\n'}
+[1.532264] (robot_livreur) StdoutLine: {'line': b'writing dependency_links to robot_livreur.egg-info/dependency_links.txt\n'}
+[1.532536] (robot_livreur) StdoutLine: {'line': b'writing entry points to robot_livreur.egg-info/entry_points.txt\n'}
+[1.532920] (robot_livreur) StdoutLine: {'line': b'writing requirements to robot_livreur.egg-info/requires.txt\n'}
+[1.533020] (robot_livreur) StdoutLine: {'line': b'writing top-level names to robot_livreur.egg-info/top_level.txt\n'}
+[1.563650] (robot_livreur) StdoutLine: {'line': b"reading manifest file 'robot_livreur.egg-info/SOURCES.txt'\n"}
+[1.564758] (robot_livreur) StdoutLine: {'line': b"writing manifest file 'robot_livreur.egg-info/SOURCES.txt'\n"}
+[1.582808] (robot_livreur) StdoutLine: {'line': b'running build_ext\n'}
+[1.583081] (robot_livreur) StdoutLine: {'line': b'Creating /home/manou/robot_livreur_ws/install/robot_livreur/lib/python3.12/site-packages/robot-livreur.egg-link (link to .)\n'}
+[1.583533] (robot_livreur) StdoutLine: {'line': b'Installing analyze_missions script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur\n'}
+[1.584124] (robot_livreur) StdoutLine: {'line': b'Installing astar_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur\n'}
+[1.584281] (robot_livreur) StdoutLine: {'line': b'Installing bootstrap_mapping script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur\n'}
+[1.584420] (robot_livreur) StdoutLine: {'line': b'Installing dijkstra_navigator script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur\n'}
+[1.584558] (robot_livreur) StdoutLine: {'line': b'Installing frontier_explorer script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur\n'}
+[1.584817] (robot_livreur) StdoutLine: {'line': b'Installing mission_dashboard script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur\n'}
+[1.584915] (robot_livreur) StdoutLine: {'line': b'Installing safety_monitor script to /home/manou/robot_livreur_ws/install/robot_livreur/lib/robot_livreur\n'}
+[1.584966] (robot_livreur) StdoutLine: {'line': b'\n'}
+[1.585014] (robot_livreur) StdoutLine: {'line': b'Installed /home/manou/robot_livreur_ws/build/robot_livreur\n'}
+[1.585071] (robot_livreur) StdoutLine: {'line': b'running symlink_data\n'}
+[1.601719] (-) TimerEvent: {}
+[1.621895] (robot_livreur) CommandEnded: {'returncode': 0}
+[1.632504] (robot_livreur) JobEnded: {'identifier': 'robot_livreur', 'rc': 0}
+[1.633272] (-) EventReactorShutdown: {}

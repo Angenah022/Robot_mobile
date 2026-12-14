@@ -49,6 +49,9 @@ setup(
             'frontier_explorer = robot_livreur.autonomy.frontier_explorer:main',
             'dijkstra_navigator = robot_livreur.autonomy.dijkstra_navigator:main',
             'astar_navigator = robot_livreur.autonomy.astar_navigator:main',
+            'mission_dashboard = robot_livreur.autonomy.mission_dashboard:main',
+            'safety_monitor = robot_livreur.autonomy.safety_monitor:main',
+            'analyze_missions = robot_livreur.mission_analysis:main',
         ],
     },
 )

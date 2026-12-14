@@ -51,6 +51,9 @@ def generate_launch_description():
 
     use_sim_time = LaunchConfiguration("use_sim_time")
     enable_cartographer = LaunchConfiguration("enable_cartographer")
+    obstacle_stop_distance = LaunchConfiguration(
+        "obstacle_stop_distance"
+    )
 
     # ------------------------------------------------------------
     # 3. Variables d'environnement
@@ -141,10 +144,28 @@ def generate_launch_description():
             "/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist",
             "/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan",
             "/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry",
+            "/joint_states@sensor_msgs/msg/JointState[gz.msgs.Model",
             "/tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V"
         ],
         parameters=[
             {"use_sim_time": use_sim_time}
+        ],
+        remappings=[
+            ("/cmd_vel", "/cmd_vel_safe")
+        ],
+        output="screen"
+    )
+
+    safety_monitor = Node(
+        package="robot_livreur",
+        executable="safety_monitor",
+        parameters=[
+            {
+                "obstacle_stop_distance": obstacle_stop_distance,
+                "sensor_timeout": 1.0,
+                "recovery_delay": 1.0,
+                "command_timeout": 0.5,
+            }
         ],
         output="screen"
     )
@@ -182,6 +203,11 @@ def generate_launch_description():
             default_value="true",
             description="Start Cartographer to build a live map."
         ),
+        DeclareLaunchArgument(
+            "obstacle_stop_distance",
+            default_value="0.5",
+            description="Stop distance from a LiDAR return, in metres.",
+        ),
 
         set_tb3_model,
         set_gz_resource_path,
@@ -189,6 +215,7 @@ def generate_launch_description():
         gazebo,
         spawn_robot,
         robot_state_publisher,
+        safety_monitor,
         ros_gz_bridge,
 
         cartographer,
