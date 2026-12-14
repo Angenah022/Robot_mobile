@@ -14,8 +14,8 @@ MAP_YAML = PROJECT_DIR / 'maps' / 'delivery_world.yaml'
 def test_dijkstra_connects_world_start_and_delivery_goal():
     """The map represents both markers and a collision-safe route."""
     occupancy_map = load_occupancy_map(MAP_YAML)
-    start = occupancy_map.world_to_grid(-4.0, -3.0)
-    goal = occupancy_map.world_to_grid(4.0, 3.0)
+    start = occupancy_map.world_to_grid(-4.0, 3.0)
+    goal = occupancy_map.world_to_grid(4.0, -3.0)
 
     assert occupancy_map.grid[start[1]][start[0]] == 0
     assert occupancy_map.grid[goal[1]][goal[0]] == 0
@@ -34,8 +34,8 @@ def test_dijkstra_connects_world_start_and_delivery_goal():
 def test_astar_connects_world_start_and_delivery_goal():
     """A* can independently plan the same collision-safe delivery route."""
     occupancy_map = load_occupancy_map(MAP_YAML)
-    start = occupancy_map.world_to_grid(-4.0, -3.0)
-    goal = occupancy_map.world_to_grid(4.0, 3.0)
+    start = occupancy_map.world_to_grid(-4.0, 3.0)
+    goal = occupancy_map.world_to_grid(4.0, -3.0)
 
     result = AStarPlanner(allow_diagonal=True).find_path(
         occupancy_map.grid,

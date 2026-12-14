@@ -95,7 +95,7 @@ def generate_launch_description():
             "-name", "burger",
             "-file", robot_model_file,
             "-x", "-4.0",
-            "-y", "-3.0",
+            "-y", "3.0",
             "-z", "0.1"
         ],
         output="screen"

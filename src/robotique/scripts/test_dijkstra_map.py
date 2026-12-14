@@ -23,9 +23,9 @@ OUTPUT_IMAGE = PROJECT_DIR / "maps" / "delivery_world_dijkstra.png"
 # 2. Positions réelles du projet
 # ------------------------------------------------
 
-START_WORLD = (-4.0, -3.0)
+START_WORLD = (-4.0, 3.0)
 
-GOAL_WORLD = (4.0, 3.0)
+GOAL_WORLD = (4.0, -3.0)
 
 
 def save_path_overlay(

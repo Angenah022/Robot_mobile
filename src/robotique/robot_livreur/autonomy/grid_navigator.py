@@ -10,6 +10,9 @@ from builtin_interfaces.msg import Time as TimeMessage
 
 from geometry_msgs.msg import PoseStamped, Quaternion
 
+from lifecycle_msgs.msg import State
+from lifecycle_msgs.srv import GetState
+
 from nav2_msgs.action import FollowPath
 
 from nav_msgs.msg import OccupancyGrid, Path
@@ -231,6 +234,7 @@ class GridPathNavigator(Node, ABC):
         self._pending_goal: PoseStamped | None = None
         self._active_goal = False
         self._waiting_reason: str | None = None
+        self._controller_state_check_pending = False
         self._auto_goal = bool(self.get_parameter('auto_goal').value)
         if self._auto_goal:
             goal = PoseStamped()
@@ -247,6 +251,9 @@ class GridPathNavigator(Node, ABC):
 
         self._tf_buffer = Buffer()
         self._tf_listener = TransformListener(self._tf_buffer, self)
+        self._controller_state_client = self.create_client(
+            GetState, '/controller_server/get_state'
+        )
         self._action_client = ActionClient(self, FollowPath, 'follow_path')
         self._path_publisher = self.create_publisher(
             Path,
@@ -334,6 +341,47 @@ class GridPathNavigator(Node, ABC):
         """Find a route using this navigator's independent algorithm."""
 
     def _process_pending_goal(self) -> None:
+        if self._pending_goal is None or self._active_goal:
+            return
+        if self._map is None:
+            self._log_wait('Waiting for a usable occupancy map.')
+            return
+        if not self._action_client.server_is_ready():
+            self._log_wait('Waiting for Nav2 FollowPath action server.')
+            return
+        if self._controller_state_check_pending:
+            return
+        if not self._controller_state_client.service_is_ready():
+            self._log_wait('Waiting for Nav2 controller lifecycle state.')
+            return
+
+        self._controller_state_check_pending = True
+        future = self._controller_state_client.call_async(
+            GetState.Request()
+        )
+        future.add_done_callback(self._controller_state_response)
+
+    def _controller_state_response(self, future) -> None:
+        self._controller_state_check_pending = False
+        if self._pending_goal is None or self._active_goal:
+            return
+
+        error = future.exception()
+        if error is not None:
+            self._log_wait(
+                f'Cannot read Nav2 controller state: {error}'
+            )
+            return
+
+        response = future.result()
+        if response.current_state.id != State.PRIMARY_STATE_ACTIVE:
+            self._log_wait('Waiting for Nav2 controller to become active.')
+            return
+
+        self._waiting_reason = None
+        self._send_pending_goal()
+
+    def _send_pending_goal(self) -> None:
         if self._pending_goal is None or self._active_goal:
             return
         if self._map is None:

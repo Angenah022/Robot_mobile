@@ -294,14 +294,14 @@ Le sol possède une dimension de :
 
 ```text
 X = -4.0 m
-Y = -3.0 m
+Y = 3.0 m
 ```
 
 ### Point de livraison
 
 ```text
 X = 4.0 m
-Y = 3.0 m
+Y = -3.0 m
 ```
 
 ### Obstacles

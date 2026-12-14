@@ -1,9 +1,13 @@
 """Tests for converting ROS maps and Dijkstra paths."""
 
+from concurrent.futures import Future
 import math
 import time
 
 from geometry_msgs.msg import PoseStamped
+
+from lifecycle_msgs.msg import State
+from lifecycle_msgs.srv import GetState
 
 from nav_msgs.msg import OccupancyGrid
 
@@ -56,6 +60,28 @@ def test_node_queues_configured_automatic_goal():
     finally:
         if node is not None:
             node.destroy_node()
+        rclpy.shutdown()
+
+
+def test_node_keeps_goal_queued_until_controller_is_active():
+    """An inactive FollowPath controller must not consume the pending goal."""
+    rclpy.init()
+    node = DijkstraNavigator()
+    goal = PoseStamped()
+    response = GetState.Response()
+    response.current_state.id = State.PRIMARY_STATE_INACTIVE
+    future = Future()
+    future.set_result(response)
+    try:
+        node._pending_goal = goal
+        node._controller_state_check_pending = True
+
+        node._controller_state_response(future)
+
+        assert node._pending_goal is goal
+        assert not node._controller_state_check_pending
+    finally:
+        node.destroy_node()
         rclpy.shutdown()
 
 

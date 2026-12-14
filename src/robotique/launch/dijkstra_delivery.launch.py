@@ -48,7 +48,7 @@ def generate_launch_description() -> LaunchDescription:
             '--x',
             '-4.0',
             '--y',
-            '-3.0',
+            '3.0',
             '--z',
             '0.0',
             '--yaw',
@@ -97,7 +97,7 @@ def generate_launch_description() -> LaunchDescription:
                 'progress_checker_id': 'progress_checker',
                 'auto_goal': True,
                 'auto_goal_x': 4.0,
-                'auto_goal_y': 3.0,
+                'auto_goal_y': -3.0,
             }
         ],
     )

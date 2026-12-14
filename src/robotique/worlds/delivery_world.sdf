@@ -7,7 +7,7 @@
     <!-- ====================================================== -->
     <physics name="1ms" type="ignored">
       <max_step_size>0.001</max_step_size>
-      <real_time_factor>1.0</real_time_factor>
+      <real_time_factor>3.0</real_time_factor>
     </physics>
 
     <!-- ====================================================== -->
@@ -88,7 +88,7 @@
     <!-- POINT DE DEPART - START -->
     <model name="start_point">
       <static>true</static>
-      <pose>-4.0 -3.0 0.01 0 0 0</pose>
+      <pose>-4.0 3.0 0.01 0 0 0</pose>
       <link name="link">
         <visual name="visual">
           <geometry><cylinder><radius>0.5</radius><length>0.02</length></cylinder></geometry>
@@ -103,7 +103,7 @@
     <!-- POINT DE LIVRAISON - GOAL -->
     <model name="goal_point">
       <static>true</static>
-      <pose>4.0 3.0 0.01 0 0 0</pose>
+      <pose>4.0 -3.0 0.01 0 0 0</pose>
       <link name="link">
         <visual name="visual">
           <geometry><cylinder><radius>0.5</radius><length>0.02</length></cylinder></geometry>
