@@ -127,3 +127,50 @@ def test_monitor_rejects_nonfinite_odometry():
     finally:
         monitor.destroy_node()
         rclpy.shutdown()
+
+
+def test_forced_lidar_fault_is_reported():
+    rclpy.init(
+        args=['--ros-args', '-p', 'lidar_fault:=true']
+    )
+    monitor = SafetyMonitor()
+    try:
+        now = time.monotonic()
+        monitor._last_scan_time = now
+        monitor._scan_valid = True
+        issues = monitor._input_issues(now)
+
+        assert any(reason == 'lidar_fault' for reason, _ in issues)
+    finally:
+        monitor.destroy_node()
+        rclpy.shutdown()
+
+
+def test_forced_odometry_and_localization_faults_are_reported():
+    rclpy.init(
+        args=[
+            '--ros-args',
+            '-p',
+            'odometry_fault:=true',
+            '-p',
+            'localization_fault:=true',
+        ]
+    )
+    monitor = SafetyMonitor()
+    try:
+        now = time.monotonic()
+        monitor._last_scan_time = now
+        monitor._scan_valid = True
+        monitor._last_odom_time = now
+        monitor._odom_valid = True
+        monitor._last_tf_time = now
+        issues = monitor._input_issues(now)
+
+        assert any(reason == 'odometry_fault' for reason, _ in issues)
+        assert any(
+            reason == 'localization_fault'
+            for reason, _ in issues
+        )
+    finally:
+        monitor.destroy_node()
+        rclpy.shutdown()

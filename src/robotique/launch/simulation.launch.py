@@ -55,6 +55,13 @@ def generate_launch_description():
     obstacle_stop_distance = LaunchConfiguration(
         "obstacle_stop_distance"
     )
+    sensor_timeout = LaunchConfiguration("sensor_timeout")
+    recovery_delay = LaunchConfiguration("recovery_delay")
+    lidar_fault = LaunchConfiguration("lidar_fault")
+    odometry_fault = LaunchConfiguration("odometry_fault")
+    localization_fault = LaunchConfiguration(
+        "localization_fault"
+    )
 
     # ------------------------------------------------------------
     # 3. Variables d'environnement
@@ -159,9 +166,12 @@ def generate_launch_description():
         parameters=[
             {
                 "obstacle_stop_distance": obstacle_stop_distance,
-                "sensor_timeout": 1.0,
-                "recovery_delay": 1.0,
+                "sensor_timeout": sensor_timeout,
+                "recovery_delay": recovery_delay,
                 "command_timeout": 0.5,
+                "lidar_fault": lidar_fault,
+                "odometry_fault": odometry_fault,
+                "localization_fault": localization_fault,
             }
         ],
         output="screen"
@@ -228,6 +238,31 @@ def generate_launch_description():
             "obstacle_stop_distance",
             default_value="0.5",
             description="Stop distance from a LiDAR return, in metres.",
+        ),
+        DeclareLaunchArgument(
+            "sensor_timeout",
+            default_value="1.0",
+            description="Maximum age of LiDAR, odometry and TF data.",
+        ),
+        DeclareLaunchArgument(
+            "recovery_delay",
+            default_value="1.0",
+            description="Healthy-data delay before allowing motion.",
+        ),
+        DeclareLaunchArgument(
+            "lidar_fault",
+            default_value="false",
+            description="Force a simulated LiDAR loss.",
+        ),
+        DeclareLaunchArgument(
+            "odometry_fault",
+            default_value="false",
+            description="Force a simulated odometry loss.",
+        ),
+        DeclareLaunchArgument(
+            "localization_fault",
+            default_value="false",
+            description="Force a simulated localization/TF loss.",
         ),
 
         set_tb3_model,

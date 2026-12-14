@@ -58,6 +58,9 @@ class SafetyMonitor(Node):
         self.declare_parameter('command_timeout', 0.5)
         self.declare_parameter('input_topic', '/cmd_vel')
         self.declare_parameter('output_topic', '/cmd_vel_safe')
+        self.declare_parameter('lidar_fault', False)
+        self.declare_parameter('odometry_fault', False)
+        self.declare_parameter('localization_fault', False)
 
         self._obstacle_stop_distance = float(
             self.get_parameter('obstacle_stop_distance').value
@@ -211,20 +214,35 @@ class SafetyMonitor(Node):
 
     def _input_issues(self, now: float) -> list[tuple[str, str]]:
         issues = []
-        if self._last_scan_time is None or (
+        if bool(self.get_parameter('lidar_fault').value):
+            issues.append(
+                ('lidar_fault', 'LiDAR fault is forced for simulation.')
+            )
+        elif self._last_scan_time is None or (
             now - self._last_scan_time > self._sensor_timeout
         ):
             issues.append(('lidar_timeout', 'LiDAR data is missing or stale.'))
         elif not self._scan_valid:
             issues.append(('invalid_lidar', 'LiDAR scan contains no valid data.'))
 
-        if self._last_odom_time is None or not self._odom_valid or (
+        if bool(self.get_parameter('odometry_fault').value):
+            issues.append(
+                ('odometry_fault', 'Odometry fault is forced for simulation.')
+            )
+        elif self._last_odom_time is None or not self._odom_valid or (
             now - self._last_odom_time > self._sensor_timeout
         ):
             issues.append(
                 ('odometry_timeout', 'Odometry data is missing or stale.')
             )
-        if self._last_tf_time is None or (
+        if bool(self.get_parameter('localization_fault').value):
+            issues.append(
+                (
+                    'localization_fault',
+                    'Localization fault is forced for simulation.',
+                )
+            )
+        elif self._last_tf_time is None or (
             now - self._last_tf_time > self._sensor_timeout
         ):
             issues.append(
